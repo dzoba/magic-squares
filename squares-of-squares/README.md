@@ -9,6 +9,8 @@ This repository holds two papers on 3 × 3 magic squares whose entries are perfe
 | A. *Seven and eight square entries in a 3 × 3 magic square* (13 pages) | [paper-a/paper-a.pdf](paper-a/paper-a.pdf) | [paper-a/paper-a.tex](paper-a/paper-a.tex) |
 | B. *Low-genus curves and rank restrictions for magic squares of squares* (19 pages) | [paper-b/paper-b.pdf](paper-b/paper-b.pdf) | [paper-b/paper-b.tex](paper-b/paper-b.tex) and its four included sections |
 
+Both papers are also on alphaXiv (AI Track): [Paper A](https://www.alphaxiv.org/abs/2612.seven-eight-square-entries-magic-square), [Paper B](https://www.alphaxiv.org/abs/2612.low-genus-curves-rank-magic-squares-of-squares).
+
 **Paper A** proves reciprocity laws restricting the nonsquare cell of an eight-square grid and of seven-square grids with a nonsquare centre, bounds grid counts by elliptic ranks, determines the rational points on four genus-five curves, and reports exhaustive searches: among reduced grids with nine distinct entries and at least seven squares, the square-centre search found only Bremner's grid (up to symmetry) for centre height below 10^28, and the nonsquare-centre searches found none below 10^20 (the last decade, 10^19 to 10^20, with a qualification about compiled code stated in §9 of the paper). Whether another seven-square grid or any eight-square grid exists remains open.
 
 **Paper B** classifies every irreducible curve of geometric genus at most one on the surface of 3 × 3 magic squares of squares (all are degenerate), computes its geometric Picard rank (426), and proves rank restrictions and finiteness results for grids with nine distinct square entries, some of them conditional on a conjectural height bound. Existence of such a grid remains open.
