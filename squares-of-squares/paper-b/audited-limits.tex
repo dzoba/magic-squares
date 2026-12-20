@@ -1,0 +1,59 @@
+\subsection{Audited height limits for mixed sequences}\label{sec:d12-limits}
+
+The limits concern sequences of distinct primitive proper squares.
+Suppose the six normalized axial points on $\cE_1$ satisfy a nonzero
+Gaussian-integer relation modulo torsion. For fixed $\delta>0$, S118
+gives only finitely many such grids where a transverse pair of roots has
+gcd at least $e^\delta$. The twelve transverse pairs in the coefficient
+array $(i,j)\mapsto e+iu+jv$ share no row, column or main diagonal.
+The product of their gcds is $e^{o(1)}$ on an infinite mixed sequence.
+The proof applies
+Garc\'ia-Fritz and Pasten \cite[Theorem 3.1]{GFPgcd} on a fixed smooth projective
+cover to algebraic points outside one fixed proper closed subset, with a fixed
+reduced zero-cycle and a big line bundle, without integrality or degree restrictions.
+Six differential characters give quadratic volume growth for a polarization
+from a rounded relation. Fix the rounding scale before taking the height limit.
+A transverse two-cell fibre supplies the cycle, whose exceptional height dominates
+the logarithmic root gcd up to $O(1)$. Projection to rational signed grid images
+allows Theorem~A and Faltings on the exceptional sets.
+This leaves the midpoint elliptic gcd and triple-intersection progression gcds uncontrolled.
+\ancsrc{B45}{S118}
+
+In mixed rank, let $w=m/\|m\|_2$ padded with three zeros, in the same signed
+orientation as the six points. Let $G_6$ denote their Gram matrix with respect to the
+degree-one polarization $[O]$ on $\cE_1$. With the notation $c_j$ for the three
+progression gcds in the dependent direction, S119 gives
+\[
+ \frac{G_6}{H}=\frac{I_6-ww^{\mathrm{T}}}{2}+o(1),
+ \qquad \frac{\log c_j}{H}=\frac{w_j^2}{2}+o(1).
+\]
+For positive ordinates let $W_\sigma$ be S67's four finite-prime sign
+weights, indexed modulo simultaneous reversal by $\sigma=(\pm1,1,\pm1)$
+(see \emph{Finite-prime sign weights}, lines 16--25, including (1)).
+Then $W_\sigma/H=(\sigma\cdot w)^2/4+o(1)$ using the first three slots.
+Subsequential compactness allows the relation row to move. On the degree-$64$
+axial cover the proof uses the intersection pairing of
+the six elliptic pencil divisors. An effective multiple of each fixed test divisor
+is obtained by surface Riemann--Roch when its square and its intersection with the nef
+plane class are positive. The resulting height inequalities give a positive semidefinite
+lower bound for the normalized Gram. The trace limit $5/2$ forces equality.
+
+Let $X$ be a fixed smooth projective model of a generically finite cover of
+the signed axial surface, of degree $N$ over the parameter plane, and let
+$A$ be a fixed divisor on $X$ defined over a number field. On a common
+smooth resolution where the parameter map and the six axial maps $f_\ell$
+are morphisms, use the pullback of $A$ in the intersection below. For
+integral rows $b$ set $f_b=\sum_\ell[b_\ell]f_\ell$ and let $D_w$ be the
+quadratic numerical extension of $f_b^*[O]$ to the unit row $w$.
+Along lifts $P$ of distinct primitive proper mixed grids, S121 gives
+\[
+ \frac{h_A(P)}{H}=\frac{A\cdot D_w}{N/2}+o(1).
+\]
+On a fixed smooth cover model dominating the blowup of the parameter plane at $[e:u:v]=[0:0:1],[0:1:0]$, take $A$ to be the pullback of the strict transform of $e=0$. This gives $\log F/H=(1-w_0^2)/2+o(1)$, where $w_0$ is the middle coefficient in the dependent direction and $F=\prod_{p^k\Vert\sqrt e,\ p\nmid uv}p^k$ is the full centre part of S50.
+Fix an integer approximant to the limiting unit row and exclude the fixed
+support of its effective divisor. Take the grid-height limit before improving
+the approximation. The formulas include Gaussian rank four and give neither
+effective errors nor a finite list of mixed grids.
+\ancsrc{B62}{S119}
+\ancsrc{B61}{S121}
+\ancsrc{B06}{D12, S119 and S121}

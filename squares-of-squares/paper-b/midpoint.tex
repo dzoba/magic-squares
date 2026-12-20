@@ -1,0 +1,150 @@
+\section{Quadratic points on the midpoint surface}\label{sec:midpoint}
+
+On $E_1=\cE_1:y^2=x^3-x$, let $W_{\rm mid}\subset E_1^3$ be the closure of
+triples with finite abscissas $x_-+x_+=2x_0$. Thus $x_j=x_0+jt$ with
+$t=(x_+-x_-)/2$.
+
+\subsection{The nine elliptic cosets}
+\begin{proposition}[BC114]\label{prop:ku}
+Over $\Qbar$, the reduced Kawamata--Ueno locus of $W_{\rm mid}$ is the union
+of the three coordinate axes and the six elliptic curves
+\[
+ (aP,P,bP)\quad (a,b\in\{1,-1\}),\qquad
+ (P,T,sJP)\quad (s\in\{1,-1\}),
+\]
+where $T=(0,0)$, $J(x,y)=(-x,iy)$ and $P\in E_1$. Every grid with nine
+nonzero, pairwise distinct squared entries avoids this union.
+\end{proposition}
+\begin{proof}
+Each of the three cubics $(x_0+jt)^3-(x_0+jt)$, $j=-1,0,1$, has a
+linear factor of odd valuation in it alone. The affine cover is therefore
+irreducible. The projective midpoint equation forces a pole in at least
+two coordinates, giving the three boundary axes. An abelian surface
+translate would equal the whole surface. It would then contain the
+origin and be a subgroup containing all three axes, which generate $E_1^3$.
+
+Parametrize an elliptic coset meeting the finite chart by isogenies and
+translations $P\mapsto \alpha_j P+c_j$, allowing constant coordinates.
+This parametrization by $E_1$ follows by composing with the dual of a
+nonconstant projection. At poles the leading abscissa coefficients are
+proportional to $\alpha_j^{-2}$, with $\alpha_j\in\Z[i]$. If the middle
+coordinate varies, a pole shared with just one outer coordinate would
+require a square root of $2$ in $\Q(i)$. Thus all middle poles are
+triple poles. The outer leading coefficients have nonzero sum there, so
+there are no further outer poles. Translating a common pole to the origin
+and dividing out the common kernel leaves relative units $a,b\in\Z[i]^\times$
+with $a^{-2}+b^{-2}=2$. Both are signs. For constant finite middle
+coordinate the outer poles coincide and their leading terms cancel.
+The relative unit is $\pm i$, giving middle abscissa zero and middle
+point $T$. Finally, a grid with $euv\ne0$ has distinct finite abscissas
+$(e+jv)/u$ and nonzero middle abscissa. These exclude every listed coset.
+\end{proof}
+
+Under coordinatewise doubling each coset has sixteen elliptic preimages, each mapping onto the coset with degree four. These account for the $48+64+32$ translates of BC52. Here the grid progressions have step $u$ and normalized midpoint spacing $t=v/u$. Section~\ref{sec:fixedspacing} instead uses progressions of step $v$.
+The axes give boundary curves. Moving signed images give sixteen conics
+on $v=0$ per diagonal and eight elliptic quartics on $e=0$ per CM graph.
+Sol-3 recovered all $144$ labels
+\ancsrc{C01}{144 labels}
+and checked the closed correspondence at the boundary
+\ancsrc{C02}{Completeness and signed pullbacks}.
+These are the exceptional cosets for the conditional effective-Faltings approach
+to mixed rank. The height inequality has its own exceptional set.
+
+\subsection{A conditional height inequality}
+Let $W$ be the smooth minimal model of $W_{\rm mid}$. The plane with
+coordinates $[X:T':Z]=[e:v:u]$ records $x_j=(X+jT')/Z$. The three radicals
+of $x_j^3-x_j$ give a degree-eight cover, branched over nine affine lines
+and the line at infinity. On the blowup of the five triple points and three
+quadruple points, the branch components meeting at each crossing have
+independent inertia labels in $(\Z/2)^3$. The normalized cover $\pi_W$ is
+smooth. On the blown-up plane let $L$ be the line pullback and $F_j$
+the exceptional curves over $X+jT'=Z=0$. Ramification gives
+\[
+ K_W=\pi_W^*\bigl(2L-\tfrac12\textstyle\sum_j F_j\bigr),
+ \qquad K_W^2=8(4-3/4)=26 .
+\]
+The character decomposition gives $(p_g,q,\chi(\mathcal O_W),e_{\rm top})
+=(6,3,4,22)$. The simultaneous-sign quotient in Section~\ref{sec:cusp}
+has $K^2=4$. BC107 includes the divisorial ramification lost on passage
+to that quotient.
+
+\begin{theorem}[BC107, conditional]\label{thm:wmid}
+Assume there are constants $c,\delta>0$, $C$, and one fixed proper closed
+subset $Z_0\subsetneq W$ such that, for every $P\in W(\Qbar)\setminus Z_0$
+with $[\Q(P):\Q]\le2$,
+\begin{equation}\tag{$W_{c,\delta}$}\label{eq:W}
+ \delta h_{K_W}(P)\le c\,d(P)+C,\qquad
+ d(P)=\frac{\log|\operatorname{Disc}(\Q(P))|}{[\Q(P):\Q]} .
+\end{equation}
+Then there are finitely many primitive proper mixed-rank nine-squares.
+If $\delta>c/4$, there are finitely many primitive proper nine-squares
+at all axial ranks.
+\end{theorem}
+\begin{proof}
+Orient $u,v>0$, taking $u$ of rank two in the mixed case and either
+direction otherwise. Then $e>u+v$ and $e-v$ is the smaller outer midpoint.
+The triple on $\cE_{d_u}$ transports to $P_u\in W$ over $\Q(\sqrt{d_u})$.
+Since $\rk E_1(\Q)=0$
+\ancsrc{B19}{Character curves},
+Theorem~D gives $d_u>1$. The nonzero ordinates make this the exact field.
+With $H=\log e$ and $C_u$ as in Section~\ref{sec:rank-corner},
+the three exceptional heights are
+$H-h_{\PP^1}([e+jv:u])+O(1)$. Using
+$\prod_j\gcd(e+jv,u)=C_u^2$ and $C_u^2\le u/d_u$ gives
+\begin{align*}
+ h_{K_W}(P_u)&=\tfrac32H+\tfrac12\log(e-v)-\log C_u+O(1)\\
+              &\ge\tfrac32H+\tfrac12\log d_u-O(1),\qquad
+ d(P_u)=\tfrac12\log d_u+O(1).
+\end{align*}
+Off $Z_0$, \eqref{eq:W} gives $3\delta H\le(c-\delta)\log d_u+O(1)$.
+S25 gives $\log d_u=o(H)$ on an unbounded mixed sequence. At all ranks
+$0\le\log d_u\le H$, which bounds $H$ for $4\delta>c$ (also when
+$c-\delta\le0$). Bounded centre leaves finitely many grids.
+
+The proper closed plane image of $Z_0$ pulls back to finitely many
+points and curves on the original signed surface. Theorem~A excludes
+proper grids on low-genus components. Faltings over one fixed number
+field gives finiteness on the other normalizations. Singular points add
+only finitely many images.
+\end{proof}
+
+Above $3x_0\pm t=\pm1$ the rank-one quotients of model $960\mathrm{l}4$
+lift to curves of geometric genus five on $W$. On $3x_0+t=1$, a rational
+multiple on the quotient has parameter $a=p/q$ in lowest terms, with
+$x_0=(1-a^2)/(a^2+2)$ and $t=1-3x_0$. The quadratic lift $P$ has field
+squareclass represented by $3\eta(p^2-q^2)(p^2+2q^2)$, $\eta\in\{1,6\}$,
+so $d(P)\le2h(a)+O(1)$. The map $a\mapsto(x_0,t)$ has degree two onto
+the plane line, which misses all three blowup centres at infinity.
+Thus $h_{K_W}(P)=4h(a)+O(1)\ge2d(P)-O(1)$.
+Ratios for multiples $2$ through $10$ are finite observations.
+A matching discriminant lower bound after removing square factors is unknown.
+Since $h(a)$ is unbounded, $2\delta>c$ forces the genus-five curve over $3x_0+t=1$ into the exceptional set of \eqref{eq:W}. The same holds for the other signed lines by symmetry.
+These curves carry no proper grids and differ from the nine elliptic cosets.
+\ancsrc{B31}{\S\S1--3}
+
+If valid, Theorem~A of the unrefereed December preprint \cite{Vojta2026}
+would supply \eqref{eq:W} on $W/\Q$ with empty boundary, degree bound two
+and big error bundle $K_W$. Using the same height on both sides gives
+$c=1$, $\delta=1-\varepsilon$ off a fixed proper closed set.
+Taking $\varepsilon=1/2$ gives $4\delta>c$. The original Vojta coefficient
+$c=2$ would also suffice for smaller $\varepsilon$.
+Fixed-field finiteness alone gives no such discriminant control.
+
+Before 11 December 2026 the BC108(3) audit found no proved \eqref{eq:W}
+for dimension and degree bound both at least two. Vojta's curve theorem uses
+$d_a(P)\ge d(P)$. Since $W$ is of general type with two-dimensional
+image in $E_1^3$, Cadorel, Deng and Yamanoi \cite[Theorem~A]{CDY} give
+a fixed proper closed subset $\Xi\subsetneq W_{\mathbb C}$. Let $f$ map
+a Riemann surface holomorphically to $W_{\mathbb C}$, with a proper
+surjective holomorphic map $\nu$ from that surface to $\{|z|>a\}$, $a>0$.
+If the image of $f$ is not contained in $\Xi$ and
+$N_{{\rm ram}\,\nu}(r)=O(\log r)+o(T_f(r))$ outside a set of finite measure,
+then $f$ has no essential singularity above infinity.
+The quadratic field-discriminant estimate remains an additional arithmetic input.
+
+Fix a smooth projective curve $C/\Q$ of genus $g\ge2$ with a rational involution.
+For its twists by nonzero squarefree integers $d$, the O7 audit proves
+$M(C_d)\le4(g+1)(g-1)^2\log|d|+O_C(1)$ for the Garc\'ia-Fritz--Pasten
+constant. Applying the point-height bound also requires a subgroup $H$ defined over the ground field on the twist,
+$\tau(g,\operatorname{rank}J_d(\mathbb Q),\#H)>0$, and a rational point with trivial $H$-stabilizer. For $d\ne1$, a subgroup $H\leq\operatorname{Aut}_{\mathbb Q}(C)$ acts by rational automorphisms on $C_d$ under the twisting identification precisely when every element of $H$ commutes with the twisting involution. For $d=1$, every such $H$ acts on $C_1=C$.
+\ancsrc{B32}{\S\S1--3}

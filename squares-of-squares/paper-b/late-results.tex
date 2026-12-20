@@ -1,0 +1,119 @@
+\subsection{Bounds and limits after the coefficient estimates}\label{sec:late-results}
+
+At all axial ranks along any infinite sequence of distinct primitive proper
+grids, S128 and S129 (BC104) give
+\[
+ \liminf\frac{\log\max(u,v)}{\log e}\ge\frac{16}{17},
+ \qquad
+ \liminf\frac{\log\min(u,v)}{\log e}\ge\frac{16}{21}.
+\]
+If both total remainders $D_u=u/C_u^2$ and $D_v=v/C_v^2$ are $e^{o(1)}$,
+the second bound improves to $11/13$ without a real interior hypothesis.
+Here $C_v$ is defined analogously to $C_u$ in Theorem~\ref{thm:both-two}.
+On the degree-$64$ signed surface (plane map of degree $256$), compare
+fixed big divisors with archimedean heights of the equal-root point,
+row-equality conics and their strict transforms at progression nodes.
+Theorem~A and Faltings handle the exceptional sets.
+\ancsrc{B66}{S128}
+\ancsrc{B65}{S129}
+
+At all axial ranks take a subsequence with limits $G$ of the normalized
+Gram in Section~\ref{sec:d12-limits} and $g_b$ of the twelve normalized
+off-axial logarithmic root gcds. With $s_j=1-2G_{jj}$, S130 gives
+\[
+ \sum_j s_j^2+8\sum_{j<k}G_{jk}^2+4\sum_b g_b^2\le1.
+\]
+The weights are from self-intersections of progression exceptional, mixed
+elliptic and transverse exceptional classes on a fixed smooth model of the full
+signed cover. Mixed limits attain equality by the S119 projector and vanishing
+off-axial gcd limits.
+\ancsrc{B46}{S130}
+
+For $X\ge2$ and $b\ge1$, S132 bounds the number of primitive proper mixed
+grids up to symmetry with $e\le X$, $B\ge b$ by
+\[
+ A Y(1+\log Y)^{k-1},\qquad Y=X^{8/(3\sqrt3 b)},
+\]
+for absolute $A,k$. The denominator inequality gives $d_u\le Y$.
+BC52 and full two-descent give a divisor-function majorant summed over
+those twists. On an infinite sequence of distinct mixed grids $B=o(\log e)$ since
+$B\to\infty$, $d_u\to\infty$ by F and $B\log d_u=O(\log e)$.
+\ancsrc{B60}{S132}
+
+\subsection{The elliptic gcd condition and the infinity cusp}\label{sec:cusp}
+
+\emph{Conditional criterion (S131, BC104).}
+Over $k=\Q(i)$ blow up $\cE_1^2$ at $(O,O)$ and $(O,T_0)$, $T_0=(0,0)$.
+Write $J$ for the sum of exceptional curves. Suppose off a fixed proper
+closed subset of this blowup, at degree at most two over $k$,
+\[
+ h_J(\widetilde P)\le
+ \kappa\bigl(\widehat h(P_1)+\widehat h(P_2)\bigr)+d(P)+O(1),
+ \qquad 0\le\kappa<\frac{5-\sqrt{21}}4 .
+\]
+Here $P$ is the projected pair and $d(P)$ the absolute logarithmic
+discriminant divided by the absolute field degree. As the canonical class
+is $J$, bounded-degree Vojta would suffice \cite[Conjecture 14.8]{Levin2009}.
+S131 then gives conditional finiteness at all axial ranks, with no
+unconditional bound or nonexistence conclusion.
+\ancsrc{B67}{S131}
+
+If valid, Theorem~A of the unrefereed December preprint \cite{Vojta2026}
+supplies this estimate on the smooth blowup over $k$ with empty boundary,
+degree bound two and a fixed proper exceptional set. Use the pullback of the
+product polarization as big error bundle, of height
+$\widehat h(P_1)+\widehat h(P_2)+O(1)$, and tolerance
+$1/20<(5-\sqrt{21})/4$. Off the exceptional divisors the point field is
+unchanged, with coefficient one on the normalized discriminant.
+General type is unnecessary.
+
+\emph{Varying twists (D3, BC105).} For $b(P)$ the square root of the
+reduced denominator of $x(P)$ and canonical height for $[O]$, the ratio
+\[
+ \frac{\log\gcd(b(P_1),b(P_2))}
+      {\widehat h(P_1)+\widehat h(P_2)}
+\]
+tends to $1/2$ in the undoubled family built from $288\mathrm{b}2$ and has
+liminf at least $1/4$ in the doubled family built from a rank-one curve of
+conductor $101568$. In the latter, the logarithm of the twist is at most
+$(1/4+o(1))$ times the height sum. This obstructs uniform saving below
+$1/4$ on unrestricted doubled pairs with varying twists. S131 retains its
+discriminant term. D3 gives no counterexample with subpower twist and full grid coupling.
+
+D3 excludes every proper grid of relation norm $B\ge2$ with
+$u/e\le1/(4B^2)$ and $v/e\le1/(4B)$. Together with S132 this gives
+finiteness in the mixed region $u\le c e/(\log e)^2$ and
+$v\le c e/\log e$, for any fixed $c>0$. Along mixed sequences within a
+fixed relation hyperplane, the Euclidean coefficient norm is
+$o(\sqrt{\log e})$. D3 also identifies a nondegenerate $22$-dimensional
+intersection subspace for the limiting divisor calculation, bounds the cone
+openings in the S11 and S18 arguments by $1/4$ and $1/7$, and identifies
+the tight MID denominator row as an identity. These method-specific bounds
+leave the mixed case open.
+\ancsrc{B34}{Theorems 1--3}
+
+The smooth minimal model of the simultaneous-sign quotient of the midpoint surface
+(Section~\ref{sec:midpoint}) has $K^2=4$, $p_g=3$, $q=0$.
+For midpoint abscissas $x_-,x_0,x_+$ put $t=(x_+-x_-)/2$.
+The corrected genus-one lines $3x_0\pm t=\pm1$ have rank-one model
+$960\mathrm{l}4$ and infinitely many rational points. No proper grid lifts
+there since nondegenerate points have $|x_0|<1$. The D3 erratum withdrew
+the original $2$-adic insolubility claim.
+\ancsrc{B34}{Theorem 4 and erratum}
+
+\subsection{Feasibility of the compiled mixed limit system}
+
+D9 (BC106) compiled the necessary limit constraints through S132 in $67$
+checks. Both witnesses have limit $(u/e,v/e)=(1/3,1/4)$.
+The first has signed unit relation approximately $(0.400650,-0.823990,0.400650)$
+and zero period quotient, exactly $w\cdot(\ell_-,\ell_0,\ell_+)=0$.
+The second has unit relation $(2,-2,1)/3$, rational prime-class masses and
+period quotient from the real logarithms at that shape. Both use the referee's nonresonant subsequence convention. They are compatible with the S11 and S18 inequalities provided their unspecified normalized spectral-gap constants are below $1/5$ and $1/8$, respectively.
+S130, the opposite-side MID Lemma 2.1 floor, the MID2 regulator row and
+the S6 lower bound are tight on every mixed limit.
+
+These limit data establish feasibility under those qualifications. They give
+neither grids nor sequences of grids. The inequalities alone cannot prove
+mixed finiteness.
+\ancsrc{B09}{D9}
+\ancsrc{B30}{Verdict and notes}

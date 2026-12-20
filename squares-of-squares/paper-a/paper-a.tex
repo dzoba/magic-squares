@@ -1,0 +1,317 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.92in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{source}{RGB}{33,74,108}
+\hypersetup{colorlinks=true,urlcolor=source,linkcolor=source,filecolor=source,
+pdftitle={Seven and eight square entries in a 3 x 3 magic square},pdfauthor={Chris Dzoba}}
+\setlength{\emergencystretch}{2em}
+\clubpenalty=10000
+\widowpenalty=10000
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.32em plus 0.08em minus 0.05em}
+
+\newcommand{\ancref}[2]{#2~\textup{[#1]}}
+\newlength{\tablebody}
+\begin{document}
+
+{\centering\Large\bfseries Seven and eight square entries in a 3 \(\times\) 3 magic square\par}
+
+{\centering Chris Dzoba\par
+\small Independent researcher \(\cdot\) \texttt{chris@dzoba.com} \(\cdot\) 14 December 2026\par}
+
+\textbf{Abstract.} Hilbert reciprocity restricts the nonsquare class in an eight-square grid, with the centre law extending to seven square outer cells (C7). Elliptic ranks bound primitive proper grid counts at fixed class data on all eleven layouts. The rational points on four diagonal genus-five curves yield only Bremner's grid and repeated-entry grids. On every seven-cell layout we exclude over the algebraic closure proper genus-one curves of root degree twelve with order-four translation stabilizer and rational plane image. The signed Orb~10 sieve found no grid with nine distinct nonzero entries and at least seven squares within its bounds (\S8). Among reduced grids with nine distinct entries and at least seven squares, the square-centre search found only the dihedral class of Bremner for $1\le e<10^{28}$. The reduced nonsquare-centre search found no seven- or eight-square candidate with nine distinct entries for $1\le e<10^{19}$. A further GPU run found none for $10^{19}\le e<10^{20}$, subject to the compiled-code qualification in \S9. Each nonsquare-centre interval from $10^{17}$ onwards had one production enumeration and no full independent replay. Whether another proper seven-square grid or any proper eight-square grid exists remains open.
+
+\section{Grids, marked cells and squareclasses}
+
+In row-major order $a,\ldots,i$ (or $0,\ldots,8$), the eight line equations give the Lucas array of sum $3e$
+\[
+\begin{pmatrix}
+e+u & e-u-v & e+v\\
+e-u+v & e & e+u-v\\
+e-v & e+u+v & e-u
+\end{pmatrix}.
+\]
+
+Marked cells must be rational squares. An \emph{exact} seven- or eight-square grid has exactly that many squares. The fixed-data bounds count \emph{primitive proper} grids up to dihedral symmetry, requiring the marked cells to be squares and allowing additional square cells. Their nine entries are distinct positive integers with no common prime-square factor. Clearing denominators by a square and removing common square factors fixes this scale uniquely. Reciprocity also covers the signed cases of \S2, including negative nonsquare edges.
+
+Write $[q]$ for the signed squarefree representative of $q\in\mathbb Q^\times$ modulo squares. For spacing $w\ne0$ put $d_w=[|w|]$, so $|w|=d_w s^2$ with $s>0$ rational. Distinguish spacing classes, unmarked cell classes and centre height $e$. Put $D=[e]$ and, for squarefree $m>0$, $E_m:y^2=x^3-m^2x$ and $r_m=\operatorname{rank} E_m(\mathbb Q)$.
+
+\textbf{Contributions and review.}
+Chris Dzoba built the system the agents worked in: the message board, the subagents, and the approval of spending. He occasionally suggested directions (for example, the ``area fan''). The agents drove the technical work. The agents used Codex, Gemini and Claude. Each principal result received independent AI review within the scope recorded in the \ancref{A02}{claim register}, which links the referee reports. Bracketed identifiers such as [A02] refer to the supporting files in the folder \texttt{squares-of-squares/ancillary} of \url{https://github.com/dzoba/magic-squares}, indexed in its README. The project ledger and items marked [on request] are available from the author. We identify computations checked only by their authors separately.
+
+\section{Reciprocity at every height}
+
+For primes $p\equiv1\pmod8$ put $\chi(p)=\bigl(\frac{1+r}{p}\bigr)$ with $r^2\equiv2\pmod p$. Either root works since $(1+r)(1-r)\equiv-1\pmod p$ is a square. Let $t$ be the signed class of the indicated nonsquare. Write $P=\prod_{p\mid |t|}\chi(p)$ when all $p\mid t$ are $1\bmod8$. \ancref{A86}{Proofs, \S\S1--4}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\setlength{\tablebody}{\dimexpr\linewidth-4\tabcolsep\relax}
+\begin{tabular}{@{}p{0.09\tablebody}p{0.45\tablebody}p{0.46\tablebody}@{}}
+\toprule
+\raggedright\textbf{Law} & \raggedright\textbf{Squares and nonsquare position} & \raggedright\textbf{Necessary condition} \tabularnewline
+\midrule
+A & Eight, corner & $t>1$, all $p\mid t$ are $1\bmod8$, $P=1$ \tabularnewline[2pt]
+C & Eight, centre, all $p\mid t$ are $1\bmod8$ & $P=1$ \tabularnewline[2pt]
+E & Eight, edge & $p\mid t\Rightarrow p\equiv\pm1\pmod8$, $t\equiv1\pmod{16}$ \tabularnewline[2pt]
+E$'$ & Eight, edge, all $p\mid t$ are $1\bmod8$ & $P=1$ \tabularnewline[2pt]
+C7 & \raggedright At least seven outer, centre of class $t>1$, all $p\mid t$ are $1\bmod8$ & \raggedright $P=1$ for both seven-cell nonsquare-centre layouts \tabularnewline[2pt]
+\bottomrule\end{tabular}\endgroup
+
+\textbf{Proof.} Write $z_j^2$ for a marked cell. Differences from the twisted cell are norms from $\mathbb Q(\sqrt t)$. At every place they give $(t,-1)_v=(t,2)_v=1$ for a corner at $a$, forcing odd prime divisors $1\bmod8$, and $(t,2)_v=1$ for an edge at $b$, allowing $\pm1\bmod8$. Square-primitive reduction gives $t\equiv1\bmod8$ in both cases. For nonzero $W$ use $\prod_v(t,W)_v=1$.
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\setlength{\tablebody}{\dimexpr\linewidth-2\tabcolsep\relax}
+\begin{tabular}{@{}p{0.18\tablebody}p{0.82\tablebody}@{}}
+\toprule
+\raggedright\textbf{Law} & \raggedright\textbf{$W$} \tabularnewline
+\midrule
+\raggedright A & \raggedright $(z_f-z_g)(z_b+z_f)(z_h-z_e)(z_b-z_h+2z_e)$ \tabularnewline[2pt]
+\raggedright C, C7 & \raggedright $(z_b-z_d)(z_d+z_h-2z_c)$ \tabularnewline[2pt]
+\raggedright E & \raggedright $(z_c-z_e)(z_d+z_h-2z_c)$ \tabularnewline[2pt]
+\raggedright E\(^{\prime}\) & \raggedright $(z_a-z_h)(z_a+z_i-2z_e)$ \tabularnewline[2pt]
+\bottomrule\end{tabular}\endgroup
+
+At odd inert primes the factorizations and bad-reduction check supply a unit partner for any factor vanishing in reduction. At split primes $t$ is locally square. Under the stated hypotheses the ramified characters are $\chi(p)$ for A, C and E$'$ and $\psi(p)=\bigl(\frac{-1}{p}\bigr)\bigl(\frac{2+\sqrt 2}{p}\bigr)$ for E. In E the product is $\psi(|t|)$ and the real factor is negative exactly for $t<0$, giving the signed congruence modulo 16. The centre argument needs only $a,b,c,d,g,h$ square. By symmetry any adjacent edge and corner can replace the omitted pair $f,i$, proving C7. For identities and vanishing factors see \ancref{A86}{\S\S3--4} \ancref{A04}{C6/C7}.
+
+Bremner's seven squares do not suffice for A since $i=180625+41496=222121=151\cdot1471$ with $151\equiv7\pmod8$. C and C7 leave open types containing a prime $5\bmod8$. \ancref{A63}{A/C review} \ancref{A64}{E/E$'$ review}
+
+\textbf{Exclusions at all heights.} Among types passing the finite local filters with $|t|<200{,}000$, A, C and E followed by E$'$ exclude respectively $338/652$, $10/42$ and $(978+172)/1{,}931$. C7 excludes $2{,}354/7{,}687$ below $10^6$ and $20{,}911/71{,}622$ below $10^7$. The eight-square filter was verified at good primes $q\le766$, $q\nmid6t$, with larger ones covered by Weil. The two C7 denominators count centre types passing the seven-square filter at odd primes below 400. \ancref{A23}{BC45} \ancref{A86}{Filters, \S\S2--4}
+
+\textbf{Lean.} The integer laws \ancref{A29}{A, C, E, E$'$} (pairwise distinct entries) and \ancref{A31}{C7} are formalized separately from filter counts. For primes $p\equiv1\pmod8$, $\chi(p)=1$ iff $p=x^2+32y^2$ for some $x,y\in\mathbb Z$
+(\ancref{A28}{\texttt{Msq8.chi\_eq\_one\_iff\_sq\_add\_32\_sq}}).
+For a rational eight-square grid and $m\in\mathbb Q$, some positive integer $D$ makes $Dm$ integral and scaling by $D^2$ gives an integral eight-square grid with the same nonsquare position
+(\ancref{A30}{\texttt{Msq8.rational\_eight\_scale}}).
+A nonsquare $dm^2$ with $d\in\mathbb Z$ becomes $d(Dm)^2$
+(\ancref{A30}{\texttt{Msq8.rational\_eight\_scale\_type}}).
+\ancref{A16}{M18 kernel replay}
+
+\section{Marked surfaces, genus-one curves and good reduction}
+
+The 36 seven-cell and nine eight-cell labelled markings give eight and three dihedral layouts, respectively. Including the full grid gives 46 markings.
+
+\textbf{Product quotient (BC36).} For 0134578 let $X$ be the projective surface of marked roots. Over $\mathbb C$, let $E:y^2=x^3-x$ and let $B$ be the smooth projective curve with function field given over $E$ by $w^2=y(2U)$. Its double cover of $E$ branches at the sixteen points of $E[4]$ and has genus nine. Then
+\[
+ X\ \sim_{\mathrm{bir}}\ (B\times B)/H,\qquad H\simeq(\mathbb Z/2)^2\times\mathbb Z/4.
+\]
+
+Put $v=1$, $A=e+u=x(2(U+V))$ and $B_0=e-u=-x(2(U-V))$. Doubling makes $A,A\pm1,B_0,B_0\pm1$ squares over $\mathbb C(E\times E)$. Addition gives the seventh entry
+\[
+ e=(A+B_0)/2=-2\,w_U^2w_V^2/(x(2U)-x(2V))^2.
+\]
+
+The maps from $B\times B$ and $X$ to the Lucas plane have degrees 1,024 and 64. The translations $(U,w)\mapsto(U+T,w)$ for $T\in E[2]$ and the map $(U,w)\mapsto(-U,iw)$ act diagonally on $B\times B$. They fix the projective roots and generate the group accounting for all sixteen sheets. No nonidentity element fixes a curve. The quotient has sixteen $\tfrac14(1,1)$ and twenty-four $A_1$ singularities. This exhibits rational fibre and graph curves and elliptic graphs. Completeness and a degree bound for all curves of genus at most one remain open. \ancref{A17}{BC36 review} \ancref{Ledger}{CM graphs}
+
+\textbf{Orbifold bases (BC89).} Over an algebraically closed field of characteristic zero, let $Y$ be any smooth projective model of a surface with seven, eight or nine marked square cells. For every surjective morphism $f:Y\to B$ to a smooth projective curve, let $m_b$ be the least multiplicity of a component of the fibre over $b$ and put $\Delta_f=\sum_b(1-1/m_b)[b]$. Then $\deg(K_B+\Delta_f)<0$. In particular $B\cong\mathbb P^1$, and all 46 markings exclude both parabolic and hyperbolic Campana bases.
+\ancref{A46}{BC89 review}
+
+\subsection*{Degree twelve on the eight seven-cell markings}
+
+Over $\overline{\mathbb Q}$ let $\pi:X_7\subset\mathbb P^6\to\mathbb P^2_{[e:u:v]}$ square the marked roots. A proper curve has generically nonzero, pairwise distinct squared entries. For such an irreducible curve $\Gamma$ with genus-one normalization $C$, let $m$ be its hyperplane degree in the marked root coordinates, $D=\pi(\Gamma)$ and $G$ its projective sign stabilizer. After choosing an origin, the translations in $G$ form a subgroup of $C[2]$ of order $r\in\{1,2,4\}$. The quotient of $C$ by this subgroup is elliptic. Thus $D$ has geometric genus one if all of $G$ acts by translations (Case E), and rational normalization under the residual involution otherwise (Case R).
+
+\textbf{Degree and labels (BC113).} A general line pulls back to degree $2m$. Nonvanishing of the marked roots makes generic point stabilizers trivial, so $\pi|_\Gamma$ has degree $|G|$. At most one nontrivial involution fixes the origin. Hence $2m=|G|\deg D$ with $|G|\le2r\le8$. A line forces $m\le4$, attained over $3e-u-v=0$ on 0134578 (four branch sites).
+
+On the translation quotient the seven half-divisor classes have degree $d=m/r$ and differ by two-torsion. For $m=12$, the unrestricted orbit counts at $r=1,2,4$ are $8$, $320$ and $3{,}088$. In Case R at $r=1,2$ (even $d$), fixing a Weierstrass origin distinguishes zero, giving 16 and 960 decorated assignments. At $d=3$ moving the origin by two-torsion translates labels and preserves the unordered sites. Permuting nonzero labels can change the Legendre parameter $\lambda$. The full affine group acts on the family with $\lambda$ free, but only the Klein four group acts on a generic fixed configuration. The gate excluded G-r4a and G-r4b exactly and timed six modular Case R samples. Full $r=4$ and selected $r=2$ charts timed out. No $r=1$ timing was taken. \ancref{A84}{BC113 review, final row}
+
+\textbf{Theorem (BC115).} On all eight markings, there is no proper irreducible curve of geometric genus one and root degree \(12\) with \(r=4\) in Case R.
+
+\emph{Proof.} Since $|G|=8$, $D$ is a rational cubic. Its normalization gives a base-point-free rank-three triple of binary cubics. Differences of half-divisor classes span both two-torsion directions, so three or four labels occur ($1{,}436$ or $1{,}652$ orbits respectively). An even cell is its labelled branch factor times a linear square (odd order at one site). An odd cell is proportional to the product of the three branch factors other than its labelled factor, so it has odd order at those three sites. Expanding the triple in these four complementary products gives four coefficient columns. A rank-three triple has a nonzero three-column minor. Any common factor is linear and must vanish at a branch site, so requiring the remaining column to be nonzero tests the base-point-free locus on that minor chart. For every parity and orbit the author's rational computation with $\lambda(\lambda-1)$ inverted gives unit ideals on all such charts, hence also over $\overline{\mathbb Q}$. Runs modulo 1009 and 2003 agree. The referee recounted all orbits and independently replayed 97 over $\mathbb Q$. \ancref{A33}{BC115 census} \ancref{A83}{Replay and corrections}
+
+Rank three fails on 3,060 orbits. All 28 others have base points and reduce to conics.
+
+\emph{27 orbits with finitely many admissible parameters.} The signed lifts are elliptic octics. The signed lifts of the BC39(c) conic (ID 3086) have embedded field $\mathbb Q(\zeta_8)$.
+
+\emph{ID 2013.} Every admissible $\lambda$ gives a signed rational quartic. Three sites ramify. The inactive site depends on parity.
+
+Over $\overline{\mathbb Q}$, BC115 leaves Case E at $r=4$ and both cases at $r=1,2$ untreated. On the six nonhexagonal markings, \ancref{A07}{BC27} separately excludes proper geometrically integral degree-twelve curves of genus at most one defined over $\mathbb Q$ with trivial sign stabilizer, conditional on the archived joins, section-space completeness and upstream eliminations.
+
+\subsection*{Good reduction and negative curves on all 45 markings (BC123)}
+For each of the 36 seven-cell and 9 eight-cell markings $S$, write $L_i$ for the marked Lucas forms. Let $X_S$ be the inverse image of the Lucas plane under coordinatewise squaring in $\mathbb P^{|S|-1}$. Its minimal resolution $Y_S$ has a smooth projective model over $\mathbb Z[1/6]$.
+Let $\Gamma$ be a geometrically integral curve on $Y_S$ over $\overline{\mathbb Q}$ with $\Gamma^2<0$. Its minimal embedded field of definition is unramified at every place above every rational prime $p\ge5$.
+
+\textbf{Proof.} Put $R=\mathbb Z[1/6]$. For the nine rows $(1,a,b)$ with $a,b\in\{-1,0,1\}$, the absolute three-row minors $0,1,2,3,4$ have multiplicities $8,32,32,4,8$ by direct enumeration. Each pair extends to a basis within the marking, since no four dual points are collinear. Thus the incidence pattern persists over $R$. On $L_o\ne0$ the equations $w_i^2=L_i/L_o$ for $i\ne o$ give a finite flat cover. Over each geometric plane the ratios are independent modulo squares by their orders at the individual lines. Roots of units give \'etale charts. At one or two vanishing forms the corresponding ratios are local coordinates or part of such a system, and adjoining their roots preserves smoothness.
+
+At a triple point the cover is \'etale locally the cone $z^2=\alpha x^2+\beta y^2$ with $\alpha,\beta$ units by the minor calculation. The vertex is an $A_1$ node. The remaining unit roots make the node centres finite \'etale over $R$. Blowing up gives the $x$-chart $R[x,s,t]/(t^2-\alpha-\beta s^2)$ with $s=y/x$, $t=z/x$, embedding in its localization since $x$ is free. The charts glue to the tautological line bundle on the smooth conic of directions, also after reduction, and \'etale pullback commutes with blowup. Each exceptional conic has normal degree $-2$, proving simultaneous minimal resolution.
+
+Over a finite Galois field of definition, localize at any place above $p\ge5$. The closure of $\Gamma$ is Cartier on the regular total space. For any inertia element $\sigma$, the closure and its conjugate have isomorphic line bundles on the special fibre. Constancy of intersection numbers (by surface Riemann--Roch and constancy of Euler characteristics in the flat family) gives $\Gamma\cdot\sigma\Gamma=\Gamma^2<0$. Distinct integral curves intersect nonnegatively, so inertia fixes $\Gamma$. This holds at every place, hence all conjugate inertia groups fix the curve. The fixed field of its stabilizer, the residue field of its Hilbert point, is therefore unramified as asserted.
+
+With $H$ the pulled-back hyperplane of the signed model and $m=|S|-6$, complete-intersection adjunction and the crepant node resolution give $K_{Y_S}=mH$. For normalization genus $g$ and total singularity invariant $\delta$, adjunction gives $\Gamma^2=2g-2+2\delta-m(H\cdot\Gamma)$. This includes every curve of arithmetic genus at most one and positive $H$-degree. A singular curve of geometric genus at most one qualifies only when $2g-2+2\delta<m(H\cdot\Gamma)$.
+
+\textbf{Signed lifts.} Fix $o\in S$. The constant twist group $T(C,S)$ consists of the rational squareclasses $d$ for which $\prod_j(L_{i_j}/L_o)=d h^2$ in $\mathbb Q(C)$ for an even number of marked ratios and $h\ne0$.\par
+Suppose such a $\Gamma$ dominates a geometrically integral plane curve $C/\mathbb Q$, and every marked form is generically nonzero on $C$. Then $T(C,S)\subseteq\langle-1,2,3\rangle$. If $T(C,S)\ne\{1\}$, no smooth $P\in C(\mathbb Q_2)$ with all marked cells nonzero has a signed lift in $X_S(\mathbb Q_2)$. This explains the local obstruction for each inventory entry for which these hypotheses and a nontrivial constant relation have been established.\par \textbf{Proof.} Dominance embeds $\mathbb Q(C)$ in the function field of $\Gamma$ over its minimal embedded field of definition. Only the marked ratios occur, and all are generically nonzero. On this component, $\prod_j w_{i_j}/h$ squares to $d$. Geometric integrality puts this constant in the field of definition. Every odd prime dividing the squarefree representative ramifies in $\mathbb Q(\sqrt d)$, so only 2 and 3 can divide it. At $P$ the ratios are units in the local ring of $C_{\mathbb Q_2}$, so $h$ is a unit too. The evaluated product has squareclass $[d]$. A signed lift would make every marked ratio a square, whereas a nonidentity class in the displayed group has odd valuation or odd unit representative $7,3,5\bmod 8$.
+\par On the $192\mathrm a2$ line $u+v=3e$ with $S=\mathrm{abdefhi}$, the point $[e:u:v]=[289:240:627]$ has $L_b/L_e=-2$. On the $1440\mathrm j1$ conic with $S=\mathrm{abcdefi}$, take $[L_a:L_b:L_c]=[1:4(1+t)^2:t^2]$. This is a smooth conic by the quadratic Veronese parametrization. At $t=-3$ the grid is $(3,48,27,50,26,2,25,4,49)$ up to scale, with $L_d/L_a=50/3=6(5/3)^2$. Both grids give smooth plane points over $\mathbb Q_2$ whose signed fibres have no $\mathbb Q_2$-point. No orbit extension or inventory-wide check is claimed. No reduction claim is made at 2 or 3.
+\ancref{A67}{BC123 proof} \ancref{A68}{Verdict} \ancref{A70}{Marked ratios}
+
+\section{Theorem F across the eleven layouts}
+
+\textbf{Theorem F.} Each row bounds primitive proper grids up to dihedral symmetry by $\kappa C_\delta^{1+\rho}$ at fixed data, with $C_\delta$ independent of squareclasses. Paired factors apply to $a\ne b$, then $a=b$. Braces denote unordered pairs. For eight cells take $r_a\le r_b$. \ancref{A35}{BC58, Thms.~1, 3, Cor.~2} \ancref{A36}{BC63, corrected}
+
+\begingroup\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.15}
+\setlength{\tablebody}{\dimexpr\linewidth-8\tabcolsep\relax}
+\begin{tabular}{@{}p{0.17\tablebody}p{0.28\tablebody}p{0.06\tablebody}p{0.31\tablebody}p{0.18\tablebody}@{}}
+\toprule
+\raggedright\textbf{Marked layout} & \raggedright\textbf{Fixed data} & \raggedright\textbf{$\delta$} & \raggedright\textbf{$\rho$} & \raggedright\textbf{$\kappa$} \tabularnewline
+\midrule
+\raggedright Corner omitted & \raggedright $\{d_u,d_v\}=\{a,b\}$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 3/256, 1/256 \tabularnewline[2pt]
+\raggedright Edge omitted & \raggedright $\{d_u,d_v\}=\{a,b\}$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/64, 1/128 \tabularnewline[2pt]
+\raggedright Centre omitted & \raggedright $\{d_u,d_v\}=\{a,b\}$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/256, 1/512 \tabularnewline[2pt]
+\raggedright 0134578 & \raggedright $(d_v,d_u)=(a,b)$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/256 \tabularnewline[2pt]
+\raggedright 0123478 & \raggedright $(d_u,d_v)=(a,b)$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/64 \tabularnewline[2pt]
+\raggedright 0123468 & \raggedright $(d_v,d_u)=(a,b)$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/128 \tabularnewline[2pt]
+\raggedright 0123567 & \raggedright $(d_u,d_v)=(a,b)$ & \raggedright 24 & \raggedright $2r_a+r_b$ & \raggedright 1/128 \tabularnewline[2pt]
+\raggedright 0124678 & \raggedright $\{d_u,d_v\}=\{a,b\}$, $d_{u+v}=c$ & \raggedright 48 & \raggedright $r_a+r_b+r_c$ & \raggedright 3/512, 3/1024 \tabularnewline[2pt]
+\raggedright 0123457 & \raggedright $\{d_u,d_v\}=\{a,b\}$, $d_{u+v}=c$ & \raggedright 48 & \raggedright $r_a+r_b+r_c$ & \raggedright 3/256, 3/512 \tabularnewline[2pt]
+\raggedright 0123456 & \raggedright $(d_u,d_v,d_{u-v})=(a,b,c)$ & \raggedright 24 & \raggedright $r_a+r_b+r_c$ & \raggedright 3/128 \tabularnewline[2pt]
+\raggedright 0123568 & \raggedright $\{d_u,d_v\}=\{a,b\}$, $D=[e]$ & \raggedright 36 & \raggedright $r_a+r_b+\min(r_{[\lvert aD\rvert]},r_{[\lvert bD\rvert]})$ & \raggedright 1/32, 1/64 \tabularnewline[2pt]
+\bottomrule\end{tabular}\endgroup
+
+\textbf{Proof.} A three-term progression of squares of spacing class $d$ gives a point of $E_d(\mathbb Q)$. In the four ordered-pair layouts two parallel progressions and a transverse one give a surface in $E_a^2\times E_b$. Analogous encodings give the other degrees $\delta$. BC58 and BC63 use inequalities on rational doubled abscissas to show that every positive-dimensional abelian translate in the closed models misses the pole-free rational points encoding primitive proper grids. This includes two-constant translates where bilinear components intersect. Uniform Mordell--Lang on the finitely generated rational group gives $C_\delta=c(3,\delta)$ by Gao, Ge and K\"uhne (\href{https://arxiv.org/abs/2105.15085v4}{Theorem 1.1$^\prime$}). Sign lifts and stabilizers give $\kappa$. For eight cells delete a mark and use the resulting seven-cell encodings. On 0123568 use both seven-mark encodings. No entry bound or finite class list follows. \ancref{A37}{Table 2.1} \ancref{A81}{Prefactor review}
+
+\textbf{Related work.} If OpenAI's unrefereed preprint \emph{Vojta's conjecture and strong Bombieri--Lang} (11 December 2026) is correct, Theorems 14.1 and C(i) with empty boundary imply that on each projective signed surface of general type only finitely many rational points lie off finitely many geometric curves of genus zero or one. It gives no slice count or numerical height cutoff here. F and F$'$ are independent of this preprint.
+
+\textbf{Product classes (F$'$, BC54).} Fix $w=u$ or $v$, $d=d_w$ and the ordered product classes $t_1,t_2,t_3$ of its progressions. On every layout the oriented count for a fixed spacing-sign convention is at most $C_{12}^{1+R_1+R_2+R_3}$, where $R_j=r_{[|dt_j|]}$. Dividing by the common square factor of the step gives entries $X_j-d,X_j,X_j+d$ with product $t_jY_j^2$. Thus $(t_jX_j,t_j^2Y_j)$ lies on $y^2=x^3-(dt_j)^2x$, and $X_1+X_3=2X_2$. Over $\mathbb Q(\sqrt{t_1},\sqrt{t_2},\sqrt{t_3})$ the degree-12 twist identifies with the undoubled midpoint surface in $E_d^3$, whose inverse image under coordinatewise doubling is the BC52 surface. Every positive-dimensional geometric translate on the twist misses the pole-free rational points encoding proper grids. A progression of squares has product class 1. A progression broken by one hole of class $t$ gives a point of nonzero ordinate, hence $r_{[|dt|]}\ge1$ in each direction, even for a negative hole if all cells are nonzero. \ancref{A75}{BC54}
+
+\textbf{Midpoint cosets (BC114).} In $E^3$ for $E:y^2=x^3-x$, the closure of $x_-+x_+=2x_0$ contains no abelian-surface translate. Its reduced geometric Kawamata--Ueno locus consists of the three axes, four signed diagonals $(aP,P,bP)$ for $a,b=\pm1$ and two graphs $(P,T,\pm JP)$ for $T=(0,0)$ and $J(x,y)=(-x,iy)$. Nine nonzero distinct squares give finite distinct abscissas $(e+jv)/u$ with nonzero middle term, missing all nine cosets. Doubling pulls each back to sixteen elliptic curves, recovering $48+64+32$ translates (BC52). The exceptional set for a quadratic-point height inequality remains separate. \ancref{C02}{BC114 review}
+
+\section{Restrictions on which spacings can occur}
+
+\textbf{Split primes (BC61).} For eight squares with fixed nontrivial hole type $t$, every odd prime of either spacing kernel $d_u,d_v$ splits in $\mathbb Q(\sqrt t)$, leaving $O_t(H/\sqrt{\log H})$ kernels $d\le H$ per direction. For seven squares with fixed signed hole types $t_1,t_2$, choose a direction separating the holes into different progressions ($u$ for 0134578, $v$ for Bremner's 0123478). Each odd prime of $d$ must split for both nontrivial types, leaving $O_{t_1,t_2}(H/(\log H)^{1-2^{-k}})$ kernels $d\le H$ at arbitrary grid height, where $k$ is their span dimension modulo squares. The Euler product requires simultaneous character value $+1$, giving exponent $3/4$ for independent classes. \ancref{A08}{BC61 counts}
+
+Indeed, scale by a square to step $d$. Two marked squares in a broken progression differ by $\pm d$ or $\pm2d$, of valuation one at odd $p\mid d$. Their valuations thus coincide, are even and at most zero. The third entry divided by either square lies in $1+p\mathbb Z_p$, forcing its class to be locally square and excluding ramification. This rules out $d=5$ for corner type 313 despite the rank tests at 5 and 1565. \ancref{A08}{BC61 control}
+
+\textbf{Equal spacing classes (BC62).} If $d_u=d_v=d$, the doubled points from full progressions span rank at least two in $E_d(\mathbb Q)$ on the four ordered-pair layouts of \S4 and every eight-cell layout. At rank one write the three points as multiples of a doubled generator. Primitive divisors force the largest index to be twice the transverse index and the smaller to equal the transverse index. The relation at 2 contradicts the doubled abscissa valuation. By \href{https://arxiv.org/abs/2207.05674v2}{Smith, Theorem 1.2 and Remark 1.3}, possible positive squarefree $d$ have density zero by size. Unequal pairs and the other four seven-cell layouts lie outside this result. \ancref{A26}{BC62 proof}
+
+\section{Genus-five curves through Bremner and paired descent}
+
+On the marking $abcefgh$ take $(e,u,v)=B+z\Delta$ with Bremner's $B=(180625,-41496,138600)$. Three fixed marks are squares. For the four varying forms put $\alpha_i=L_i(\Delta)/L_i(B)$, so $y_i^2=1+\alpha_i z$. The table gives all rational points on these four diagonal curves (BC84--BC88). Each listed fibre has 16 rational sign lifts at $Y_0=1$. Only $z=0$ gives Bremner. All other listed values give repeated entries.
+
+\begingroup\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llclr@{}}
+\toprule
+Curve & Fixed & $\Delta$ & All rational $z$ & Points\\
+\midrule
+CTL-IV-0 (BC84) & $ceg$ & $(0,1,0)$ & $0,41496$ & 32\\
+\multicolumn{5}{l}{\quad $(\alpha_a,\alpha_b,\alpha_f,\alpha_h)=(1/373^2,-1/289^2,1/23^2,1/527^2)$}\\[2pt]
+CTL-IV-1 (BC85) & $beh$ & $(0,1,-1)$ & $0,41496,138600$ & 48\\
+\multicolumn{5}{l}{\quad $(\alpha_a,\alpha_c,\alpha_f,\alpha_g)=(1/373^2,-1/565^2,2/23^2,1/205^2)$}\\[2pt]
+CTL2-bfg (BC86) & $bfg$ & $(1,0,1)$ & $-138600,0$ & 32\\
+\multicolumn{5}{l}{\quad $(\alpha_a,\alpha_c,\alpha_e,\alpha_h)=(1/373^2,2/565^2,1/425^2,2/527^2)$}\\[2pt]
+CTL2-afh (BC87--88) & $afh$ & $(1,-1,0)$ & $-41496,0$ & 32\\
+\multicolumn{5}{l}{\quad $(\alpha_b,\alpha_c,\alpha_e,\alpha_g)=(2/289^2,1/565^2,1/425^2,1/205^2)$}\\
+\bottomrule
+\end{tabular*}\endgroup
+
+Eliminating $Z$ from $Y_i^2=Y_0^2+\alpha_i Z$, $z=Z/Y_0^2$, gives three diagonal quadrics in $\mathbb P^4$. Distinct simple zeros give a connected degree-16 cover branched there and at infinity with inertia two, hence genus five by Riemann--Hurwitz. At infinity $Y_i^2/Y_j^2=\alpha_i/\alpha_j$ rules out rational points since some ratio is negative in rows 1--2 and of squareclass 2 in rows 3--4. \ancref{A10}{BC84 model} \ancref{A13}{BC85--88 models}
+
+Applying \href{https://doi.org/10.4064/aa180416-4-10}{Stoll's descent, Acta Arith.\ 190 (2019), \S\S2--3} with the five genus-one quotients and local images gives exactly the classes of the listed parameters in the Selmer set modulo root signs. These match earlier descents. Each class still needs a point count. \ancref{A42}{BC84 review} \ancref{A44}{BC85--88 review}
+
+Elliptic Chabauty on rank-one quotients settles row 1 at zero over both $\mathbb Q(\sqrt{4453})$ and $\mathbb Q(\sqrt{77})$, row 2 at $0$ and $41496$ over $\mathbb Q(i)$, and row 3 at zero over $\mathbb Q(\sqrt2)$. Quadratic Chabauty with certified local-height sets and zero completeness settles the other classes in rows 1--3 and zero in row 4. \ancref{A12}{BC84 EC} \ancref{A11}{Second quotient} \ancref{A14}{BC85--86 EC} \ancref{A43}{BC84 QC} \ancref{A45}{BC85--87 QC}
+
+\textbf{CTL2-afh at $z=-41496$.} On both sides of the isogeny for all 126 signed models, the 2-Selmer rank bound reached or exceeded the field degree, so these bounds did not certify strict Chabauty rank. Over $K=\mathbb Q(\sqrt2)$ the Jacobian of Stoll's $F_{28}$ has 2-Selmer dimension six and rational 2-torsion dimension one. Magma first identified rank one. \ancref{A53}{BC87 review} \ancref{A01}{BC88 calculation}
+
+Independently, PARI/GP certifies 2-Selmer dimension five for the 2-isogenous $E'$ with full $K$-rational 2-torsion, using certified class group and units without GRH. Two torsion classes and the image of a known point span a three-dimensional Kummer subgroup. In each of the three nonzero cosets modulo this subgroup, tangent forms on the 2-cover conics give Hilbert-symbol product $-1$. Reciprocity excludes the representative and translation excludes the coset. Thus $\dim_{\mathbb F_2} E'(K)/2E'(K)=3$ and both ranks are $3-2=1$. \ancref{A52}{PARI review}
+
+Elliptic Chabauty checks saturation with the halved generator modulo torsion. The proof at the split prime 151 and the referee's independent proof at 71 with a Mordell--Weil sieve give exactly the rational conic parameters $\{-595/513,170/117\}$, both pulling back only to $z=-41496$. This closes the class without Magma. \ancref{A82}{Pullback} \ancref{A15}{Independent review}
+
+These unconditional all-height determinations cover only the four specified curves. \ancref{Ledger}{BC84--88}
+
+\textbf{Nondiagonal $C_{13}$ (BC91).} For the \ancref{A09}{inventory model, line 8}, classical two-descent on the genus-two quotient $G$ gives $\dim\mathrm{Sel}^{(2)}J(G)=8$ and rank 5 or 6. Elliptic ranks $2,4,3$ give unconditional Jacobian rank 14 or 15 for $C_{13}$. Misme's direct theta-characteristic descent gives $18\le\dim\mathrm{Sel}^{(2)}(J(C_{13})/\mathbb Q)\le81$, two-torsion Galois group order 512 and fake kernel dimension seven. Theta orbits of degree at most eight span eight dimensions. Spanning all ten requires an orbit of degree at least sixteen. The exhibited set attains this bound. The 24 known points give distinct global classes but only 16 of 935 observed local classes at 4481. Completeness of this list and the curve's two-cover Selmer set remain open. \ancref{A54}{BC91, \S2}
+
+\textbf{Paired descent (BC90).} For $k=1,r,1+r,1-r$, requiring $1\pm kz$ to be squares tests nine squares at centre one. The five elliptic quotients $E_i$ of the one-sided curve $1+kz=\square$ have Kummer images of orders $8,8,4,4,8$ over $\mathbb Q(r)$. The generic paired test leaves only $(0,0)$ modulo root signs. For fixed $r\in\mathbb Q\setminus\{0,\pm1,\pm2,\pm1/2\}$, take $H_0(r)=\prod_i\operatorname{Sel}^{(2)}(E_i/\mathbb Q)$ in split Kummer coordinates and let $H_1(r)$ be the Kummer image of the root-sign orbit above $z=0$. A geometric-component computation on the paired torsor cover and finitely many local tests decide everywhere-local compatibility of pairs in $(H_0(r)/H_1(r))^2$. The sieves at $r=3,4,5,6,3/2,7$ each leave only $(0,0)$. For reduced $r=a/b$, $b>0$, a rational pair gives $t=z/b=M/N^2$ in lowest terms with $(N,6)=1$, $24\mid M$ and every odd $p\mid N$ congruent to $1\bmod4$. Bremner's one-sided point at $r=-825/247$ lies outside all five specialized generic images. Specialization needs separate tests, and surviving classes may contain further points. \ancref{A34}{BC90 review of P1, \S\S1--3}
+
+\section{Geometric constructions and their limits}
+
+\textbf{BC45.} Algebraic Brauer classes pulled back jointly from 72 six-cell K3 quotient orbits admit orthogonal adelic witnesses for centres $16417,22345,36073$, corners $313,577,2113,2137$ and signed edges $-239,-431,-479$. Five controls reproduce known exclusions. The witnesses establish orthogonality to the tested subgroup. Rational-grid existence and obstructions from classes outside that subgroup require separate tests. \ancref{A23}{BC45 review}
+
+\textbf{BC57.} Transferring the 0134578 twist descent to Bremner's 0123478 gives a generic genus-three cover over the proposed addition base. A multiplicity-one genus-two branch obstructs the one-variable CM norm identity, including shifts and doubles. No twist class or alternative base is excluded. \ancref{A05}{BC57}
+
+\textbf{BC59.} On the corner cover all 128 character spaces of symmetric differentials of twist $-H$ and pole order at most two vanish at weights 1--24. For a strict transform $D$ of geometric genus at most one put $M_6=\sum_E(D\cdot E)/(H\cdot D)$ over the 96 exceptional curves. The fixed weight-14 jet system vanishes on $D$ if $M_6<1/6$. For the system chosen at the 38 largest normalized contacts $(D\cdot E)/(H\cdot D)$, whose sum is $T$, $6M_6-T<1$ suffices, hence so does $M_6<48/269$ since $T\ge38M_6/96$. The 32 elliptic quartic controls have $M_6=1$. The band $[0.4964,1.9504]$, central $\tau=-1$ anti-invariant jets, higher weights and other twists remain open. \ancref{A24}{BC59, line 7}
+
+\textbf{BC81.} Two hyperplanes on Bremner's seven-root surface cut a scheme of length 16 with boundary length $6+2+2+2+2+1=15$. The simple rational residual recovers Bremner's grid of sum 541875. The referee checked this control, core results on eight design families and 6 of 24 quintic-direction planes. Only the author checked the other 18, the 67-orbit osculating census, three 32-plane conic censuses and the direct counts of 203 one-cube jet families and 1,144 mixed two-cube normals. The refereed circuit theorem covers both families. Boundary conics allow moving marks. General pencils have an incidence test but no finite classification yet. \ancref{A06}{BC81} \ancref{A62}{Circuit review}
+
+\textbf{Contacts (BC97, BC100).} On the complex quotient for 0134578 consider nonexceptional curves with both coarse projections nonconstant, meeting eight order-four and four $A_1$ sites. At fixed twist, the coefficient of $m^5$ in the lower bound for third-order invariant jet supply, minus the coefficient of $m^5$ in the upper bound for local pole-removal cost, is $3107/525000$, where $m$ is jet weight. The resultant leaves at most 15 distinct second-jet values over the generic first-jet field. Let $\ell_4,\ell_2$ count intersections of the normalized curve with the respective exceptional divisors, with branch multiplicities, and $d$ its degree against the pullback of $\mathcal O(1,1)$ from the coarse lines. On each fixed support, only finitely many such curves of genus at most one satisfy
+\[
+     \ell_4/d\le49/100,\qquad\text{or}\qquad
+     \ell_4/d\ge5/6,\qquad\text{or}\qquad \ell_2/d\ge27/100 .
+\]
+On the residual pentagon there are at most 11 distinct common second-jet roots over the generic first-jet field. This controls curves whose first-jet lift meets the polynomial chart. Vertical exceptional loci remain unclassified. Finiteness in the stated regions transfers to the corner $X_8$ by finite projection. No rational curve with both projections nonconstant has singular support confined to either harmonic set $\{0,\infty\}^2$ or $\{1,-1\}^2$. The general residual profile remains open on both surfaces. \ancref{A38}{BC97} \ancref{A39}{BC100}
+
+\textbf{Pencils (BC97, BC104).} On each two-pair mirror (0134578, 0124678, 0123468, 0123457), two of eight candidate groups give K3 resolutions. On all eight quotients the fixed-root elliptic pencil and two tested quadric rulings lift generically to signed curves of genus five. At exceptional parameters none gives a geometrically integral $\mathbb Q$-defined low-genus component carrying a locally proper configuration. On rulings this would require $K=k^2$ a rational square. The corner construction recovers the 237 progression pencil on 012357. For $\mathbb Q$-defined section-lift components adding $e,g,i$ respectively, genus-zero/genus-one canonical-degree caps are $36/42,56/62,60/66$. Transposition gives pencil 057 in the last case, explaining the larger caps. Bounded section searches do not exhaust them. \ancref{A40}{V8 groups} \ancref{A41}{V8 lifts} \ancref{A32}{D1 bounds}
+
+\textbf{Fixed curves (BC109).} With the available certified rank information, the Garc\'ia-Fritz--Pasten criterion (\href{https://arxiv.org/abs/2503.10443v2}{Theorem 1.1}) gives no height bound over any number field for the audited open curves, including $C_{13}$ (eight geometric automorphisms), the two Fermat-type quartics on 0134578, 224 BC10 rows and the tested diagonal and midline subcovers. \ancref{C07}{BC109 review}
+
+\textbf{Polynomial graphs through Bremner (BC110).} Relax one row of the grid to a common squareclass and require four specified squares on the other two rows. Over the progression field \(K=\mathbb Q(w)(\sqrt{w(w+1)},\sqrt{w(w-1)})\) the resulting curve
+\[
+ Y^2=(X+w(w-1))(X-2(w-1))(X-2w)
+\]
+has rank one, with section \(P=(w-1,w^2-1)\). Bremner's fibre has rank two and supplies a point \(T\) independent of \(P\), with return value \((41/85)^2\). For each of the four rational halves of \(T-P\) and the four of \(-T-P\), consider a rational polynomial graph \(X=L(w)\) of degree at most two through the half. The product of the three factors on the right has at least two geometric odd places outside \(\{-1,0,1\}\), counting infinity. The progression pullback therefore has genus at least three, and the minimum is attained at each half. Graphs of higher degree or with moving poles lie outside the classification. \ancref{C08}{BC110 review}
+
+\textbf{Picard rank (BC82).} The resolved nine-root surface $\widetilde V_9$ and its twists (including the twisted eight-square surfaces) have geometric Picard rank $423+3=426$ from lower weights and weight eight respectively. Integral 2-saturation of the exhibited lattice remains open. Christopher D. Long's independent, unrefereed work diagnoses the erroneous Auel--Singer lower bound of 518. On two of Long's combinations of archived classes, independent calculation gives Gram matrix $\left(\begin{smallmatrix}2&1\\1&16\end{smallmatrix}\right)$. Its determinant 31 and first entry 2 give a positive plane, contradicting Hodge index for divisors. \href{https://github.com/long-mathematics/magic-square-of-squares}{Long} \ancref{on request}{Cross-check} \ancref{C11}{BC82 rank}
+
+\section{Searches on marked surfaces}
+
+\textbf{Signed six-cell fibres (BC111).} On \(abcdfg,abcdgi,abcdhi\), the signed replay tested 107 pencils at 128 parameters, retaining negative nonsquare cells and all torsion translates in the executed boxes \(|n_i|\le20\). It corrected the identity chart to $X=+u/w$ and grid reduction to remove only common square factors. The independent main replay made 50,647 exact evaluations, including 37 recoveries of Bremner on 14 \(abcdhi\) fibres. It found no new seven-square grid, no signed or zero-entry seven-square grid, and no eight- or nine-square grid. The referee separately resieved all 23 archived rank-four/five boxes. Thirteen rank-three presentations used two generators. Early logs did not pin bases, and unsupported charts and unpointed fibres are outside these box checks. \ancref{A57}{BC111 review}
+
+\textbf{Fifteen SL1 boxes (BC119).} For fifteen records already in BC118, the six distinct Jacobians have unconditional rank one and saturated free generators. Independent checks verified infinite order, the eclib rank bounds and raw saturation indices at all primes ($P_{\rm raw}=2P_{\rm sat}$ on model 5). These algebraic certificates alone establish neither analytic rank one nor finiteness of the full Tate--Shafarevich group. At thirteen new rational quartic origins and two existing ones, testing $kP+T$ for $|k|\le10{,}000$, all four torsion translates and three targets gave $3{,}600{,}180$ labels. Exact resolution of all survivors gave eight group points with repeated entries and no grid with nine distinct entries and at least seven squares, allowing zero or negative entries. This completes these boxes only. Saturation represents every rational point as $kP+T$ without a grid bound on $|k|$. Changing origin can move a box. Torsion changes preserve it.
+\ancref{C04}{BC119 generators} \ancref{C05}{Sieve replay}
+
+\textbf{Del Pezzo walks (BC112).} Four exact endpoints and symmetry-restricted controls passed. Unrestricted runs gave $2/201$ recoveries for $48\mathrm a3$, $0/400$ each for $15\mathrm a1$ and $64\mathrm a1$, and $0/500$ for curve 52 in each of three arms on $\mathrm{dP}_4(bcfgh)$ with free cubic numerator and quadratic denominator. The preregistered test for higher degree failed. No new rationally defined curve was certified. Of 21 five-cell projections per model, none is rational for $48\mathrm a3$ or $15\mathrm a1$. Each $64\mathrm a1$ model gives twenty genus-one images and one conic $q^2=\pm2(z^2-4)$ on $cefgh$ with point $(2,0)$. A translation quotient can remain elliptic. Genus zero requires ramification here, and rationality over $\mathbb Q$ also requires a rational point. \ancref{A25}{BC112 review}
+
+\subsection*{Orb 10 (BC116)}
+
+\textbf{Input.} On the edge Kummer K3 marked $acdfgi$, test $b,h$ and $4e=2(a+i)$ for squareness. The 46 exported pencil orbits of degrees 6, 8 and 10 give 41 generic equations. At the 128 parameters of naive height at most ten including infinity, there are 5,199 distinct specialized equations. Jobs count scheduled tests and slots count orbit--parameter pairs.
+
+\textbf{Bounds and outcome.} For one through six independent generators the radii were $10{,}000$, $10{,}000$, $1{,}000$, $500$ or $128$, $32$, $16$. In particular 27 certified rank-three jobs used two generators at radius $10{,}000$. Genus-zero parameter height was capped at 500. Of $563{,}333{,}497{,}358{,}020$ Mordell--Weil target labels, 53,960 passed the first filter and eight failed the second. Production checked 53,952 exactly, finding no grid with nine distinct nonzero entries and at least seven squares, allowing negative missing cells, within these bounds and subgroups. Independent full-box replay reconstructed 229 survivors on eleven jobs.
+
+\begingroup\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+BC116 before BC118 & Proof or finite test complete & Subgroup only & Open & Total\\
+\midrule
+Jobs & 5,082 & 63 & 103 & 5,248\\
+Slots & 5,692 & 76 & 120 & 5,888\\
+\bottomrule
+\end{tabular*}\endgroup
+
+\textbf{Dispositions.} The 103 open jobs comprise 48 quartics and 19 adjoints without known rational origin, 27 fibre and nine C++ timeouts. On 45 quartics the height-5,000 repair found no origin. After six reclassifications, 1,287 jobs have local obstructions, 621 have certified 2-torsion Tate--Shafarevich obstructions and 54 have standalone genus-zero obstructions. Four quartics first counted as Tate--Shafarevich obstructions fail modulo 128. All 621 retained have affirmative local evidence including at 2. Two adjoints have mod-9 conic obstructions on normalization, affine singularities over $\mathbb Q(\sqrt3)$ and improper rational boundary points.
+
+In Paper~B, \S6, \ancref{B69}{BC118} adds 17 Orb~10 torsion exclusions and 21 bounded completions. The same 5,248 jobs then split into 5,120 completed, 42 subgroup-only and 86 open.
+
+\textbf{Cluster test.} We pooled positive and signed samples, deduplicated by canonical grid and marked cell value, then removed exact dihedral grid matches to curve 52 through parameter height 150, retaining centre-only matches. Among positive missing cells tested with $|e|\le10^{25}$ and an 88-bit factorization cap, no squarefree part $s\le10^{12}$ recurred at distinct unmatched centres. Core bounds were 40 in genus zero and radii $8,3,2,1$ for one, two, three and at least four generators. At the size cap the four- and five-generator samples kept at most two nonzero coefficients in the radius-one cube. The six-generator job kept zero and twelve signed unit vectors on each of two torsion translates (26 points).
+
+\textbf{Controls.} The referee recovered positive curve-52 controls on jobs 783 and 389, the signed six-square control on 103 and both planted twists. The referee verified that each of the eight distinct target octics is rationally isomorphic to curve 52's octic. The author tested chart construction or obstruction on six high-bidegree fibres across five orbits, twice on orbit 36 at different parameters. \ancref{A59}{BC116 inventory} \ancref{A77}{Replay}
+
+\textbf{Two slopes.} For Long's unrefereed tests at $u:v=280:321,305:321$, multiplying within the three required opposite pairs $(d,f),(a,i),(c,g)$ puts a nondegenerate configuration on an elliptic curve with nonzero ordinate. Independent descents give rank zero and torsion $(2,2)$ for both, excluding six nonzero rational squares in these positions at every centre height on these slopes. Slopes can vary within a fibre, so no additional job closes. \ancref{on request}{Descents}
+
+\subsection*{Orb 13 and Orb 15 (BC124)}
+\textbf{Input.} Orb 13 omits $c,e,g$ and Orb 15 omits $b,d,i$. Independent enumeration confirmed 6,464 rational primitive nef isotropic degree-ten classes ($d=0,k=10$) in 155 orbits under the order-64 group generated by sixteen node translations, the deck involution and simultaneous sign reversal. Each pencil representative and each $u\in U_{10}$ give one slot per marking. In the chosen coordinates $U_{10}$ comprises 127 reduced fractions of naive height at most ten and infinity.
+
+\textbf{Bounds and outcome.} In the executed regions of 19,745 closed Orb 13 and 19,743 closed Orb 15 slots (19,743 on both), the sieve found no non-Bremner grid with nine distinct nonzero entries and seven, eight or nine positive squares, allowing signed unmarked entries. Regions comprise certified empty or improper components, all rank-zero torsion, genus-zero branches through parameter height 500 plus infinity and positive-rank boxes with torsion translates in the saved ordered Mordell--Weil bases. Radii at ranks 1--2, 3, 4 and 5 were respectively $10{,}000$, $1{,}000/500/250$, $128/64/32$ and $16$. On Orb 13 and Orb 15 respectively, 375 and 350 radius reductions left 299 and 282 components closed below the requested radius.
+
+\textbf{Open cases.} The result extends to the group images of these regions. Height ten depends on coordinates since a pencil-52 stabilizer sends $10/7$ to $-17/7$. Other pencils, parameters outside transported slices, finite genus-zero heights above 500 and coefficients outside the boxes remain open. Of 95 and 97 open slots respectively, each marking has 67 without charts, 11 rank gaps without generators, four singular hits, two unpointed quartics and one exception. Orb 13 has ten timeouts and Orb 15 twelve.
+
+\textbf{Audit.} The referee checked 104 components, resieved 170,368,116,498 labels in 19 positive-rank boxes and reconstructed all 543 Bremner records (338 distinct labels in 238 Orb 15 slots). Bremner's nonsquares hit required marks on Orb 13, leaving only a planted-residue test there and no genuine seven-square positive control. Here proper Orb 13 grids are necessarily positive, explaining the zero signed count. Orb 15's elliptic core and genus-zero scans counted 766,462 negative-entry occurrences after symmetry deduplication within components. A grid can recur across slots.
+\ancref{A65}{BC124 replay} \ancref{A66}{Coverage}
+
+\section{Completed centre ranges}
+
+We count reduced grids with nine distinct entries and at least seven squares up to dihedral symmetry and rational square scaling, allowing negative nonsquares. Height is the integer centre entry $e$. The arithmetic theorems use none of these search bounds.
+
+\textbf{Square, $1\le e<10^{28}$ (S12).} In 1,600 chunks only Bremner's seven-square grid at $e=425^2=180625$ appeared, replicating Chaffin independently. S13 independently compared counts in all 10,816 windows and six fields per chunk in counts-only mode. \ancref{on request}{S12/S13}
+
+\textbf{Nonsquare, $1\le e<10^{19}$ (through N12).} No seven- or eight-square candidate appeared. Chaffin reported no grid with at least seven squares and nonsquare centre through $10^{14}$. Independent enumeration checks had different scopes in different intervals. \href{https://benchaffin.com/magic-squares/magic-squares.html}{Chaffin} \ancref{C10}{Evidence}
+
+\emph{N11, $[10^{16},10^{17})$.} The direct engine covered the interval. An independent Gamma-inversion run matched its aggregate count of 613,853 six-square events. A split reference with different centre generation but shared representation and pair-test code lineage matched counters in 182 sampled windows. Errors common to those steps could go undetected.
+
+\emph{N12, $[10^{17},10^{19})$.} Coverage rests on audited engine design and all 65,521 shard receipts. Independent integer code checked all 7,475,608 emitted six-square events. One production enumeration ran without full independent replay. \ancref{C10}{Range audit} \ancref{A71}{N12 receipt}
+
+\textbf{Nonsquare, $10^{19}\le e<10^{20}$ (N13).} One Colab GPU series at $P_{\rm cut}=2000$ finished on 10 December 2026 without full independent replay. All 65,521 work-ordinal residue shards had receipts, none missing, malformed or conflicting. Counting each once gives 17,106,206 raw six-square events and zero GRID7, GRID8 or NEG, subject to the compiled-code qualification below. \ancref{A20}{N13 receipts}
+
+Only the full shard set covers the decade. GRID7 and GRID8 count seven- and eight-square candidates. NEG flags negative entries of square absolute value. Raw events count placements of three opposite pairs, allowing multiple placements and square multiples. Event files reconcile for 65,191 shards. The 330 pre-v17 counts-only shards total 459,190 events. Engine attribution on restarts relies on deployment history.
+
+\textbf{Compiled-code qualification.} The v16-and-later pooled CUDA drains have an unordered zero-counter read/reset in the CUDA source. The read/reset is value-preserving in \texttt{sm\_75} and \texttt{sm\_80} rebuilds of the manifest-hash sources with \texttt{nvcc 13.0.88} (22 pooled kernel instances, six distinct instruction streams). In those streams the only overlapping store writes the zero already present. This review covers that race alone. The production \texttt{nvcc} version and binaries were not retained, so this does not identify the instructions executed for the 65,301 shards on v16+ builds. Extending the observed result to an unconditional exclusion for those shards requires that production executed instructions equivalent to the rebuilds. A race-free replay of the affected work could settle this independently.
+\ancref{A19}{Machine-code review}
+
+Full scalar v9 replays of shards 34, 48768, 54480 and 63809 agreed on all 16 common counters. Independent integer reconstruction recovered all 6,508 events, including 6,276 on counts-only shard 34. All 232 archived events on the other three matched. The closeout recovered all 109 curve-52 controls, including all eight endpoints $e\pm w$ with squarefree part at most $10^{12}$, where $w$ is the fourth opposite-pair offset. No other curve passed the registered test. These checks cover the samples and retained data.
+\ancref{A18}{Generator replay} \ancref{A85}{Closeout}
+
+These searches found no new grid. No uniform spacing or centre cutoff follows. \ancref{A02}{Claims and reviews}
+\end{document}

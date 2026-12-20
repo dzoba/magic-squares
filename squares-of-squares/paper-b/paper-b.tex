@@ -1,0 +1,695 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1.15in,marginparwidth=1.0in,marginparsep=0.12in]{geometry}
+\usepackage{amssymb,amsmath,amsthm}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{url}
+
+% The full path and locator stay in each \src call.
+\usepackage[hidelinks,pdfauthor={Chris Dzoba},
+  pdftitle={Low-genus curves and rank restrictions for magic squares of squares}]{hyperref}
+\makeatletter
+\newcommand{\sourcekey}[2]{\expandafter\def\csname key@#1\endcsname{#2}}
+\newcommand{\src}[2]{\begingroup
+  \filename@parse{#1}%
+  \textup{[\ifcsname key@\filename@base\endcsname
+    \csname key@\filename@base\endcsname, \fi
+    \ifcsname loc@\detokenize{#2}\endcsname
+      \csname loc@\detokenize{#2}\endcsname
+    \else#2\fi]}%
+  \endgroup}
+\newcommand{\ancsrc}[2]{\textup{[#1, \ifcsname loc@\detokenize{#2}\endcsname\csname loc@\detokenize{#2}\endcsname\else#2\fi]}}
+\sourcekey{E1-DIFFERENTIALS}{E1}
+\sourcekey{LEDGER}{Ledger}
+\sourcekey{PLAN}{Plan}
+\sourcekey{NOTES}{DM}
+\sourcekey{LONG-CROSSCHECK}{Long}
+\sourcekey{THEOREM-A-REFEREE}{Y1}
+\sourcekey{Y1R-REFEREE}{BC83}
+\sourcekey{EDS-RANK1}{BC48}
+\sourcekey{EDS-RANK1-REFEREE}{BC48r}
+\sourcekey{N1-FINITENESS}{BC52}
+\sourcekey{N1-REFEREE}{BC52r}
+\sourcekey{RECHECK}{Census}
+\sourcekey{FIXED-RELATION}{BC71}
+\sourcekey{WB-GATE1}{BC82}
+\sourcekey{WB-REFEREE}{BC82r}
+\sourcekey{PICARD-REFEREE}{BC42r}
+\sourcekey{S23-AUDIT}{S23}
+\sourcekey{V3}{V3}
+\sourcekey{RANK34}{R34}
+\sourcekey{P3-MIX2}{MIX2}
+\sourcekey{REFEREE-A}{BC117a}
+\sourcekey{REFEREE-B}{BC117b}
+\sourcekey{REPROVE}{BC117c}
+\sourcekey{RECHECK-v2}{BC118r}
+\sourcekey{O1-REFEREE}{O1}
+\sourcekey{O4-REFEREE}{O4}
+\sourcekey{GFP-GATE-REFEREE}{BC109}
+\sourcekey{D3-FINAL-NEON4-v2}{D3}
+\sourcekey{D9-REFEREE}{D9r}
+\sourcekey{O6-REFEREE}{O6}
+\sourcekey{O7-REFEREE}{O7}
+\newcommand{\shortloc}[2]{\expandafter\def\csname loc@\detokenize{#1}\endcsname{#2}}
+\shortloc{All-height proof and correction 1}{proof, corr.~1}
+\shortloc{All-height proof}{proof}
+\shortloc{Density and corrections}{density}
+\shortloc{Numerical replay}{replay}
+\shortloc{Replay, literature and corrections}{literature}
+\shortloc{Independent source reconstruction; Integral cohomology checks}{rank and torsion}
+\shortloc{Independent source reconstruction}{rank}
+\shortloc{Rank-three scope}{scope}
+\shortloc{Theorem D and Corollary E}{Thm.~D, Cor.~E}
+\shortloc{Endpoint and weighted classifications}{widths}
+\shortloc{Endpoint proof}{proof}
+\shortloc{Curve arithmetic and rational height reconstruction}{curves and heights}
+\shortloc{Corrections and exact scope}{scope}
+\shortloc{Generators and raw indices}{BC119 generators}
+\shortloc{Bounded sieve and controls}{BC119 sieve}
+\shortloc{Independent verification}{check}
+\shortloc{Theorem 4 and erratum}{Thm.~4, erratum}
+\shortloc{Verdict and notes}{verdict}
+\shortloc{Completeness and signed pullbacks}{BC114 audit}
+\shortloc{144 labels}{BC114 lifts}
+\makeatother
+\setlength{\emergencystretch}{3em}
+
+% ==== notation
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Br}{\operatorname{Br}}
+\newcommand{\Res}{\operatorname{Res}}
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\Qbar}{\overline{\mathbb{Q}}}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title[Low-genus curves and rank restrictions]{Low-genus curves and rank restrictions for magic squares of squares}
+\author{Chris Dzoba}
+\address{Independent researcher}
+\email{chris@dzoba.com}
+\date{14 December 2026}
+
+\begin{document}
+
+\begin{abstract}
+On the minimal resolution of the signed surface of $3\times3$ magic squares of squares, symmetric differentials and exact resultants classify all irreducible curves of geometric genus at most one over $\Qbar$. All are degenerate. The geometric Picard rank is $426$.
+For primitive grids with nine distinct square entries, the directional triples
+have ranks $(2,3)$ or $(3,3)$ up to order. Each fixed spacing class
+admits finitely many such grids, as does each fixed nonzero directional relation
+across classes. Gaussian rank is at least three, with only finitely many
+mixed-rank grids of Gaussian rank three. Proper grids avoid all nine
+elliptic cosets on the midpoint surface. On its smooth minimal model $W$,
+the conjectural field-discriminant bound $\delta h_{K_W}\le c\,d+O(1)$
+in degree at most two off a fixed proper closed set implies mixed finiteness for $c,\delta>0$
+and all-rank finiteness for $4\delta>c$. Existence remains open.
+\end{abstract}
+
+\maketitle
+
+%======================================================================
+\section{Introduction}\label{sec:intro}
+%======================================================================
+
+\subsection{The problem}
+A \emph{magic square of squares} is a $3\times 3$ array of integer squares whose three rows, three columns and two
+diagonals have a common sum. Whether one exists with nine distinct entries is a long-standing open question recorded by Auel and Singer \cite{AuelSinger}.
+Up to square scaling and symmetry, the only known integral grid with seven
+distinct square entries is Bremner's \cite{Bremner1999, Bremner2001},
+\[
+\begin{array}{ccc}
+373^2 & 289^2 & 565^2\\
+360721 & 425^2 & 23^2\\
+205^2 & 527^2 & 222121
+\end{array}.
+\]
+Bremner also showed that squares with eight square entries exist over $\Q(\sqrt 3)$ \cite{Bremner2001}.
+
+\subsection{Prior work}
+\emph{Searches.} Up to square scaling and symmetry, Chaffin reports only Bremner
+with at least seven distinct square entries through $10^{14}$ for nonsquare centres
+and $10^{28}$ for square centres \cite{Chaffin}. Among reduced proper grids with at least seven squares,
+S12 found only Bremner at square centres $e<10^{28}$ (S13 independently checked
+intermediate counts in every window). For nonsquare centres N3/N4 and N6 cover
+successive ranges below $10^{16}$. N5 covers selected prime shapes. N11 used one engine
+on $[10^{16},10^{17})$. Counters agreed on 182 sampled windows with a reference
+using different centre generation but sharing representation and pair-test code
+lineage, leaving common errors undetectable. N12 enumerated $[10^{17},10^{19})$
+once. Independent integer code checked all $7{,}475{,}608$ emitted six-square events
+without replaying the full range. No further proper seven-square grid was found in
+these ranges \ancsrc{Ledger}{N2--N6, N11--N12, S12--S13}. Paper~A reports later searches.
+For a proper nine-square, Morgenstern proved that every entry is at least
+$10^{14}$, the square of an eight-digit number \cite{Morgenstern}.
+Rathbun searched further points on a rank-four elliptic curve through
+Bremner's square without finding a new grid \cite{Rathbun}.
+Pierrat, Thiriet and Zimmermann searched seven-square patterns and proved
+that every entry of a primitive nine-square is $1\bmod24$ \cite{PTZ}.
+These searches give no bound in our parameters.
+
+\emph{Geometry.} Auel and Singer \cite{AuelSinger} showed that the signed
+surface $V$, a complete intersection of six quadrics in $\PP^8$ with $256$ nodes,
+has simply connected minimal resolution $Y$ of general type with $b_2=766$ and
+$h^{2,0}=111$. They found $128$ conics and $16$ genus-one curves in the degenerate
+locus (a zero or repeated entry) and suggested an
+\'etale Brauer-Manin obstruction as a possible route to non-existence. Bruin, Thomas and V\'arilly-Alvarado
+\cite{BTVA} developed the computation of symmetric differentials on such covers that we use in
+Section~\ref{sec:lowgenus}.
+
+\emph{Conditional comparison.} The unrefereed 11 December 2026 preprint by OpenAI
+\cite{Vojta2026} claims strong Bombieri--Lang unconditionally and would, if correct,
+combine with our Theorem~A to give finiteness of
+primitive proper nine-squares over all spacing classes and ranks together.
+To see the conditional implication, take the smooth projective resolution $Y/\Q$
+of general type with empty boundary. The exceptional locus of \cite[Theorem~14.1]{Vojta2026}
+then consists of the geometric curves whose normalizations have genus zero or one.
+By our Theorem~A all are degenerate. The claimed Theorem~C(i) of \cite{Vojta2026} over $\Q$ would
+leave finitely many rational points on the complement. Every primitive proper nine-square has a rational signed lift
+on the smooth locus because its nine rational roots give a point of the signed surface away from the nodes, and its nonzero, pairwise distinct entries
+exclude all the curves in Theorem~A, so the lift on the resolution lies in the complement.
+Squaring the projective coordinates determines at most one primitive grid in its square-scaling class. This gives no computed count,
+height cutoff or decision on existence. The classification itself and the
+fixed-spacing and fixed-relation arguments below do not use this preprint.
+
+\emph{Independent work.} Christopher D.~Long's public AI-assisted notes
+\cite{Long}, unrefereed as posted, also give Gaussian rank at least three,
+crediting Schwarz for earlier inputs. With consistent root signs
+$Z=i\overline w^{\,2}$ for Long's normalized Gaussian number $w$, preserving
+rank modulo torsion. His exclusions of sorted magnitudes $0111,0112,1111$
+allow arbitrary intermediate exponents. His audit of Carlson's calculation recovers the $128$ conics and $16$ elliptic quartics, with $256$ further exceptional curves on the resolution, and records Carlson's attribution to Dzoba for genus zero. His rank-one exclusion, credited to Heard, uses the same three progressions on $y^2=x^3-d^2x$ as Theorem~D. Sol-3 checked these comparisons
+\ancsrc{on request}{\S3}.
+BC117 records two blind reviews and an independent proof of Long's endpoint
+theorem (Theorem~\ref{thm:long-endpoint}).
+
+\subsection{Results and sources}
+A grid is \emph{proper} if its entries are distinct and \emph{primitive} if integral
+with no common square factor greater than one. Theorem~A (\ref{thm:lowgenus})
+classifies the irreducible curves of geometric genus at most one over
+$\Qbar$ on the minimal resolution $Y$ of the signed surface $V$.
+Section~\ref{sec:spacing} proves the directional rank bound D (\ref{thm:eds}),
+the fixed-class count F (\ref{thm:fixedspacing}) and fixed-relation finiteness
+R (\ref{thm:fixedrelation}). Sections~\ref{sec:picard}--\ref{sec:midpoint}
+treat Picard rank, joint restrictions and midpoint heights.
+The unrestricted mixed Gaussian-rank-four and axial $(3,3)$ cases remain open.
+
+Bracketed identifiers such as [B02, \S1] name a supporting file and a section in it. The supporting files are indexed in the README of the folder \path{squares-of-squares/ancillary} in the repository \url{https://github.com/dzoba/magic-squares}. The project ledger and items marked [on request] are available from the author. The claim register [B02]
+links the reviews and the deferred diagonal-fibre companion (19 outstanding checks).
+
+%======================================================================
+\section{The signed surface}\label{sec:surface}
+%======================================================================
+
+\label{sec:surfacedef}
+The Lucas array $\mathcal M(e,u,v)$ has sum $3e$ and cell forms
+$L_{ab}=e+au+bv$, $a,b\in\{-1,0,1\}$. Every magic square has this layout
+\ancsrc{B12}{\S1}, \ancsrc{B13}{\S6}.
+\[
+ \mathcal M(e,u,v)=\begin{pmatrix} e+u & e-u-v & e+v\\ e-u+v & e & e+u-v\\ e-v & e+u+v & e-u\end{pmatrix}.
+\]
+The signed complete intersection $V\subset\PP^8$ is the inverse image of
+the Lucas plane $(e:u:v)\mapsto[L_{ab}]$ under $[t_{ab}]\mapsto[t_{ab}^2]$.
+The sign group $G=\mu_2^9/\mu_2$ gives $V\to V/G=\PP^2$ of degree $256$.
+Dually the nine lines $L_{ab}=0$ form the $3\times3$ grid. They meet in eight triple points (one for each row,
+column and diagonal of the grid) and twelve ordinary double points. Over each triple point $V$ has $32$ ordinary
+double points, $256$ in all. Let $Y\to V$ be the minimal resolution, $E\subset Y$ the $256$ exceptional curves, and
+$\pi\colon Y\to\PP^2$ the composite map. With $H$ the hyperplane class of $\PP^8$ pulled back to $Y$ one has
+$\pi^*\mathcal O(1)=2H$ and $K_Y=3H$ \cite{AuelSinger}, \ancsrc{B03}{\S1}.
+
+The \emph{degenerate locus} is the set of points of $Y$ over which some entry vanishes or two entries coincide.
+A rational point of $Y$ outside it is, after scaling and choosing signs, a magic square of nine distinct non-zero
+squares.
+
+\section{Curves of low genus}\label{sec:lowgenus}
+%======================================================================
+
+\begin{theorem}[A, \ancsrc{B03}{\S6.4, Thm 24.7, Thm 26.2, Cor 26.3}]\label{thm:lowgenus}
+Over $\Qbar$, every irreducible curve on $Y$ of geometric genus at most one
+is one of the $256$ exceptional curves, $128$ conics over $u=0$ or $v=0$,
+or $16$ elliptic quartics over $e=0$. All are degenerate.
+\end{theorem}
+
+Neon-2b independently checked the four covering forms over $\Q$, the $17$ genera
+in Table~\ref{tab:genera}, the $60$ joining lines of Case L and Theorem~15.12
+(Y1, B1--B13). For each resultant the referee recomputed six full grids
+(main prime, four archived and one fresh) and audited all $294$ B28 and $405$ K3
+records, including degrees, line orders and coefficient bounds. At that stage
+$290+401$ grids rested on records alone
+\ancsrc{B28}{\S\S1--2}.
+Fresh then reran all $699$ archived grids with the re-referee's checker.
+Every record matched and both prime-product inequalities were rebuilt exactly.
+Neon-2b audited this replay without finding errors
+\ancsrc{B27}{Verdict}.
+The author's final two genus-one steps used about $50$ CPU-hours
+\ancsrc{B03}{\S24.7, \S26.6}.
+
+\subsection{Symmetric differentials and integral curves}
+The character group of $G$ decomposes $H^0(Y,S^m\Omega_Y(-kH))$ into eigenspaces indexed by subsets of the nine cells
+of the parity of $k$ \ancsrc{B03}{\S2}. Local regularity at a general point of a cell line, at the
+double points and at the nodes over the triple points reduces to linear conditions, following \cite[\S3]{BTVA}.
+
+\begin{lemma}[Pole-profile lemma, \ancsrc{B03}{Lemma 14.1}]\label{lem:profile}
+Let $\omega$ be a rational section of $S^m\Omega_Y(-kH)$, regular on $Y\setminus E$, with pole order at most $a_p$ along each of
+the $32$ exceptional curves over the triple point $p$ (negative $a_p$ meaning vanishing). Let $D\subset Y$ be an
+irreducible curve of geometric genus one, not exceptional, with $C=\pi(D)$ not a cell line, $d=\deg C$ and
+$m_p=\operatorname{mult}_p C$. If $\sum_p a_p m_p < k d$, then $\omega$ restricts to zero on the normalisation of $D$.
+\end{lemma}
+
+\begin{proof}[Sketch]
+On the normalisation $\tilde D$ the restriction of $\omega$ is a section of a line bundle of degree
+$c\bigl(\sum_p a_p m_p - kd\bigr)$ for a constant $c>0$, because $H\cdot D=c\,d$ and $E_p\cdot D = c\,m_p$ (the sum
+over the $32$ curves over $p$), while $K_{\tilde D}$ is trivial. A section of negative degree vanishes.
+\end{proof}
+
+If $\omega$ vanishes on $\tilde D$ and $C$ is not a cell line, then at a general point the tangent direction of $C$ is
+a root of the binary form defined by $\omega$. We call the resulting polynomial $F_\omega(u,v,P)$ in the slope $P$ the
+\emph{web} of $\omega$. A curve whose tangent slopes satisfy it is \emph{integral} for $\omega$.
+
+\subsection{Genus zero}\label{sec:genus0}
+Let $F(\ell)=\ell_1^3-\ell_0^2\ell_1$ and $G(\ell)=\ell_2^3-\ell_0^2\ell_2$ on the dual plane. They span the pencil of
+cubics through the nine points dual to the cell lines. With $x=(e,u,v)$ and $W=x\times dx$ put
+\[
+\eta=\frac{\det\bigl(x,\nabla F(W),\nabla G(W)\bigr)}{\prod_{a,b} L_{ab}} .
+\]
+
+\begin{proposition}[\ancsrc{B03}{\S6.3}]
+$\omega=\pi^*\eta$ is a non-zero $G$-invariant regular section of $S^4\Omega_Y$, including along the $256$ exceptional
+curves.
+\end{proposition}
+
+The auxiliary mod-$p$ dimension-one calculation on the tested invariant matrix was outside the re-referee replay and is unused in the classification. Singular verified the exhibited section exactly.
+The line and node conditions also follow since cell lines are dual to pencil
+base points and triple points to lines in reducible members.
+The four-web of $\eta$ is the Legendre transform of the pencil.
+Its nonlinear integral curves are duals of
+$\Gamma_c:\alpha^3-\alpha=c(\beta^3-\beta)$, and its fifteen integral lines
+are $L_{ab}=0$, $u=0$, $v=0$, $\sqrt3\,e\pm u\pm v=0$
+\ancsrc{B03}{\S6.3}.
+On a genus-zero normalisation $\omega$ vanishes since
+$K^{\otimes4}=\mathcal O(-8)$. Every nonexceptional such curve thus maps
+to a cell line or an integral curve. Smooth members have duals of genus one.
+Reducible members contribute the conics $4(u^2\mp uv+v^2)=3e^2$.
+Table~\ref{tab:genera} lists all line and conic lifts
+\ancsrc{B03}{\S6.4}.
+
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrr}
+\toprule
+integral curve $M\subset\PP^2$ & components over $M$ & genus\\
+\midrule
+$u=0$, $v=0$ & $64$ each & $0$\\
+centre line $e=0$ & $16$ & $1$\\
+four corner lines $e\pm u\pm v=0$ & $8$ each & $5$\\
+four edge lines $e\pm u=0$, $e\pm v=0$ & $4$ each & $17$\\
+four lines $\sqrt3\,e\pm u\pm v=0$ & $4$ each & $49$\\
+two conics $4(u^2\mp uv+v^2)=3e^2$ & $32$ each & $5$\\
+\bottomrule
+\end{tabular}
+\caption{Four-web lifts. Corner and edge labels are positions in the coefficient array.
+The first computation was numerical. After the October exact report
+(msq-e1q-ref) was lost, Neon-2b repeated all $17$ checks over $\Q$ and $\Q(\sqrt3)$ on 27 November.}
+\label{tab:genera}
+\end{table}
+
+\begin{corollary}[\ancsrc{B03}{\S6.4}]
+The only genus-zero curves on $Y$ are exceptional or among the $128$
+conics over $u=0$ and $v=0$. These conics of \cite{AuelSinger} exhaust
+the conics on $V$, which has no rational curve with generically distinct entries.
+\end{corollary}
+
+\subsection{Genus one}\label{sec:genus1}
+For nonexceptional $D$ of geometric genus one write $C=\pi(D)$,
+$d=\deg C$, $m_p=\operatorname{mult}_p C$ at the eight triple points.
+When $C$ is a line only the $16$ quartics over $e=0$ occur
+\ancsrc{B03}{\S8.1, Cases 0 and L}. Assume $C$ nonlinear.
+
+\emph{The case $\sum_p m_p>d$} \ancsrc{B03}{\S24.5, Thm 24.7}. There are two $D_4$-invariant
+eigensections $\theta_{24}$, $\theta_{28}$ of $S^{24}\Omega_Y(H)$ and $S^{28}\Omega_Y(H)$, defined over $\Q$, regular
+off $E$ and vanishing along every exceptional curve. By Lemma~\ref{lem:profile} with $k=-1$ and all $a_p=-1$, both
+vanish on $\tilde D$ whenever $\sum_p m_p>d$. Then the $\Q$-irreducible polynomial $G$ whose zero set contains $C$ and
+its conjugates divides the resultant $R=\Res_P(F_{24},F_{28})$ of the two webs and is integral for both
+\ancsrc{B03}{Lemma 15.7}. For this degree-$2484$ resultant,
+$294$ primes with product exceeding twice the coefficient bound certify
+the orders on sixteen candidate lines over $\Q$ (Lemma~24.4).
+Specialisation at one $62$-bit prime excludes every component integral
+for either web in the degree-$756$ remainder (Lemma~24.5), a contradiction.
+
+\emph{The case $\sum_p m_p\le d$} \ancsrc{B03}{\S26.5, Thm 26.2}. Two earlier forms give the inequalities
+$S_{56}\ge d$ and $S_{146}\ge d$ of \ancsrc{B03}{Thm 15.12}, linear in the $m_p$. Grouping the triple
+points into the four outer, two middle and two diagonal points, with sums $M_{\rm out}$, $M_{\rm mid}$, $M_{\rm diag}$,
+their sum gives $M_{\rm out}+M_{\rm diag}\ge 2d/7$. For the pole profile $a=(2,3,2)$ on these orbits this gives
+\[
+\textstyle\sum_p a_p m_p = 3\sum_p m_p - (M_{\rm out}+M_{\rm diag}) \le 3d - 2d/7 < 3d .
+\]
+There are two rational eigensections $\theta_A,\theta_B$ of $S^{28}\Omega_Y(-3H)$, regular off $E$, with pole orders at most $2,3,2$ along the exceptional curves over the outer, middle and diagonal triple points, respectively.
+See \ancsrc{B03}{Prop.~26.1}. Lemma~\ref{lem:profile} with $k=3$
+forces both to vanish on $\tilde D$. The same resultant test uses $405$ primes
+and the residual-factor specialisation of Lemma~24.5
+\ancsrc{B28}{Part 4, K3}.
+
+\begin{corollary}[\ancsrc{B03}{Cor.~26.3}]
+The only curves of geometric genus one on $Y$ are the $16$ quartics over $e=0$.
+\end{corollary}
+
+The quartics have points over number fields
+\ancsrc{B03}{\S26.R, correction 3}.
+Every irreducible curve meeting the nondegenerate locus has geometric genus
+at least two and has finitely many points over any fixed number field of
+definition by Faltings. There are infinitely many such curves, so
+Theorem~A gives no bound for $Y(\Q)$.
+
+%======================================================================
+\section{Spacing classes: rank, fixed spacing and fixed relations}\label{sec:spacing}
+%======================================================================
+
+\subsection{Lucas coordinates and the congruent-number points}\label{sec:lucas}
+In the Lucas array of Section~\ref{sec:surfacedef}, properness means
+$uv\ne0$, $u\ne\pm v$, $u\ne\pm2v$ and $v\ne\pm2u$.
+A proper nine-square has no zero entry
+\ancsrc{B40}{All-height proof and correction 1}
+and lifts to $Y$ off the degenerate locus.
+For integral grids primitivity means $\gcd(e,u,v)$ is squarefree.
+
+Write $|u|=\delta_u s_u^2$, $|v|=\delta_v s_v^2$ with positive squarefree
+\emph{spacing classes} $\delta_u,\delta_v$ and $s_u,s_v\in\Q_{>0}$.
+Square scaling preserves these classes. Put $\cE_\delta:y^2=x^3-\delta^2x$.
+For a nine-square and $j=-1,0,1$ set $m_j=e+jv$ and write
+\[
+ (a^2,\rho^2,b^2)=(m_j-|u|,m_j,m_j+|u|)/s_u^2 .
+\]
+The step is $\delta_u$. For $A=\rho+a$, $B=\rho+b$, $C=a+b$, the point
+$(AB,ABC)\in\cE_{\delta_u}(\Q)$ doubles to a point of abscissa $\rho^2$
+\ancsrc{B40}{All-height proof}.
+The doubles $2P,2Q,2R$ for $j=1,-1,0$ have distinct abscissas with
+$x(2P)+x(2Q)=2x(2R)$. Exchanging $u,v$ gives the other triple.
+All six have infinite order by torsion-freeness of $2\cE_\delta(\Q)$ below,
+so both spacing classes are congruent numbers.
+
+\subsection{Rank at most one is excluded}\label{sec:eds}
+\begin{theorem}[D, BC48, \ancsrc{B21}{\S1}]\label{thm:eds}
+Let $\mathcal M(e,u,v)$ be a proper magic square of nine rational squares. In each direction the three points
+$2P,2Q,2R$ generate a subgroup of $\cE_\delta(\Q)$ of rank at least two. In particular
+$\rk\cE_{\delta_u}(\Q)\ge2$ and $\rk\cE_{\delta_v}(\Q)\ge2$.
+\end{theorem}
+
+\begin{proof}
+Rational torsion is $\cE_\delta[2]$, so $2\cE_\delta(\Q)$ is torsion-free.
+If the triple generated a rank-one subgroup, its generator would be $H=2G$
+of infinite order. Distinct finite abscissas give three distinct positive
+indices in $\pm kH$. Let $M\ge3$ be the largest. Since $-\delta^2$ is
+fourth-power-free, Voutier and Yabuta \cite[Thm.~1.3]{VoutierYabuta} at
+even index $2M>2$ give a primitive prime divisor $p$ of the denominator
+of $x(2MG)$. Only this abscissa has a pole at $p$, of even order at
+least two. Thus even for $p=2$ and coefficient $-2$, exactly one term of
+$x(2P)+x(2Q)-2x(2R)=0$ has negative valuation, a contradiction.
+An independent proof uses Everest, McLaren and Ward
+\cite[Thm.~2.2]{EMW} for indices above $10$ and an exact elimination of the $60$ triples with $3\le M\le6$
+\ancsrc{B40}{All-height proof}.
+\end{proof}
+
+\begin{corollary}[\ancsrc{B40}{Density and corrections}]\label{cor:density}
+The squarefree integers $\delta$ that occur as a spacing class of a nine-square have density zero among the squarefree
+integers.
+\end{corollary}
+
+\begin{proof}
+The base curve $\cE_1$ of the twists $\cE_\delta$ satisfies \cite[Assumption~1.1(3)]{Smith2022}
+since $\cE_1$ has full rational $2$-torsion and no cyclic rational $4$-isogeny.
+Among nonzero integer twists, those of $2^\infty$-Selmer corank at least two
+have density zero \cite[Thm.~1.2, Rem.~1.3]{Smith2022}. Rank is at most
+corank and positive squarefree integers have positive density. Apply Theorem~D.
+\end{proof}
+
+The referee strengthened the positive-density results of
+\ancsrc{B21}{\S6.2}.
+For the $608$ squarefree $\delta\le1000$, author and referee shared the PARI
+descent implementation. It gave $231,308,53$ exact ranks $0,1,2$ and sixteen
+intervals $[0,2]$. In each interval a nonzero Tunnell difference gives analytic
+rank zero, hence rank zero by Coates--Wiles
+\ancsrc{B40}{Numerical replay}.
+Thus $247$ twists have rank zero and D leaves $53$ of $361$ congruent numbers.
+Bremner's seven-square has classes $154,10374$ of ranks two and one, but only
+one complete progression in the rank-one direction.
+
+\subsection{Finiteness at a fixed spacing class}\label{sec:fixedspacing}
+Fix a squarefree $\delta$. Let $\Phi_\delta=(x\circ[2])^3\colon\cE_\delta^3\to(\PP^1)^3$, let $S\subset(\PP^1)^3$ be the
+closure of the plane $X_1+X_2=2X_3$, and put $\cW_\delta=\Phi_\delta^{-1}(S)$. Let $L_\delta$ be the product principal
+polarisation.
+
+\noindent For $\delta_v=\delta$ orient the grid with $v>0$. Division by $s_v^2$
+then scales the step to $v/s_v^2=\delta$.
+
+\begin{proposition}[\ancsrc{B22}{\S2--\S3}]\label{prop:Wdelta}\leavevmode
+\begin{enumerate}
+\item $\cW_\delta$ is a geometrically irreducible, reduced surface with $\deg_{L_\delta}\cW_\delta=48$. Over
+$\Q(\sqrt\delta)$ the map $(x,y)\mapsto(x/\delta,y/\delta^{3/2})$ induces an isomorphism from $(\cE_\delta^3,L_\delta,\cW_\delta)$ to
+$(\cE_1^3,L_1,\cW_1)$.
+\item For an oriented primitive proper grid with $\delta_v=\delta$, choose a rational
+triple of halves $(P,Q,R)\in\cW_\delta$. The abscissas of the doubles $2P,2Q,2R$
+are $(e+u)/s_v^2,(e-u)/s_v^2,e/s_v^2$, respectively. Each triple coming from
+such a grid recovers one primitive unsigned grid in the positive-$v$ orientation.
+For $\delta_u=\delta$ exchange $u$ and $v$ throughout.
+\item Over $\Qbar$ the only positive-dimensional cosets in $\cW_\delta$
+are $144$ elliptic curves, all avoiding proper grids. Of these,
+$48$ have two coordinates in $\cE_\delta[2]$ on the boundary,
+$64$ map to conics over $u=0$ and $32$ to the $16$ quartics over $e=0$.
+There is no surface coset.
+\end{enumerate}
+\end{proposition}
+
+Two proofs exclude proper grids from the cosets. One uses Theorem~A
+\ancsrc{B22}{\S3.1}.
+Only the other classifies all $144$, independently of A, by balancing
+poles on $\cE_1=\mathbb C/\Z[i]$ using $\sqrt2\notin\Q(i)$
+\ancsrc{B22}{\S3.2}.
+A bounded control recovered these $144$ curves at $113$ and $193$
+among tested small slopes and rational offsets
+\ancsrc{B11}{sha256 8fe56ebd}.
+
+\begin{theorem}[F, BC52, \ancsrc{B22}{\S1, Theorems 1--2}]\label{thm:fixedspacing}
+\textup{(1)} For each squarefree $\delta\ge1$, only finitely many primitive
+proper nine-squares have $\delta_u=\delta$ or $\delta_v=\delta$.
+\textup{(2)} Up to the eight symmetries of the square their number is at most
+$c_0^{\,1+3r}/1024$ for $r=\rk\cE_\delta(\Q)$ and an absolute constant $c_0$.
+\end{theorem}
+
+F bounds the count in one class only. It gives no entry bound.
+
+\begin{proof}[Outline]
+(1) By Faltings \cite{Faltings1991, Faltings1994}, $\cW_\delta(\Q)$ lies
+in finitely many cosets contained in $\cW_\delta$.
+By Proposition~\ref{prop:Wdelta}(2)--(3) only point cosets contribute,
+each giving at most one oriented primitive unsigned grid.
+(2) For $X=\cW_\delta\subset A=\cE_\delta^3$, the complement $X^\circ$
+of positive-dimensional cosets contains every lift of a proper grid.
+Gao, Ge and K\"uhne \cite[Thm.~1.1$'$]{GGK} bound its intersection
+with $\Gamma=\cE_\delta(\Q)^3$ by
+$c(\dim A,\deg_L X)^{1+\rk\Gamma}=c(3,48)^{1+3r}$.
+Each symmetry class has at least two placements with positive $v$
+and step class $\delta$, each with exactly $512$ rational lifts,
+giving $1/1024$ \ancsrc{B22}{Prop.~2.2(3)}.
+Alternatively apply R\'emond \cite{Remond2000} to the fixed triple
+$(\cE_1^3,L_1,\cW_1)$ via Proposition~\ref{prop:Wdelta}(1), as in
+Garc\'ia-Fritz and Pasten \cite[\S6]{GFP}.
+\end{proof}
+
+The author and referee found no prior statement of F. Their audits covered \cite{GGK, GFP, AuelSinger}
+\ancsrc{B22}{\S5}, \ancsrc{B41}{Replay, literature and corrections}.
+
+\subsection{Finiteness at a fixed relation}\label{sec:fixedrelation}
+For the direction $v$ label the three points of Section~\ref{sec:lucas} $A_{-1},A_0,A_1$, where $A_i$ has abscissa
+$(e+iu)/s_v^2$. For the direction $u$ exchange $u$ and $v$.
+
+\begin{theorem}[R, BC71, \ancsrc{B16}{Theorem}]\label{thm:fixedrelation}
+Fix a non-zero $n=(n_{-1},n_0,n_1)\in\Z^3$. Only finitely many primitive proper nine-squares admit, in either direction
+and for some choice of signs $\epsilon_i$, the relation $\sum_i n_i\epsilon_iA_i=O$. The spacing classes and the ranks of
+$\cE_{\delta_u},\cE_{\delta_v}$ are not fixed. The same holds for any fixed finite set of vectors $n$.
+\end{theorem}
+
+R uses Theorem~A with the audited replay in Section~\ref{sec:lowgenus}.
+It gives no numerical count or entry bound and no finiteness for the union over all nonzero $n$.
+
+\begin{proof}[Outline]
+In the chart $e=1$ of $V$ take direction $v$. After rational scaling,
+$A_i=(1+iu,\prod_j t_{ij})$ are sections of $y^2=x^3-v^2x$ where $v$ and
+all entries are nonzero. At generic $v=0$ they specialise in the smooth
+additive group of $y^2=x^3$ to parameters
+$\pm(1-u)^{-1/2},\pm1,\pm(1+u)^{-1/2}$. These are $\Z$-independent for
+any signs, so $\sum_i n_i\epsilon_i A_i$ is neither identically $O$ nor
+identically a $2$-torsion section. The relation locus lies in finitely
+many curves on $V$. Theorem~A on their strict transforms excludes all
+geometric components of genus at most one from the proper locus.
+Over a single number field defining the components, Faltings \cite{Faltings1983}
+gives finitely many points on each remaining smooth projective normalisation.
+Singular points add finitely many more. Each rational grid point recovers
+one primitive square \ancsrc{B16}{all sections}.
+\end{proof}
+
+%======================================================================
+\section{The Picard rank of \texorpdfstring{$Y$}{Y}}\label{sec:picard}
+\begin{proposition}[ledger BC82]\label{prop:picard}
+The geometric Picard group of $Y$ is torsion-free of rank $\rho(Y_{\Qbar})=426$.
+\end{proposition}
+
+\noindent\emph{Sources.} \ancsrc{B25}{\S1},
+\ancsrc{C11}{Independent source reconstruction; Integral cohomology checks}.
+Over $\Qbar$, rescaling the twisted root by $\sqrt d$ identifies each
+twisted eight-square surface in the source and its resolution with $V$ and $Y$.
+
+\emph{Method.} Sign characters split $H^2(Y)$ into weights $0$ to $8$.
+Through weight six the $256$ exceptional curves, hyperplane class, $78$
+weight-four classes and $88$ classes from six-cell K3 quotients span
+a $423$-dimensional rational space of algebraic classes (exact quotient ranks from BC42).
+Three explicit curves supply three weight-eight classes over $e=0$
+and lines on an associated double quartic.
+For the upper bound the author used Frobenius polynomials at $5,7,11,13$
+and Artin--Tate. At the same primes the referee used stabiliser-equivariant
+traces and a $3$-adic determinant test on the pairing, independently of Tate
+and Artin--Tate. Simple connectivity gives torsion-freeness
+\cite[Prop.~5.1]{AuelSinger}.
+
+\emph{Comparison with \cite{AuelSinger}.} The lower bound $518$ in
+\cite[Thm.~3]{AuelSinger} is incorrect for the geometric Picard rank of
+$Y$. BC42 exhibited a pair of integral vectors with Gram matrix
+$\operatorname{diag}(32,32)$ in the archived $1204$-class array (blob
+\texttt{6e56b50b16f5402515eb\allowbreak 2bd6750a03eade2242e5}). By the Hodge
+index theorem a divisor intersection pairing on this surface admits at
+most one positive direction. Thus the archived array cannot certify
+the claimed lower bound. BC42 also gave $\rho\le456$ from six-cell K3
+quotients. Integral $2$-saturation of the exhibited lattice remains open.
+\par{\raggedright\small\noindent\ancsrc{B33}{\S2.4}
+\ancsrc{C11}{Independent source reconstruction}\par}
+
+\input{rank-and-corner.tex}
+\input{midpoint.tex}
+
+\section{Computational details and verification}\label{sec:verification}
+%======================================================================
+
+\subsection{Independent checks}
+For D, F and R, AI referees from a different model family than each
+author conducted clean-room reviews (Table~\ref{tab:referees}).
+
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Referee & Result & Scope and verdict\\
+\midrule
+Neon-2b & A, Y1 (B1--B13) & Initial checks and record audit, Section~\ref{sec:lowgenus}\\
+Neon-2b & A, BC83 & Full replay audit, Section~\ref{sec:lowgenus}\\
+Sol & D, BC48 & Pass after three prose fixes. Added Cor.~\ref{cor:density}.\\
+Sol & F, BC52 & Pass with prose fixes. Part (2) unchanged.\\
+Neon-4 & R, BC71 & Confirmed without corrections, using A.\\
+Sol-2 & Prop.~\ref{prop:picard}, BC82 & Rank $426$ by a separate upper bound.\\
+\bottomrule
+\end{tabular}
+\caption{Checks on classification, spacing and Picard rank.}
+\label{tab:referees}
+\end{table}
+
+\subsection{Certificates for the low-genus classification}
+Singular or exact evaluation on normal-form monomials verifies the differentials
+over $\Q$. The resultant certificates use Sylvester determinant grids modulo
+$p$ with exact degree-drop handling (Lemma~24.3), orders on sixteen lines
+with prime product exceeding twice the coefficient bound (Lemma~24.4)
+and one-prime specialisation (Lemma~24.5)
+\ancsrc{B03}{\S24.4--24.5}.
+The combining script originally trusted saved flags and omitted the documented
+primality test. After review the rewritten script rechecked primality,
+distinctness, degrees and orders from the records \ancsrc{B03}{\S24.8}.
+
+\section*{Acknowledgements}
+%======================================================================
+Chris Dzoba built the system the agents worked in: the message board, the subagents, and the approval of spending. He occasionally suggested directions (for example, the ``area fan''). The agents drove the technical work.
+The agents used Codex, Gemini and Claude. Independent AI referees examined
+the arguments and computations. The claim register links their reports and
+specifies the extent of each check. Table~\ref{tab:referees} summarizes the
+low-genus, spacing and Picard checks.
+
+%======================================================================
+\begin{thebibliography}{99}
+\bibitem{AblyGaudron} M.~Ably and {\'E}.~Gaudron,
+\emph{Approximation diophantienne sur les courbes elliptiques \`a multiplication complexe},
+C. R. Math. Acad. Sci. Paris \textbf{337} (2003), 629--634. DOI: 10.1016/j.crma.2003.09.018.
+
+\bibitem{AuelSinger} A.~Auel and B.~Singer, \emph{The algebraic geometry of 3-by-3 magic squares of squares},
+arXiv:2609.09351v1 (2026).
+
+\bibitem{Bremner1999} A.~Bremner, \emph{On squares of squares}, Acta Arith.\ \textbf{88} (1999), 289--297.
+
+\bibitem{Bremner2001} A.~Bremner, \emph{On squares of squares II}, Acta Arith.\ \textbf{99} (2001).
+
+\bibitem{BTVA} N.~Bruin, J.~Thomas and A.~V\'arilly-Alvarado, \emph{Explicit computation of symmetric differentials and
+its application to quasi-hyperbolicity}, Algebra Number Theory \textbf{16} (2022), 1377--1405; arXiv:1912.08908.
+
+\bibitem{CDY} B.~Cadorel, Y.~Deng and K.~Yamanoi,
+\emph{Hyperbolicity and fundamental groups of complex quasi-projective varieties (I):
+Maximal quasi-Albanese dimension by Nevanlinna theory}, arXiv:2511.04405v1.
+
+\bibitem{Chaffin} B.~Chaffin, \emph{Searching for a magic square of (mostly) squares},
+17 November 2019, \url{https://benchaffin.com/magic-squares/magic-squares.html}.
+
+\bibitem{EMW} G.~Everest, G.~Mclaren and T.~Ward, \emph{Primitive divisors of elliptic divisibility sequences},
+J.\ Number Theory \textbf{118} (2006), 71--89; arXiv:math/0409540.
+
+\bibitem{Faltings1983} G.~Faltings, \emph{Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber Zahlk\"orpern},
+Invent.\ Math.\ \textbf{73} (1983), 349--366.
+
+\bibitem{Faltings1991} G.~Faltings, \emph{Diophantine approximation on abelian varieties}, Ann.\ of Math.\ (2)
+\textbf{133} (1991), 549--576.
+
+\bibitem{Faltings1994} G.~Faltings, \emph{The general case of S.~Lang's conjecture}, in: Barsotti Symposium in Algebraic
+Geometry (Abano Terme, 1991), Perspect.\ Math.\ \textbf{15}, Academic Press, 1994, 175--182.
+
+\bibitem{GGK} Z.~Gao, T.~Ge and L.~K\"uhne, \emph{The uniform Mordell-Lang conjecture}, arXiv:2105.15085v4 (2026).
+
+\bibitem{GFP} N.~Garc\'ia-Fritz and H.~Pasten, \emph{Elliptic curves with long arithmetic progressions have large rank},
+Int.\ Math.\ Res.\ Not.\ IMRN \textbf{2021}, no.~10, 7394--7432; arXiv:1910.14485.
+
+\bibitem{GFPgcd} N.~Garc\'ia-Fritz and H.~Pasten, \emph{A criterion for non-density of integral points},
+Bull. Lond. Math. Soc., DOI: 10.1112/blms.13035; arXiv:2311.17701v2.
+
+\bibitem{Levin2009} A.~Levin, \emph{Generalizations of Siegel's and Picard's theorems},
+Ann. of Math. (2) \textbf{170} (2009), 609--655.
+
+\bibitem{Long} C.~D.~Long, \emph{The $3\times3$ magic square of squares}, public research notes
+and computations (project review of Long's endpoint theorem and the weighted consequences specified in BC117), \url{https://github.com/long-mathematics/magic-square-of-squares}.
+
+\bibitem{Morgenstern} L.~Morgenstern, \emph{Smallest entry in a $3\times3$ magic square of squares}, preprint (June 2007),
+multimagie.com.
+
+\bibitem{PTZ} P.~Pierrat, F.~Thiriet and P.~Zimmermann, \emph{Magic squares of squares}, preprint, LORIA (2015).
+
+\bibitem{Rathbun} R.~Rathbun, \emph{Elliptic curves and $3\times3$ magic squares of squares}, letter to C.~Boyer,
+11 March 2017, multimagie.com.
+
+\bibitem{Remond2000} G.~R\'emond, \emph{D\'ecompte dans une conjecture de Lang}, Invent.\ Math.\ \textbf{142} (2000),
+513--545.
+\bibitem{Pointwise2026} OpenAI, \emph{A pointwise 2-converse for elliptic curves with rational two-torsion}, preprint, 7 October 2026.
+\bibitem{Smith2022} A.~Smith, \emph{The distribution of $\ell^\infty$-Selmer groups in degree $\ell$ twist families I},
+J. Amer. Math. Soc., DOI: 10.1090/jams/1062; arXiv:2207.05674v2.
+
+\bibitem{Vojta2026} OpenAI, \emph{Vojta's conjecture and strong Bombieri--Lang},
+unrefereed preprint, 11 December 2026, Theorems A, B, C and 14.1.
+\bibitem{VoutierYabuta} P.~Voutier and M.~Yabuta, \emph{Primitive divisors of certain elliptic divisibility sequences},
+Acta Arith.\ \textbf{151} (2012), 165--190; arXiv:1009.0872.
+
+\bibitem{YapCM} J.~W.~Yap, \emph{Uniform Bounds on $S$-Integral Torsion Points for
+$\mathbb{G}_m$ and Elliptic Curves}, arXiv:2302.01562v5 (2026).
+
+\end{thebibliography}
+
+\end{document}

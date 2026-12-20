@@ -1,0 +1,285 @@
+paper	original_link	resolved_source	anc_path	action	note
+A	run:CLAIMS-A-v4.4.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/CLAIMS-A-v4.4.md	A/A02-CLAIMS-A-v4.5.md	copied	
+A	run:../../writeup/EVERY-SIZE-DRAFT-v2.md	boyer-magic-squares/claude/msq/writeup/EVERY-SIZE-DRAFT-v2.md	A/A86-writeup-EVERY-SIZE-DRAFT-v2.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../../newidea-20261028/REFEREE-theoremA-claude.md	boyer-magic-squares/claude/msq/newidea-20261028/REFEREE-theoremA-claude.md	A/A63-newidea-20261028-REFEREE-theoremA-claude.md	copied	
+A	run:../../newidea-20261028/REFEREE-theoremE-claude.md	boyer-magic-squares/claude/msq/newidea-20261028/REFEREE-theoremE-claude.md	A/A64-newidea-20261028-REFEREE-theoremE-claude.md	copied	
+A	run:../../THEOREM-C-NONSQUARE-2026-11-03.md	boyer-magic-squares/claude/msq/THEOREM-C-NONSQUARE-2026-11-03.md	A/A04-THEOREM-C-NONSQUARE-2026-11-03.md	copied	
+A	run:../fresh/brauer/v2/BRAUER-REFEREE-V2.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/brauer/v2/BRAUER-REFEREE-V2.md	A/A23-fresh-brauer-v2-BRAUER-REFEREE-V2.md	copied	
+A	run:../../lean-8square/Msq8/Main.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/Main.lean	A/A29-lean-8square-Msq8-Main.lean	copied	
+A	run:../../lean-8square/Msq8/TheoremC7.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/TheoremC7.lean	A/A31-lean-8square-Msq8-TheoremC7.lean	copied	
+A	run:../../lean-8square/Msq8/BarrucandCohn.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/BarrucandCohn.lean	A/A28-lean-8square-Msq8-BarrucandCohn.lean	copied	
+A	run:../../lean-8square/Msq8/RationalScale.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/RationalScale.lean	A/A30-lean-8square-Msq8-RationalScale.lean	copied	
+A	run:../claude/m18/M18-SPOTCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/claude/m18/M18-SPOTCHECK.md	A/A16-claude-m18-M18-SPOTCHECK.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../claude/product/PHASE1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/product/PHASE1-REFEREE.md	A/A17-claude-product-PHASE1-REFEREE.md	copied	
+A	run:../../LEDGER.md	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	scrubbed copy, see SCRUB-LOG.md
+A	run:../neon2/dec2/orbifold/ORBIFOLD-LEMMA-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/dec2/orbifold/ORBIFOLD-LEMMA-REFEREE.md	A/A46-neon2-dec2-orbifold-ORBIFOLD-LEMMA-REFEREE.md	copied	
+A	run:../sol3/d12-ref/REFEREE-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol3/d12-ref/REFEREE-v2.md	A/A84-sol3-d12-ref-REFEREE-v2.md	copied	
+A	run:../astra2/NONHEX-DEGREE-TWELVE.md	boyer-magic-squares/claude/msq/minds-20261125/astra2/NONHEX-DEGREE-TWELVE.md	A/A07-astra2-NONHEX-DEGREE-TWELVE.md	copied	
+A	run:../sol3/census-r4-ref/REFEREE-CENSUS-R4.md	boyer-magic-squares/claude/msq/minds-20261125/sol3/census-r4-ref/REFEREE-CENSUS-R4.md	A/A83-sol3-census-r4-ref-REFEREE-CENSUS-R4.md	copied	
+A	run:../overnight-dec11/t2-cleanroom/PROOF.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-cleanroom/PROOF.md	A/A67-overnight-dec11-t2-cleanroom-PROOF.md	copied	
+A	run:../overnight-dec11/t2-cleanroom/VERDICT.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-cleanroom/VERDICT.md	A/A68-overnight-dec11-t2-cleanroom-VERDICT.md	copied	
+A	run:../overnight-dec11/t2-ref2/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-ref2/REFEREE.md	A/A70-overnight-dec11-t2-ref2-REFEREE.md	copied	
+A	run:../neon/t1/T1-FINITENESS.md	boyer-magic-squares/claude/msq/minds-20261125/neon/t1/T1-FINITENESS.md	A/A35-neon-t1-T1-FINITENESS.md	copied	
+A	run:../neon/u4/U4-FINITENESS.md	boyer-magic-squares/claude/msq/minds-20261125/neon/u4/U4-FINITENESS.md	A/A36-neon-u4-U4-FINITENESS.md	copied	
+A	run:../neon/v3/SYNTHESIS.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v3/SYNTHESIS.md	A/A37-neon-v3-SYNTHESIS.md	copied	
+A	run:../sol2/v3/V3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/v3/V3-REFEREE.md	A/A81-sol2-v3-V3-REFEREE.md	copied	
+A	run:../sol/t5/T5-PRODUCT-SQUARECLASSES.md	boyer-magic-squares/claude/msq/minds-20261125/sol/t5/T5-PRODUCT-SQUARECLASSES.md	A/A75-sol-t5-T5-PRODUCT-SQUARECLASSES.md	copied	
+A	run:../paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	common/C02-BC114-sol3-referee-REFEREE.md	copied (moderator 14 Dec)	
+A	run:../astra2/u2/U2.md	boyer-magic-squares/claude/msq/minds-20261125/astra2/u2/U2.md	A/A08-astra2-u2-U2.md	copied	
+A	run:../fresh/u3/U3-DIAGONAL.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/u3/U3-DIAGONAL.md	A/A26-fresh-u3-U3-DIAGONAL.md	copied	
+A	run:../claude/ag59/S1-REPORT.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59/S1-REPORT.md	A/A10-claude-ag59-S1-REPORT.md	copied	
+A	run:../claude/ag59b/S1-REPORT.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59b/S1-REPORT.md	A/A13-claude-ag59b-S1-REPORT.md	copied	
+A	run:../neon2/ag59/s1/S1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59/s1/S1-REFEREE.md	A/A42-neon2-ag59-s1-S1-REFEREE.md	copied	
+A	run:../neon2/ag59b/s1/S1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59b/s1/S1-REFEREE.md	A/A44-neon2-ag59b-s1-S1-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../claude/ag59/s3ref/S3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59/s3ref/S3-REFEREE.md	A/A12-claude-ag59-s3ref-S3-REFEREE.md	copied	
+A	run:../claude/ag59/s3ref/S3-74-DELTA.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59/s3ref/S3-74-DELTA.md	A/A11-claude-ag59-s3ref-S3-74-DELTA.md	copied	
+A	run:../claude/ag59b/s3ref/S3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59b/s3ref/S3-REFEREE.md	A/A14-claude-ag59b-s3ref-S3-REFEREE.md	copied	
+A	run:../neon2/ag59/s4/S4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59/s4/S4-REFEREE.md	A/A43-neon2-ag59-s4-S4-REFEREE.md	copied	
+A	run:../neon2/ag59b/s4/S4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59b/s4/S4-REFEREE.md	A/A45-neon2-ag59b-s4-S4-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../neon3/ag59b/S2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/ag59b/S2-REFEREE.md	A/A53-neon3-ag59b-S2-REFEREE.md	copied	
+A	run:../AG59B-AFH-XIT.md	boyer-magic-squares/claude/msq/minds-20261125/AG59B-AFH-XIT.md	A/A01-AG59B-AFH-XIT.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../neon3/ag59b/F28-RANK1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/ag59b/F28-RANK1-REFEREE.md	A/A52-neon3-ag59b-F28-RANK1-REFEREE.md	copied	
+A	run:../sol3/ag59b/CTL2-afh/-41496/F28/F28.md	boyer-magic-squares/claude/msq/minds-20261125/sol3/ag59b/CTL2-afh/-41496/F28/F28.md	A/A82-sol3-ag59b-CTL2-afh-m41496-F28-F28.md	copied	
+A	run:../claude/ag59b/s3ref/f28/F28-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59b/s3ref/f28/F28-REFEREE.md	A/A15-claude-ag59b-s3ref-f28-F28-REFEREE.md	copied	
+A	run:../../bremner-curves-20261119/NOTES.md	boyer-magic-squares/claude/msq/bremner-curves-20261119/NOTES.md	A/A09-bremner-curves-20261119-NOTES.md	copied	
+A	run:../neon3/c13tc/T2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/c13tc/T2-REFEREE.md	A/A54-neon3-c13tc-T2-REFEREE.md	copied	
+A	run:../neon/pmz/P2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/pmz/P2-REFEREE.md	A/A34-neon-pmz-P2-REFEREE.md	copied	
+A	run:../astra/t2/T2.md	boyer-magic-squares/claude/msq/minds-20261125/astra/t2/T2.md	A/A05-astra-t2-T2.md	copied	
+A	run:../fresh/p2/TRACK-P2.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/p2/TRACK-P2.md	A/A24-fresh-p2-TRACK-P2.md	copied	
+A	run:../astra/wa/WA-GATE.md	boyer-magic-squares/claude/msq/minds-20261125/astra/wa/WA-GATE.md	A/A06-astra-wa-WA-GATE.md	copied	
+A	run:../neon/v7/V7-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v7/V7-REFEREE.md	A/A38-neon-v7-V7-REFEREE.md	copied	
+A	run:../neon/v7/V7-RESIDUAL-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v7/V7-RESIDUAL-REFEREE.md	A/A39-neon-v7-V7-RESIDUAL-REFEREE.md	copied	
+A	run:../neon/v8/V8-GEOMETRY-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v8/V8-GEOMETRY-REFEREE.md	A/A40-neon-v8-V8-GEOMETRY-REFEREE.md	copied	
+A	run:../neon/v8/V8-PENCILS-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v8/V8-PENCILS-REFEREE.md	A/A41-neon-v8-V8-PENCILS-REFEREE.md	copied	
+A	run:../neon/d1/D1-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/d1/D1-GATE-REFEREE.md	A/A32-neon-d1-D1-GATE-REFEREE.md	copied	
+A	run:../neon2/gfp/GFP-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/gfp/GFP-GATE-REFEREE.md	common/C07-neon2-gfp-GFP-GATE-REFEREE.md	copied	
+A	run:../neon3/stepback-item1/ITEM1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/stepback-item1/ITEM1-REFEREE.md	common/C08-neon3-stepback-item1-ITEM1-REFEREE.md	copied	
+A	run:../long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md		withheld by the author (available on request)	scrubbed copy, see SCRUB-LOG.md
+A	run:../sol2/wb/WB-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/wb/WB-REFEREE.md	common/C11-sol2-wb-WB-REFEREE.md	copied	
+A	run:../neon3/stepback-item3a/ITEM3A-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/stepback-item3a/ITEM3A-REFEREE.md	A/A57-neon3-stepback-item3a-ITEM3A-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../heegner-ref-dec9/gens/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/gens/REFEREE.md	common/C04-heegner-ref-dec9-gens-REFEREE.md	copied	
+A	run:../heegner-ref-dec9/scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/scope/REFEREE.md	common/C05-heegner-ref-dec9-scope-REFEREE.md	copied	
+A	run:../fresh/stepback4-ref/v4/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/stepback4-ref/v4/REFEREE.md	A/A25-fresh-stepback4-ref-v4-REFEREE.md	copied	
+A	run:../neon4/orb10-sieve/RESULT-v2.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/orb10-sieve/RESULT-v2.md	A/A59-neon4-orb10-sieve-RESULT-v2.md	copied	
+A	run:../sol2/orb10-ref/REFEREE-ORB10-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/orb10-ref/REFEREE-ORB10-v2.md	A/A77-sol2-orb10-ref-REFEREE-ORB10-v2.md	copied	
+A	run:../orb13full-ref-dec11/closure/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/orb13full-ref-dec11/closure/REFEREE.md	A/A65-orb13full-ref-dec11-closure-REFEREE.md	copied	
+A	run:../orb13full-ref-dec11/coverage/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/orb13full-ref-dec11/coverage/REFEREE.md	A/A66-orb13full-ref-dec11-coverage-REFEREE.md	copied	
+A	run:../sol/SECTION-SEARCH-EVIDENCE.md	boyer-magic-squares/claude/msq/minds-20261125/sol/SECTION-SEARCH-EVIDENCE.md	common/C10-sol-SECTION-SEARCH-EVIDENCE.md	copied	
+A	run:../../harness/cloud-sq/REPORT.md	boyer-magic-squares/claude/msq/harness/cloud-sq/REPORT.md		withheld by the author (available on request)	scrubbed copy, see SCRUB-LOG.md
+A	run:../../p3x3-cloud-20261124/result-20261125/verify.log	boyer-magic-squares/claude/msq/p3x3-cloud-20261124/result-20261125/verify.log	A/A71-p3x3-cloud-20261124-result-20261125-verify.log	copied	
+A	run:../decade-ref-dec10/receipts/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/receipts/REFEREE.md	A/A20-decade-ref-dec10-receipts-REFEREE.md	copied	
+A	run:../decade-ref-dec10/generator/SASS-REVIEW.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/generator/SASS-REVIEW.md	A/A19-decade-ref-dec10-generator-SASS-REVIEW.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../decade-ref-dec10/generator/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/generator/REFEREE.md	A/A18-decade-ref-dec10-generator-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+A	run:../w2w5-ref-dec10/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/w2w5-ref-dec10/REFEREE.md	A/A85-w2w5-ref-dec10-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+B	msq/minds-20261125/sol2/denom-s/APPROXIMATE-RELATION-GCD.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/APPROXIMATE-RELATION-GCD.md	B/B45-sol2-denom-s-APPROXIMATE-RELATION-GCD.md	copied	
+B	msq/minds-20261125/sol2/denom-s/MIXED-GRAM-RIGIDITY.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/MIXED-GRAM-RIGIDITY.md	B/B62-sol2-denom-s-MIXED-GRAM-RIGIDITY.md	copied	
+B	msq/minds-20261125/sol2/denom-s/MIXED-DIVISOR-HEIGHT-LIMIT.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/MIXED-DIVISOR-HEIGHT-LIMIT.md	B/B61-sol2-denom-s-MIXED-DIVISOR-HEIGHT-LIMIT.md	copied	
+B	msq/minds-20261125/sol2/denom-s/ROOT-SURFACE-SPACING-BOUNDS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/ROOT-SURFACE-SPACING-BOUNDS.md	B/B66-sol2-denom-s-ROOT-SURFACE-SPACING-BOUNDS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/ROOT-SURFACE-CUSP-BOUNDS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/ROOT-SURFACE-CUSP-BOUNDS.md	B/B65-sol2-denom-s-ROOT-SURFACE-CUSP-BOUNDS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/AXIAL-GRAM-POSITIVE-CONE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/AXIAL-GRAM-POSITIVE-CONE.md	B/B46-sol2-denom-s-AXIAL-GRAM-POSITIVE-CONE.md	copied	
+B	msq/minds-20261125/sol2/denom-s/MIXED-COEFFICIENT-TAIL-COUNT.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/MIXED-COEFFICIENT-TAIL-COUNT.md	B/B60-sol2-denom-s-MIXED-COEFFICIENT-TAIL-COUNT.md	copied	
+B	msq/minds-20261125/sol2/denom-s/TWO-POINT-ELLIPTIC-GCD-CRITERION.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/TWO-POINT-ELLIPTIC-GCD-CRITERION.md	B/B67-sol2-denom-s-TWO-POINT-ELLIPTIC-GCD-CRITERION.md	copied	
+B	msq/minds-20261125/neon4/denom/D3-FINAL-NEON4-v2.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/denom/D3-FINAL-NEON4-v2.md	B/B34-neon4-denom-D3-FINAL-NEON4-v2.md	copied	
+B	msq/minds-20261125/claude/d9-limit-system/D9-LIMIT-SYSTEM.md	boyer-magic-squares/claude/msq/minds-20261125/claude/d9-limit-system/D9-LIMIT-SYSTEM.md	B/B09-claude-d9-limit-system-D9-LIMIT-SYSTEM.md	copied	
+B	msq/minds-20261125/neon3/denom/d9/D9-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/d9/D9-REFEREE.md	B/B30-neon3-denom-d9-D9-REFEREE.md	copied	
+B	msq/minds-20261125/paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	common/C02-BC114-sol3-referee-REFEREE.md	copied (moderator 14 Dec)	
+B	msq/minds-20261125/neon3/denom/o6/O6-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/o6/O6-REFEREE.md	B/B31-neon3-denom-o6-O6-REFEREE.md	copied	
+B	msq/minds-20261125/neon3/denom/o7/O7-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/o7/O7-REFEREE.md	B/B32-neon3-denom-o7-O7-REFEREE.md	copied	
+B	msq/minds-20261125/neon2/y1r/Y1R-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/y1r/Y1R-REFEREE.md	B/B27-neon2-y1r-Y1R-REFEREE.md	copied	scrubbed copy, see SCRUB-LOG.md
+B	msq/LEDGER.md	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	scrubbed copy, see SCRUB-LOG.md
+B	msq/minds-20261125/long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md		withheld by the author (available on request)	scrubbed copy, see SCRUB-LOG.md
+B	file			excluded:placeholder	the Sources paragraph uses \src{file}{section} to describe the citation format; not a file
+B	msq/fibrex/PLAN.md	boyer-magic-squares/claude/msq/fibrex/PLAN.md	B/B12-fibrex-PLAN.md	copied	
+B	msq/fibrex/dm/NOTES.md	boyer-magic-squares/claude/msq/fibrex/dm/NOTES.md	B/B13-fibrex-dm-NOTES.md	copied	
+B	E1-DIFFERENTIALS.md	boyer-magic-squares/claude/E1-DIFFERENTIALS.md	B/B03-E1-DIFFERENTIALS.md	copied	bare filename resolved to boyer-magic-squares/claude/E1-DIFFERENTIALS.md (current version; msq/e1/e1o/E1-DIFFERENTIALS.before-move.md is an older pre-move snapshot; SHA quoted in neon2b/THEOREM-A-REFEREE.md matches this file); scrubbed copy, see SCRUB-LOG.md
+B	msq/minds-20261125/neon2b/THEOREM-A-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2b/THEOREM-A-REFEREE.md	B/B28-neon2b-THEOREM-A-REFEREE.md	copied	
+B	msq/minds-20261125/sol/eds/EDS-RANK1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol/eds/EDS-RANK1-REFEREE.md	B/B40-sol-eds-EDS-RANK1-REFEREE.md	copied	
+B	msq/minds-20261125/neon/eds/EDS-RANK1.md	boyer-magic-squares/claude/msq/minds-20261125/neon/eds/EDS-RANK1.md	B/B21-neon-eds-EDS-RANK1.md	copied	
+B	msq/minds-20261125/neon/n1/N1-FINITENESS.md	boyer-magic-squares/claude/msq/minds-20261125/neon/n1/N1-FINITENESS.md	B/B22-neon-n1-N1-FINITENESS.md	copied	
+B	msq/minds-20261125/claude/recheck/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/claude/recheck/RECHECK.md	B/B11-claude-recheck-RECHECK.md	copied	
+B	msq/minds-20261125/sol/n1/N1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol/n1/N1-REFEREE.md	B/B41-sol-n1-N1-REFEREE.md	copied	
+B	msq/minds-20261125/fresh/w3/FIXED-RELATION.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/w3/FIXED-RELATION.md	B/B16-fresh-w3-FIXED-RELATION.md	copied	
+B	msq/minds-20261125/neon/wb/WB-GATE1.md	boyer-magic-squares/claude/msq/minds-20261125/neon/wb/WB-GATE1.md	B/B25-neon-wb-WB-GATE1.md	copied	
+B	msq/minds-20261125/sol2/wb/WB-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/wb/WB-REFEREE.md	common/C11-sol2-wb-WB-REFEREE.md	copied	
+B	msq/minds-20261125/neon3/picard/PICARD-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/picard/PICARD-REFEREE.md	B/B33-neon3-picard-PICARD-REFEREE.md	copied	
+B	msq/minds-20261125/astra/denom-audit-s23/S23-AUDIT.md	boyer-magic-squares/claude/msq/minds-20261125/astra/denom-audit-s23/S23-AUDIT.md	B/B05-astra-denom-audit-s23-S23-AUDIT.md	copied	
+B	msq/minds-20261125/sol2/denom-s/GLOBAL-BOTH-RANK-TWO-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/GLOBAL-BOTH-RANK-TWO-v2.md	B/B57-sol2-denom-s-GLOBAL-BOTH-RANK-TWO-v2.md	copied	
+B	msq/minds-20261125/astra/denom/P1.md	boyer-magic-squares/claude/msq/minds-20261125/astra/denom/P1.md	B/B04-astra-denom-P1.md	copied	
+B	msq/minds-20261125/sol2/denom-s/NORM-FORTY.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/NORM-FORTY.md	B/B64-sol2-denom-s-NORM-FORTY.md	copied	
+B	msq/minds-20261125/councils/own-answer-dec3/advisor-codex/ANSWER.md	boyer-magic-squares/claude/msq/minds-20261125/councils/own-answer-dec3/advisor-codex/ANSWER.md	B/B01-BC96-V2-codex-advisor-answer.md	copied (moderator 14 Dec)	
+B	msq/minds-20261125/astra/denom-v3/V3.md	boyer-magic-squares/claude/msq/minds-20261125/astra/denom-v3/V3.md	B/B07-astra-denom-v3-V3.md	copied	
+B	msq/minds-20261125/astra/denom-v3-r34/RANK34.md	boyer-magic-squares/claude/msq/minds-20261125/astra/denom-v3-r34/RANK34.md	B/B08-astra-denom-v3-r34-RANK34.md	copied	
+B	msq/minds-20261125/claude/denom-mixed2/P3-MIX2.md	boyer-magic-squares/claude/msq/minds-20261125/claude/denom-mixed2/P3-MIX2.md	B/B10-claude-denom-mixed2-P3-MIX2.md	copied	
+B	msq/minds-20261125/long-crosscheck-dec9/rank3-ref/a/REFEREE-A.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/a/REFEREE-A.md	B/B18-long-crosscheck-dec9-rank3-ref-a-REFEREE-A.md	copied	scrubbed copy, see SCRUB-LOG.md
+B	msq/minds-20261125/long-crosscheck-dec9/rank3-ref/c/REPROVE.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/c/REPROVE.md	B/B20-long-crosscheck-dec9-rank3-ref-c-REPROVE.md	copied	
+B	msq/minds-20261125/long-crosscheck-dec9/rank3-ref/b/REFEREE-B.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/b/REFEREE-B.md	B/B19-long-crosscheck-dec9-rank3-ref-b-REFEREE-B.md	copied	
+B	msq/minds-20261125/long-crosscheck-dec9/neon/UPGRADES-v2.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/neon/UPGRADES-v2.md	B/B17-long-crosscheck-dec9-neon-UPGRADES-v2.md	copied	
+B	msq/minds-20261125/sol2/upgrades-ref/RECHECK-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/upgrades-ref/RECHECK-v2.md	B/B69-sol2-upgrades-ref-RECHECK-v2.md	copied	
+B	msq/minds-20261125/heegner-ref-dec9/gens/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/gens/REFEREE.md	common/C04-heegner-ref-dec9-gens-REFEREE.md	copied	
+B	msq/minds-20261125/heegner-ref-dec9/scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/scope/REFEREE.md	common/C05-heegner-ref-dec9-scope-REFEREE.md	copied	
+B	msq/minds-20261125/sol2/denom-s/EFFECTIVE-BOUNDARY-COEFFICIENT.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/EFFECTIVE-BOUNDARY-COEFFICIENT.md	B/B54-sol2-denom-s-EFFECTIVE-BOUNDARY-COEFFICIENT.md	copied	
+B	msq/minds-20261125/sol2/denom-s/TWO-TERM-REAL-BOUNDARY.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/TWO-TERM-REAL-BOUNDARY.md	B/B68-sol2-denom-s-TWO-TERM-REAL-BOUNDARY.md	copied	
+B	msq/minds-20261125/sol2/denom-s/LOWER-COEFFICIENT-GRAM.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/LOWER-COEFFICIENT-GRAM.md	B/B59-sol2-denom-s-LOWER-COEFFICIENT-GRAM.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CM-LOG-SPACING-BOUND.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CM-LOG-SPACING-BOUND.md	B/B47-sol2-denom-s-CM-LOG-SPACING-BOUND.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CM-SATURATION-SPACING-BOUND.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CM-SATURATION-SPACING-BOUND.md	B/B49-sol2-denom-s-CM-SATURATION-SPACING-BOUND.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CM-REDUCED-BASIS-GAPS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CM-REDUCED-BASIS-GAPS.md	B/B48-sol2-denom-s-CM-REDUCED-BASIS-GAPS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/FIXED-CORNER-FIBRE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/FIXED-CORNER-FIBRE.md	B/B55-sol2-denom-s-FIXED-CORNER-FIBRE.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CORNER-JACOBIAN-HEIGHTS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CORNER-JACOBIAN-HEIGHTS.md	B/B50-sol2-denom-s-CORNER-JACOBIAN-HEIGHTS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CORNER-POTENTIAL-CONSTANT-FACTORS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CORNER-POTENTIAL-CONSTANT-FACTORS.md	B/B52-sol2-denom-s-CORNER-POTENTIAL-CONSTANT-FACTORS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CORNER-SYMMETRY-RANKS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CORNER-SYMMETRY-RANKS.md	B/B53-sol2-denom-s-CORNER-SYMMETRY-RANKS.md	copied	
+B	msq/minds-20261125/sol2/denom-s/CORNER-LEGENDRE-ISOGENIES.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/CORNER-LEGENDRE-ISOGENIES.md	B/B51-sol2-denom-s-CORNER-LEGENDRE-ISOGENIES.md	copied	
+B	msq/minds-20261125/sol2/denom-s/LEGENDRE-TWIST-RESIDUE-RANK.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/LEGENDRE-TWIST-RESIDUE-RANK.md	B/B58-sol2-denom-s-LEGENDRE-TWIST-RESIDUE-RANK.md	copied	
+B	msq/minds-20261125/neon/o1/O1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/o1/O1-REFEREE.md	B/B23-neon-o1-O1-REFEREE.md	copied	
+B	msq/minds-20261125/neon2/o4/O4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/o4/O4-REFEREE.md	B/B26-neon2-o4-O4-REFEREE.md	copied	
+B	msq/minds-20261125/neon2/gfp/GFP-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/gfp/GFP-GATE-REFEREE.md	common/C07-neon2-gfp-GFP-GATE-REFEREE.md	copied	
+B	msq/minds-20261125/sol/v7/residual/V7-CONTACT.md	boyer-magic-squares/claude/msq/minds-20261125/sol/v7/residual/V7-CONTACT.md	B/B44-sol-v7-residual-V7-CONTACT.md	copied	
+B	msq/minds-20261125/fresh/v8/V8-PENCILS.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/v8/V8-PENCILS.md	B/B15-fresh-v8-V8-PENCILS.md	copied	
+B	msq/minds-20261125/fresh/d1/D1-GATE.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/d1/D1-GATE.md	B/B14-fresh-d1-D1-GATE.md	copied	
+register	CLAIMS-A-v4.4.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/CLAIMS-A-v4.4.md	A/A02-CLAIMS-A-v4.5.md	copied	claims register itself
+register	paper-a-v4.4.tex	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/paper-a-v4.4.tex		excluded:superseded private draft (moderator 14 Dec)	linked from CLAIMS-A-v4.4.md
+register	../../LEDGER.md	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../paper-ref-dec9/a-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-math/RECHECK.md	A/A72-paper-ref-dec9-a-math-RECHECK.md	copied	linked from CLAIMS-A-v4.4.md
+register	../paper-ref-dec9/a-scope/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-scope/RECHECK.md	A/A73-paper-ref-dec9-a-scope-RECHECK.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon3/paper-a-v3/REFEREE-v3.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/paper-a-v3/REFEREE-v3.md	A/A55-neon3-paper-a-v3-REFEREE-v3.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/w8/W8-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/w8/W8-REFEREE.md	A/A50-neon2-w8-W8-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../writeup/EVERY-SIZE-DRAFT-v2.md	boyer-magic-squares/claude/msq/writeup/EVERY-SIZE-DRAFT-v2.md	A/A86-writeup-EVERY-SIZE-DRAFT-v2.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon3/papera/PAPERA-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/papera/PAPERA-REFEREE.md	A/A56-neon3-papera-PAPERA-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../newidea-20261028/REFEREE-theoremA-claude.md	boyer-magic-squares/claude/msq/newidea-20261028/REFEREE-theoremA-claude.md	A/A63-newidea-20261028-REFEREE-theoremA-claude.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../newidea-20261028/REFEREE-theoremE-claude.md	boyer-magic-squares/claude/msq/newidea-20261028/REFEREE-theoremE-claude.md	A/A64-newidea-20261028-REFEREE-theoremE-claude.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../REFEREE-C7-2026-11-03.md	boyer-magic-squares/claude/msq/REFEREE-C7-2026-11-03.md	A/A03-REFEREE-C7-2026-11-03.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../writeup/checks/recount.out	boyer-magic-squares/claude/msq/writeup/checks/recount.out	A/A87-writeup-checks-recount.out	copied	linked from CLAIMS-A-v4.4.md
+register	../fresh/brauer/v2/BRAUER-REFEREE-V2.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/brauer/v2/BRAUER-REFEREE-V2.md	A/A23-fresh-brauer-v2-BRAUER-REFEREE-V2.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../lean-8square/Msq8/Main.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/Main.lean	A/A29-lean-8square-Msq8-Main.lean	copied	linked from CLAIMS-A-v4.4.md
+register	../../lean-8square/Msq8/TheoremC7.lean	boyer-magic-squares/claude/msq/lean-8square/Msq8/TheoremC7.lean	A/A31-lean-8square-Msq8-TheoremC7.lean	copied	linked from CLAIMS-A-v4.4.md
+register	../claude/m18/M18-SPOTCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/claude/m18/M18-SPOTCHECK.md	A/A16-claude-m18-M18-SPOTCHECK.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../claude/product/PHASE1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/product/PHASE1-REFEREE.md	A/A17-claude-product-PHASE1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/dec2/orbifold/ORBIFOLD-LEMMA-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/dec2/orbifold/ORBIFOLD-LEMMA-REFEREE.md	A/A46-neon2-dec2-orbifold-ORBIFOLD-LEMMA-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol3/d12-ref/REFEREE-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol3/d12-ref/REFEREE-v2.md	A/A84-sol3-d12-ref-REFEREE-v2.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol3/census-r4-ref/REFEREE-CENSUS-R4.md	boyer-magic-squares/claude/msq/minds-20261125/sol3/census-r4-ref/REFEREE-CENSUS-R4.md	A/A83-sol3-census-r4-ref-REFEREE-CENSUS-R4.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/d12-norm/CENSUS-R4.md	boyer-magic-squares/claude/msq/minds-20261125/neon/d12-norm/CENSUS-R4.md	A/A33-neon-d12-norm-CENSUS-R4.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../sol2/v3/V3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/v3/V3-REFEREE.md	A/A81-sol2-v3-V3-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol2/t1/T1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/t1/T1-REFEREE.md	A/A79-sol2-t1-T1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol2/u4/U4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/u4/U4-REFEREE.md	A/A80-sol2-u4-U4-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon3/t5/T5-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/t5/T5-REFEREE.md	A/A58-neon3-t5-T5-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	common/C02-BC114-sol3-referee-REFEREE.md	copied (moderator 14 Dec)	linked from CLAIMS-A-v4.4.md
+register	../neon2/u2/U2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/u2/U2-REFEREE.md	A/A49-neon2-u2-U2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon4/u3/U3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/u3/U3-REFEREE.md	A/A61-neon4-u3-U3-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/ag59/s1/S1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59/s1/S1-REFEREE.md	A/A42-neon2-ag59-s1-S1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon3/ag59/S2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/ag59/S2-REFEREE.md	A/A51-neon3-ag59-S2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../claude/ag59/s3ref/S3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59/s3ref/S3-REFEREE.md	A/A12-claude-ag59-s3ref-S3-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../claude/ag59/s3ref/S3-74-DELTA.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59/s3ref/S3-74-DELTA.md	A/A11-claude-ag59-s3ref-S3-74-DELTA.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/ag59/s4/S4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59/s4/S4-REFEREE.md	A/A43-neon2-ag59-s4-S4-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/ag59b/s1/S1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59b/s1/S1-REFEREE.md	A/A44-neon2-ag59b-s1-S1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon3/ag59b/S2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/ag59b/S2-REFEREE.md	A/A53-neon3-ag59b-S2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../claude/ag59b/s3ref/S3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59b/s3ref/S3-REFEREE.md	A/A14-claude-ag59b-s3ref-S3-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/ag59b/s4/S4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/ag59b/s4/S4-REFEREE.md	A/A45-neon2-ag59b-s4-S4-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon3/ag59b/F28-RANK1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/ag59b/F28-RANK1-REFEREE.md	A/A52-neon3-ag59b-F28-RANK1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../claude/ag59b/s3ref/f28/F28-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/claude/ag59b/s3ref/f28/F28-REFEREE.md	A/A15-claude-ag59b-s3ref-f28-F28-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon3/c13tc/T2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/c13tc/T2-REFEREE.md	A/A54-neon3-c13tc-T2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/pmz/P2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/pmz/P2-REFEREE.md	A/A34-neon-pmz-P2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon4/t2/T2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/t2/T2-REFEREE.md	A/A60-neon4-t2-T2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/p2/TRACK-P2-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/p2/TRACK-P2-REFEREE.md	A/A48-neon2-p2-TRACK-P2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon4/wa/WA-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/wa/WA-REFEREE.md	A/A62-neon4-wa-WA-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/v7/V7-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v7/V7-REFEREE.md	A/A38-neon-v7-V7-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/v7/V7-RESIDUAL-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v7/V7-RESIDUAL-REFEREE.md	A/A39-neon-v7-V7-RESIDUAL-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/v8/V8-GEOMETRY-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v8/V8-GEOMETRY-REFEREE.md	A/A40-neon-v8-V8-GEOMETRY-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/v8/V8-PENCILS-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/v8/V8-PENCILS-REFEREE.md	A/A41-neon-v8-V8-PENCILS-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon/d1/D1-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/d1/D1-GATE-REFEREE.md	A/A32-neon-d1-D1-GATE-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/gfp/GFP-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/gfp/GFP-GATE-REFEREE.md	common/C07-neon2-gfp-GFP-GATE-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon3/stepback-item1/ITEM1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/stepback-item1/ITEM1-REFEREE.md	common/C08-neon3-stepback-item1-ITEM1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol2/wb/WB-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/wb/WB-REFEREE.md	common/C11-sol2-wb-WB-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon3/stepback-item3a/ITEM3A-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/stepback-item3a/ITEM3A-REFEREE.md	A/A57-neon3-stepback-item3a-ITEM3A-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../fresh/stepback4-ref/v4/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/fresh/stepback4-ref/v4/REFEREE.md	A/A25-fresh-stepback4-ref-v4-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon2/dp4-walk/REPORT.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/dp4-walk/REPORT.md	A/A47-neon2-dp4-walk-REPORT.md	copied	linked from CLAIMS-A-v4.4.md
+register	../neon4/orb10-sieve/RESULT-v2.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/orb10-sieve/RESULT-v2.md	A/A59-neon4-orb10-sieve-RESULT-v2.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol2/orb10-ref/REFEREE-ORB10.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/orb10-ref/REFEREE-ORB10.md	A/A78-sol2-orb10-ref-REFEREE-ORB10.md	copied	linked from CLAIMS-A-v4.4.md
+register	../sol2/orb10-ref/REFEREE-ORB10-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/orb10-ref/REFEREE-ORB10-v2.md	A/A77-sol2-orb10-ref-REFEREE-ORB10-v2.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../harness/cloud-sq/REPORT.md	boyer-magic-squares/claude/msq/harness/cloud-sq/REPORT.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../sol2/SECTION-SEARCH.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/SECTION-SEARCH.md	A/A76-sol2-SECTION-SEARCH.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../p3x3-cloud-20261124/result-20261125/verify.log	boyer-magic-squares/claude/msq/p3x3-cloud-20261124/result-20261125/verify.log	A/A71-p3x3-cloud-20261124-result-20261125-verify.log	copied	linked from CLAIMS-A-v4.4.md
+register	../decade-ref-dec10/receipts/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/receipts/REFEREE.md	A/A20-decade-ref-dec10-receipts-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../decade-ref-dec10/receipts/receipts.tsv	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/receipts/receipts.tsv		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md
+register	../decade-ref-dec10/generator/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/generator/REFEREE.md	A/A18-decade-ref-dec10-generator-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../decade-ref-dec10/sass-check/NOTES.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/sass-check/NOTES.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../decade-ref-dec10/generator/SASS-REVIEW.md	boyer-magic-squares/claude/msq/minds-20261125/decade-ref-dec10/generator/SASS-REVIEW.md	A/A19-decade-ref-dec10-generator-SASS-REVIEW.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../w2w5-ref-dec10/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/w2w5-ref-dec10/REFEREE.md	A/A85-w2w5-ref-dec10-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../overnight-dec11/t2-ref1/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-ref1/REFEREE.md	A/A69-overnight-dec11-t2-ref1-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../overnight-dec11/t2-ref2/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-ref2/REFEREE.md	A/A70-overnight-dec11-t2-ref2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../overnight-dec11/t2-cleanroom/PROOF.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-cleanroom/PROOF.md	A/A67-overnight-dec11-t2-cleanroom-PROOF.md	copied	linked from CLAIMS-A-v4.4.md
+register	../overnight-dec11/t2-cleanroom/VERDICT.md	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-cleanroom/VERDICT.md	A/A68-overnight-dec11-t2-cleanroom-VERDICT.md	copied	linked from CLAIMS-A-v4.4.md
+register	../referee-bc123-wording-dec13/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/referee-bc123-wording-dec13/REFEREE.md	A/A74-referee-bc123-wording-dec13-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../../LEDGER.md#L392	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md; scrubbed copy, see SCRUB-LOG.md
+register	../overnight-dec11/t2-ref2/REFEREE.md#L19	boyer-magic-squares/claude/msq/minds-20261125/overnight-dec11/t2-ref2/REFEREE.md	A/A70-overnight-dec11-t2-ref2-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../referee-openai-vojta-dec12/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/referee-openai-vojta-dec12/REFEREE.md		withheld by the author (available on request)	linked from CLAIMS-A-v4.4.md
+register	../heegner-ref-dec9/gens/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/gens/REFEREE.md	common/C04-heegner-ref-dec9-gens-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../heegner-ref-dec9/scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/scope/REFEREE.md	common/C05-heegner-ref-dec9-scope-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../orb13full-ref-dec11/coverage/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/orb13full-ref-dec11/coverage/REFEREE.md	A/A66-orb13full-ref-dec11-coverage-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	../orb13full-ref-dec11/closure/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/orb13full-ref-dec11/closure/REFEREE.md	A/A65-orb13full-ref-dec11-closure-REFEREE.md	copied	linked from CLAIMS-A-v4.4.md
+register	CLAIMS-B-v6.6.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/CLAIMS-B-v6.6.md	B/B02-CLAIMS-B-v6.7.md	copied	claims register itself
+register	paper-b-v6.5/paper-v6.5.tex	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/paper-b-v6.5/paper-v6.5.tex		excluded:superseded private draft (moderator 14 Dec)	linked from CLAIMS-B-v6.6.md
+register	../paper-ref-dec9/b-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-math/RECHECK.md	B/B37-paper-ref-dec9-b-math-RECHECK.md	copied	linked from CLAIMS-B-v6.6.md
+register	../paper-ref-dec9/b-scope/FINAL-CHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-scope/FINAL-CHECK.md	B/B38-paper-ref-dec9-b-scope-FINAL-CHECK.md	copied	linked from CLAIMS-B-v6.6.md
+register	../referee-openai-vojta-dec12/source/vojta.pdf	boyer-magic-squares/claude/msq/minds-20261125/referee-openai-vojta-dec12/source/vojta.pdf		excluded:third-party; cite public OpenAI preprint instead	linked from CLAIMS-B-v6.6.md
+register	../referee-openai-vojta-dec12/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/referee-openai-vojta-dec12/REFEREE.md		withheld by the author (available on request)	linked from CLAIMS-B-v6.6.md
+register	../astra2/paper-b-v6/v6.3/later-draft.tex	boyer-magic-squares/claude/msq/minds-20261125/astra2/paper-b-v6/v6.3/later-draft.tex		excluded:superseded private draft (moderator 14 Dec)	linked from CLAIMS-B-v6.6.md
+register	../heegner-ref-dec9/gens/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/gens/REFEREE.md	common/C04-heegner-ref-dec9-gens-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon4/heegner-unblock/GENERATORS.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/heegner-unblock/GENERATORS.md	B/B35-neon4-heegner-unblock-GENERATORS.md	copied	linked from CLAIMS-B-v6.6.md
+register	../heegner-ref-dec9/scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/heegner-ref-dec9/scope/REFEREE.md	common/C05-heegner-ref-dec9-scope-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../../LEDGER.md#L388	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	https://github.com/openai/math/blob/231fff3d84657fd4e36282e32c099d048bbe6b68/preprints/A-pointwise-2-converse-for-elliptic-curves-with-rational-two-torsion-October-7-2026/paper.pdf			excluded:external URL to third-party preprint	linked from CLAIMS-B-v6.6.md; public; not bundled
+register	../sol2/upgrades-ref/RECHECK-v2.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/upgrades-ref/RECHECK-v2.md	B/B69-sol2-upgrades-ref-RECHECK-v2.md	copied	linked from CLAIMS-B-v6.6.md
+register	../long-crosscheck-dec9/neon/UPGRADES-v2.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/neon/UPGRADES-v2.md	B/B17-long-crosscheck-dec9-neon-UPGRADES-v2.md	copied	linked from CLAIMS-B-v6.6.md
+register	../long-crosscheck-dec9/rank3-ref/a/REFEREE-A.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/a/REFEREE-A.md	B/B18-long-crosscheck-dec9-rank3-ref-a-REFEREE-A.md	copied	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	../long-crosscheck-dec9/rank3-ref/b/REFEREE-B.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/b/REFEREE-B.md	B/B19-long-crosscheck-dec9-rank3-ref-b-REFEREE-B.md	copied	linked from CLAIMS-B-v6.6.md
+register	../long-crosscheck-dec9/rank3-ref/c/REPROVE.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/rank3-ref/c/REPROVE.md	B/B20-long-crosscheck-dec9-rank3-ref-c-REPROVE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol2/denom-s/GAUSSIAN-RANK-THREE-EXPONENTS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/GAUSSIAN-RANK-THREE-EXPONENTS.md	B/B56-sol2-denom-s-GAUSSIAN-RANK-THREE-EXPONENTS.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon3/denom/o6/O6-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/o6/O6-REFEREE.md	B/B31-neon3-denom-o6-O6-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol2/denom-s/MIXED-LARGE-RELATIONS.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/denom-s/MIXED-LARGE-RELATIONS.md	B/B63-sol2-denom-s-MIXED-LARGE-RELATIONS.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon/o1/O1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/o1/O1-REFEREE.md	B/B23-neon-o1-O1-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon2/o4/O4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/o4/O4-REFEREE.md	B/B26-neon2-o4-O4-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon3/denom/o7/O7-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/o7/O7-REFEREE.md	B/B32-neon3-denom-o7-O7-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon2/gfp/GFP-GATE-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/gfp/GFP-GATE-REFEREE.md	common/C07-neon2-gfp-GFP-GATE-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon3/stepback-item1/ITEM1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/stepback-item1/ITEM1-REFEREE.md	common/C08-neon3-stepback-item1-ITEM1-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paths-dec8/p14-kawamata-ueno/sol3-referee/REFEREE.md	common/C02-BC114-sol3-referee-REFEREE.md	copied (moderator 14 Dec)	linked from CLAIMS-B-v6.6.md
+register	../paths-dec8/p14-kawamata-ueno/lifts.csv	boyer-magic-squares/claude/msq/minds-20261125/paths-dec8/p14-kawamata-ueno/lifts.csv	common/C01-BC114-lifts.csv	copied (moderator 14 Dec)	linked from CLAIMS-B-v6.6.md
+register	../sol/SECTION-SEARCH-EVIDENCE.md#L19	boyer-magic-squares/claude/msq/minds-20261125/sol/SECTION-SEARCH-EVIDENCE.md	common/C10-sol-SECTION-SEARCH-EVIDENCE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../../referee-20261117/engine-direct/REFEREE.md	boyer-magic-squares/claude/msq/referee-20261117/engine-direct/REFEREE.md	B/B39-referee-20261117-engine-direct-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon2b/THEOREM-A-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2b/THEOREM-A-REFEREE.md	B/B28-neon2b-THEOREM-A-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon2/y1r/Y1R-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon2/y1r/Y1R-REFEREE.md	B/B27-neon2-y1r-Y1R-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	../neon3/picard/PICARD-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/picard/PICARD-REFEREE.md	B/B33-neon3-picard-PICARD-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol2/wb/WB-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol2/wb/WB-REFEREE.md	common/C11-sol2-wb-WB-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol/eds/EDS-RANK1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol/eds/EDS-RANK1-REFEREE.md	B/B40-sol-eds-EDS-RANK1-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol/n1/N1-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/sol/n1/N1-REFEREE.md	B/B41-sol-n1-N1-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon4/w3/W3-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon4/w3/W3-REFEREE.md	B/B36-neon4-w3-W3-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol/paper-b-v4/CLAIMS-v4.md	boyer-magic-squares/claude/msq/minds-20261125/sol/paper-b-v4/CLAIMS-v4.md	B/B42-sol-paper-b-v4-CLAIMS-v4.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon3/denom/d6/D6-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon3/denom/d6/D6-REFEREE.md	B/B29-neon3-denom-d6-D6-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../astra/denom-d12-audit/AUDIT.md	boyer-magic-squares/claude/msq/minds-20261125/astra/denom-d12-audit/AUDIT.md	B/B06-astra-denom-d12-audit-AUDIT.md	copied	linked from CLAIMS-B-v6.6.md
+register	../sol/paper-b-v5/CLAIMS-v5.md	boyer-magic-squares/claude/msq/minds-20261125/sol/paper-b-v5/CLAIMS-v5.md	B/B43-sol-paper-b-v5-CLAIMS-v5.md	copied	linked from CLAIMS-B-v6.6.md
+register	../neon/w4/W4-REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/neon/w4/W4-REFEREE.md	B/B24-neon-w4-W4-REFEREE.md	copied	linked from CLAIMS-B-v6.6.md
+register	../../LEDGER.md	boyer-magic-squares/claude/msq/LEDGER.md		withheld by the author (available on request)	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	../long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md	boyer-magic-squares/claude/msq/minds-20261125/long-crosscheck-dec9/sol3/LONG-CROSSCHECK.md		withheld by the author (available on request)	linked from CLAIMS-B-v6.6.md; scrubbed copy, see SCRUB-LOG.md
+register	paper-ref-dec13/a-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/a-math/RECHECK.md	common/C12-paper-ref-dec13-a-math-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/a-math/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/a-math/REFEREE.md	common/C13-paper-ref-dec13-a-math-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/a-scope/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/a-scope/RECHECK.md	common/C14-paper-ref-dec13-a-scope-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/a-scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/a-scope/REFEREE.md	common/C15-paper-ref-dec13-a-scope-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/b-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/b-math/RECHECK.md	common/C16-paper-ref-dec13-b-math-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/b-math/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/b-math/REFEREE.md	common/C17-paper-ref-dec13-b-math-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/b-scope/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/b-scope/RECHECK.md	common/C18-paper-ref-dec13-b-scope-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec13/b-scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec13/b-scope/REFEREE.md	common/C19-paper-ref-dec13-b-scope-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/a-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-math/RECHECK.md	A/A72-paper-ref-dec9-a-math-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/a-math/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-math/REFEREE.md	common/C21-paper-ref-dec9-a-math-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/a-scope/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-scope/RECHECK.md	A/A73-paper-ref-dec9-a-scope-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/a-scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/a-scope/REFEREE.md	common/C23-paper-ref-dec9-a-scope-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/b-math/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-math/RECHECK.md	B/B37-paper-ref-dec9-b-math-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/b-math/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-math/REFEREE.md	common/C25-paper-ref-dec9-b-math-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/b-scope/FINAL-CHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-scope/FINAL-CHECK.md	B/B38-paper-ref-dec9-b-scope-FINAL-CHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/b-scope/RECHECK.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-scope/RECHECK.md	common/C27-paper-ref-dec9-b-scope-RECHECK.md	copied (moderator 14 Dec)	paper review record
+register	paper-ref-dec9/b-scope/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/paper-ref-dec9/b-scope/REFEREE.md	common/C28-paper-ref-dec9-b-scope-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	papers-release-dec13/MODERATOR-v6.6.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec13/MODERATOR-v6.6.md	common/C29-papers-release-dec13-MODERATOR-v6.6.md	copied (moderator 14 Dec)	paper review record
+register	brevity-review-dec14/astra/REVIEW.md	boyer-magic-squares/claude/msq/minds-20261125/brevity-review-dec14/astra/REVIEW.md		withheld by the author (available on request)	paper review record
+register	brevity-review-dec14/sol/REVIEW.md	boyer-magic-squares/claude/msq/minds-20261125/brevity-review-dec14/sol/REVIEW.md		withheld by the author (available on request)	paper review record
+register	papers-release-dec14/scope-a/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec14/scope-a/REFEREE.md	common/C24-papers-release-dec14-scope-a-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	papers-release-dec14/scope-b/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec14/scope-b/REFEREE.md	common/C26-papers-release-dec14-scope-b-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	papers-release-dec14/math-a/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec14/math-a/REFEREE.md	common/C30-papers-release-dec14-math-a-REFEREE.md	copied (moderator 14 Dec)	paper review record
+register	papers-release-dec14/math-b/REFEREE.md	boyer-magic-squares/claude/msq/minds-20261125/papers-release-dec14/math-b/REFEREE.md	common/C31-papers-release-dec14-math-b-REFEREE.md	copied (moderator 14 Dec)	paper review record
