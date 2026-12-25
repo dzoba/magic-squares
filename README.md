@@ -7,6 +7,7 @@ code.
 | Folder | What it holds |
 |---|---|
 | [`squares-of-squares/`](squares-of-squares/) | Two papers (December 2026) on 3 × 3 magic squares whose entries are perfect squares, with 184 supporting files |
+| [`powers/`](powers/) | Eighteen magic and semi-magic squares of distinct k-th powers for k = 4 to 12 (November and December 2026), with two checkers |
 
 Nothing here has been peer reviewed. Corrections and independent checks are welcome; please open an issue.
 

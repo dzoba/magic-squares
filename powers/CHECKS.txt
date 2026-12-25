@@ -1,0 +1,54 @@
+magic-11x11-4th-powers.txt
+  python PASS magic n=11 k=4 lines=24 bases 1..247 S=6246524086
+  pari   PASS magic n=11 k=4 lines=24 bases 1..247 S=6246524086
+magic-12x12-4th-powers.txt
+  python PASS magic n=12 k=4 lines=26 bases 1..228 S=6370287702
+  pari   PASS magic n=12 k=4 lines=26 bases 1..228 S=6370287702
+magic-14x14-4th-powers.txt
+  python PASS magic n=14 k=4 lines=30 bases 1..324 S=27735532759
+  pari   PASS magic n=14 k=4 lines=30 bases 1..324 S=27735532759
+magic-18x18-5th-powers.txt
+  python PASS magic n=18 k=5 lines=38 bases 1..416 S=31163614350000
+  pari   PASS magic n=18 k=5 lines=38 bases 1..416 S=31163614350000
+magic-19x19-5th-powers.txt
+  python PASS magic n=19 k=5 lines=40 bases 1..460 S=59382523406250
+  pari   PASS magic n=19 k=5 lines=40 bases 1..460 S=59382523406250
+magic-20x20-5th-powers.txt
+  python PASS magic n=20 k=5 lines=42 bases 1..493 S=93728135840625
+  pari   PASS magic n=20 k=5 lines=42 bases 1..493 S=93728135840625
+magic-224x224-12th-powers.txt
+  python PASS magic n=224 k=12 lines=450 bases 1..56600 S=18625238397103530330540433113947607752197206239023705276416
+  pari   PASS magic n=224 k=12 lines=450 bases 1..56600 S=18625238397103530330540433113947607752197206239023705276416
+magic-230x230-11th-powers.txt
+  python PASS magic n=230 k=11 lines=462 bases 1..60305 S=735380902169165074614380652001245678561517243012743168
+  pari   PASS magic n=230 k=11 lines=462 bases 1..60305 S=735380902169165074614380652001245678561517243012743168
+magic-240x240-10th-powers.txt
+  python PASS magic n=240 k=10 lines=482 bases 1..73728 S=103548327178061379027054808670189531833219045059342
+  pari   PASS magic n=240 k=10 lines=482 bases 1..73728 S=103548327178061379027054808670189531833219045059342
+magic-266x266-9th-powers.txt
+  python PASS magic n=266 k=9 lines=534 bases 4..141509 S=605370225693956101177892084393218476921858293760
+  pari   PASS magic n=266 k=9 lines=534 bases 4..141509 S=605370225693956101177892084393218476921858293760
+magic-32x32-6th-powers.txt
+  python PASS magic n=32 k=6 lines=66 bases 1..3600 S=9956540868891144093696
+  pari   PASS magic n=32 k=6 lines=66 bases 1..3600 S=9956540868891144093696
+magic-32x32-7th-powers.txt
+  python PASS magic n=32 k=7 lines=66 bases 3..2292 S=935956029858144428490752
+  pari   PASS magic n=32 k=7 lines=66 bases 3..2292 S=935956029858144428490752
+magic-33x33-7th-powers.txt
+  python PASS magic n=33 k=7 lines=68 bases 2..2109 S=458370281554266904592384
+  pari   PASS magic n=33 k=7 lines=68 bases 2..2109 S=458370281554266904592384
+magic-34x34-7th-powers.txt
+  python PASS magic n=34 k=7 lines=70 bases 2..2148 S=573210693015523402186752
+  pari   PASS magic n=34 k=7 lines=70 bases 2..2148 S=573210693015523402186752
+magic-38x38-7th-powers.txt
+  python PASS magic n=38 k=7 lines=78 bases 1..2240 S=1008701877154880700809216
+  pari   PASS magic n=38 k=7 lines=78 bases 1..2240 S=1008701877154880700809216
+magic-52x52-8th-powers.txt
+  python PASS magic n=52 k=8 lines=106 bases 3..5449 S=3207583711887360002026013185938
+  pari   PASS magic n=52 k=8 lines=106 bases 3..5449 S=3207583711887360002026013185938
+semimagic-15x15-5th-powers.txt
+  python PASS semi n=15 k=5 lines=30 bases 2..422 S=22908930120032
+  pari   PASS semi n=15 k=5 lines=30 bases 2..422 S=22908930120032
+semimagic-24x24-6th-powers.txt
+  python PASS semi n=24 k=6 lines=48 bases 1..1299 S=8124975419653023620
+  pari   PASS semi n=24 k=6 lines=48 bases 1..1299 S=8124975419653023620
