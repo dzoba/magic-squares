@@ -32,6 +32,14 @@ The 11 × 11 of fourth powers, the 18 × 18 of fifth powers, the 15 × 15 semi-m
 the same powers came first and are kept because they were found and reported along the way. Christian Boyer's
 [multimagie.com](http://www.multimagie.com) keeps the record tables for fourth to seventh powers.
 
+## Paper
+
+[`paper/`](paper/) holds *Small magic and semi-magic squares of distinct powers* (Chris Dzoba, 27 December 2026,
+9 pages): [PDF](paper/paper.pdf), [LaTeX source](paper/paper.tex). It describes how each square was found, compares
+the orders with earlier examples and the literature, and gives the cost history of the searches. Its own copies of
+the bases are in [`paper/data/`](paper/data/) (same bases as `squares/`, shorter file names), with
+[`paper/check.py`](paper/check.py) and [`paper/check.gp`](paper/check.gp). Run both from `paper/`.
+
 ## Checking
 
 Two independent checkers use exact integer arithmetic. [`check.py`](check.py) needs only Python 3, and

@@ -1,0 +1,308 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1.01in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,xcolor,hyperref}
+\definecolor{ink}{RGB}{33,74,108}
+\hypersetup{colorlinks=true,linkcolor=ink,urlcolor=ink,citecolor=ink,
+pdfauthor={Chris Dzoba},pdftitle={Small magic and semi-magic squares of distinct powers}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.43em}
+\setlength{\emergencystretch}{2em}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\lead}[1]{\par\smallskip\textbf{#1.}\enspace}
+\newcommand{\file}[1]{\texttt{#1}}
+
+\linespread{1.12}
+\raggedbottom
+\begin{document}
+{\centering\LARGE\bfseries Small magic and semi-magic squares\\ of distinct powers\par}
+{\centering Chris Dzoba\par
+\small Independent researcher \(\cdot\) \texttt{chris@dzoba.com} \(\cdot\) 27 December 2026\par}
+
+\textbf{Abstract.} We give sixteen magic squares and two semi-magic squares of distinct positive $k$th powers, for $4\le k\le12$. The smallest examples here include a magic square of fourth powers of order 11 and a semi-magic square of fifth powers of order 15. For the smaller orders we assembled disjoint columns from exact rows and then looked for two diagonals. For the larger orders we fixed the diagonals first and reserved bases divisible by high powers of a small prime for the last columns. The accompanying files give every base. The results are upper bounds on the least possible orders.
+
+\section{The records and the comparison}
+Write $x_{ij}$ for the base in cell $(i,j)$. All $n^2$ bases must be distinct positive integers, with $n>1$. The entries are $x_{ij}^k$. A semi-magic square has the same sum $S$ on every row and column. A magic square also has sum $S$ on each main diagonal. We require equality only at exponent $k$. The bases may have gaps.
+
+The table gives the orders of our examples from November and December 2026 alongside earlier examples listed in Boyer's catalogue and companion pages \cite{B}. Within each row, boldface marks the smallest order among our examples.
+\begin{center}\small
+\begin{tabular}{@{}llrl@{}}
+\toprule
+Power & Condition & Our orders, in sequence & Earlier comparison\\
+\midrule
+4 & Magic & $14,\ 12,\ \mathbf{11}$ & 14, Toshihiro Shirakawa (2026)\\
+5 & Magic & $20,\ 19,\ \mathbf{18}$ & 24, Shirakawa (2026)\\
+5 & Semi-magic & $\mathbf{15}$ & 16, Jaros\l aw Wr\'oblewski (2011)\\
+6 & Semi-magic & $\mathbf{24}$ & 36, Wr\'oblewski (2011)\\
+6 & Magic & $\mathbf{32}$ & 48, Shirakawa (2026)\\
+7 & Magic & $38,\ 34,\ 33,\ \mathbf{32}$ & 144, Shirakawa (2013)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Shirakawa used consecutive fourth powers at order 14. Our November example tied that order. For fifth powers his order 24 had already improved on the order 36 obtained from Li Wen's pentamagic square. On 27 December 2026 Boyer's summary listed our orders 12 and 20. His sixth-power history also lists a December 2026 order-36 semi-magic square by Elbert Krison. His seventh-power semi-magic benchmark is Shirakawa's order 64 from 2013. Our seventh-power examples have smaller orders and satisfy both diagonal conditions.
+
+Boyer's power table ends at seven. For higher powers we distinguish tables of entries, constructions that specify entries, and theorems that guarantee existence.
+
+\newpage
+\section{What existence results give}
+A $k$-multimagic square remains magic when its entries are raised to each exponent from $1$ to $k$. In particular its last power gives a square of the kind sought here. Derksen, Eggermont and van den Essen \cite[Theorem 2.1 and \S3]{DEE} give an explicit construction of order $p^k$ for primes $p\ge 2k-1$ in the range below. The column headed $p^k$ gives examples from this construction. Rome and Yamagishi \cite[\S\S1 and 1.1]{RY} report earlier examples of order \(2^k\) for \(k\ge8\). The cited prime-field construction requires \(p\ge 2k-1\), and its finite-ring extension requires a suitable generator matrix. We found no array or generating parameters for the reported \(2^k\) orders in the cited construction. Boyer's separate highly multimagic catalogue \cite{B} gives smaller reported orders than the \(p^k\) column. At degrees 8, 9 and 10 it lists \(2^{21},2^{23},2^{28}\) for both Pierre Tougne and Pan Fengchu. At degrees 11 and 12 it lists \(2^{29},2^{36}\) for Pan and \(2^{31},2^{37}\) for Tougne. The catalogue gives Tougne's order-\(2^{21}\) keys and describes the Tougne and Pan results as announcements Boyer had not personally checked.
+
+Put $A_k=\lceil k(\log k+4.20032)\rceil$, with natural logarithm. The two right columns give the parameter $n_0=4A_k+20$ of Rome and Yamagishi \cite[Theorem 1.3 and (1.1)]{RY} and the first integer $n$ satisfying Flores's $n>2A_k$ for distinct powers \cite[Theorem 1.5]{F}.
+\begin{center}
+\begin{tabular}{@{}rrrrr@{}}
+\toprule
+$k$ & Our order & $p^k$ & $4A_k+20$ & $2A_k+1$\\
+\midrule
+8  & 52  & $17^8$    &224 &103\\
+9  & 266 & $17^9$    &252 &117\\
+10 & 240 & $19^{10}$ &284 &133\\
+11 & 230 & $23^{11}$ &312 &147\\
+12 & 224 & $23^{12}$ &344 &163\\
+\bottomrule
+\end{tabular}
+\end{center}
+The two displayed sufficient thresholds use the authors' stated formulas. Their proofs give existence at the indicated orders without supplying arrays at those thresholds. Rome and Yamagishi work with positive bases. Flores's single-power counting argument uses variables bounded in absolute value. His Corollary 1.4 separately gives positive ninth-power examples at all orders from 181, including 266, and positive tenth-power examples at all orders from 221, including 240, by taking the last powers of distinct prime entries of multimagic squares. A common integer translation also preserves equality of the line sums at each defining power of an integral multimagic square by the binomial theorem and can make its bases positive.
+
+Among the sources we reviewed, we found no earlier explicit array or construction determining the entries at a smaller nontrivial order for any of the five powers in the table. At order 266 the contribution is the explicit array. Order 52 is below both displayed sufficient thresholds. The comparisons leave the least possible orders open.
+
+\lead{Why the last four orders decrease}
+A rough count suggests why one might expect the minimum to grow. Allow bases up to $B$. There are at most $B^{n^2}$ arrays. If each of the $2n$ independent linear equalities on the powered entries cost a factor of order $B^k$, the count would scale as $B^{n^2-2nk}$. Here rows and columns give $2n-2$ equalities after accounting for their common total, and the diagonals add two for $n\ge3$. This heuristic suggests a growing scale for the minimum. It ignores arithmetic correlations and exceptional families. The increasing sufficient bounds above likewise imply no monotonicity of the minimum. Our choice of orders depended on available residue classes and the cost of filling the most constrained columns, as detailed in \S6.
+
+\newpage
+\section{Exact rows first}
+Here are the bases of the order-11 square. Raising them to the fourth power gives $S=6\,246\,524\,086$ on all 24 lines. The base 61 belongs to both diagonals.
+\[
+\small\setlength{\arraycolsep}{5pt}
+\begin{array}{*{11}{r}}
+88 & 198 & 66 & 187 & 209 & 143 & 121 & 132 & 33 & 11 & 154 \\
+1 & 32 & 219 & 43 & 89 & 188 & 144 & 67 & 177 & 34 & 186 \\
+78 & 133 & 109 & 54 & 23 & 232 & 21 & 164 & 56 & 199 & 153 \\
+183 & 51 & 73 & 92 & 202 & 161 & 136 & 147 & 194 & 128 & 117 \\
+223 & 151 & 3 & 129 & 146 & 124 & 157 & 113 & 162 & 168 & 74 \\
+127 & 38 & 192 & 72 & 83 & 61 & 171 & 181 & 6 & 17 & 226 \\
+107 & 96 & 102 & 118 & 36 & 47 & 201 & 206 & 217 & 91 & 41 \\
+48 & 81 & 216 & 227 & 4 & 139 & 84 & 103 & 169 & 62 & 7 \\
+16 & 247 & 93 & 193 & 104 & 82 & 159 & 126 & 49 & 28 & 39 \\
+134 & 64 & 2 & 46 & 53 & 119 & 196 & 189 & 97 & 229 & 101 \\
+207 & 13 & 79 & 141 & 211 & 108 & 24 & 86 & 68 & 167 & 178 \\
+\end{array}
+\]
+\lead{Choosing the rows}
+The fourth powers modulo 11 are $0,1,3,4,5,9$. Take one row of label 0 and two of each other label, where a label is the residue of every fourth power in the row. Each row sums to zero modulo 11. Any choice of one entry per row sums to $2(1+3+4+5+9)=44$ modulo 11. Exclude multiples of 5. Each fourth power then contributes 1 modulo 5. Modulo 16 it contributes 1 for an odd base and 0 for an even one. Six odd bases per line give $S\equiv726\pmod{880}$ by the Chinese remainder theorem.
+
+Choose the zero-label row and use its sum as the target, or choose a zero-label row realizing a prescribed target. For each other label, list sums of six odd and five even fourth powers, look up complementary sums, and take two disjoint rows. Distinct labels cannot share a base. At fixed \(S\), favor rows with a small sum of eighth powers to reduce the spread of fourth powers. The successful input was number 234 in the November bank of 766 row sets.
+
+\lead{From rows to columns}
+A candidate column chooses one entry per row. Store the $11^5=161\,051$ sums for five rows, retaining all choices at each sum. For each of the $11^6=1\,771\,561$ sums $u$ for the other rows, look up $S-u$. Each match gives a column. For example, in the first column above the first five bases give $3\,691\,471\,155$. The other six give $2\,555\,052\,931$, exactly the required complement. A bit mask with one bit per base records each column's 11 choices. Two columns coexist exactly when their masks have empty intersection.
+
+To assemble a cover, choose an unused base and branch on surviving columns containing it. Discard all intersecting masks and repeat. Choosing a base with few options exposes dead ends early. Each cover has only one column through the chosen base, removing the freedom to permute columns. Once ten disjoint columns are complete, the last has sum $11S-10S=S$.
+
+\lead{Making the diagonals}
+In a cover, seek a sum-$S$ transversal, one entry from each row and column. For order 11 the original candidate-column list contains every possible sum-\(S\) transversal. A candidate qualifies if it meets each chosen column once. In the production run we enumerated the same transversals by partitioning the cover's columns into groups of five and six and joining complementary sums over the permutations of each group. Name the columns by the rows of this transversal. Reading the other diagonal in row order must then give an involution on these names, with one fixed point for odd order and none for even order. Conversely, place each transposed pair in opposite positions in the simultaneous row and column order, and any fixed point in the centre. This realizes the two diagonals. At order 11 there are 11 choices of centre and $9\cdot7\cdot5\cdot3=945$ pairings per centre.
+
+\newpage
+\begingroup\linespread{1.055}\selectfont
+\section{Several blocks and a semi-magic square}
+A block of width $w$ contains $w$ bases per row. Assign these sets so their powers total $wS$ over the block, while the complete rows already sum to $S$. Within each block require that the powers in row $i$ have a single residue $a_i$ modulo $M$, with $\sum_i a_i\equiv S\pmod M$. Every prospective column in that block then has the required residue. Forming its sum now amounts to solving an integer equation on a lattice with spacing at least $M$.
+
+Group the columns by their vectors of power residues modulo \(M\). The table reports the observed group sizes. In these constructions singleton groups correspond to fixed columns. The final diagonal permutations may interleave the groups.
+\begin{center}\small
+\begin{tabular}{@{}rrrl@{}}
+\toprule
+$k$ & $n$ & $M$ & Sizes of equal-residue groups\\
+\midrule
+4&14&1360&$4+4+3+3$\\
+4&12&1360&$6+6$\\
+5&20&275&$10+10$\\
+5&19&275&$9+8+1+1$\\
+5&18&275&$8+8+1+1$\\
+6&24&124488&$10+10+1+1+1+1$ (semi-magic)\\
+\bottomrule
+\end{tabular}
+\end{center}
+At orders 12 and 20 we completed the halves independently. At order 12 the successful completion was the 218th semi-magic candidate tried. The run took about 76 minutes on one core, as reported in the account quoted by Boyer \cite{B}. At order 19 three completions of each flexible block yielded nine possible combinations. The eighth combination tested gave the square.
+
+At order 18 we fixed two columns and two rows of multiples of 5, counting their intersections only once in the supply. On the remaining rows use four rows for each pair $\pm1,\pm32,\pm43,\pm76$ modulo $275=25\cdot11$. Join sums from eight bases of either sign to the row remainder and pack four disjoint solutions for each pair. Choose which sign goes on the left in each row so that the left block totals $8S$. The right total follows. Consider instead two blocks of nine with opposite row signs modulo 11, no multiples of 11 and total left-row sign zero. A diagonal then has residue twice the sum of its nine selected left signs. To match the required zero residue, those nine signs would have to sum to zero modulo 11. Their sum is odd and lies between \(-9\) and \(9\), so this is impossible in that design. Two fixed columns let a diagonal use eight entries in each flexible block as well as two fixed contributions. Small blocks made it possible to reuse lists of exact columns across many partial covers.
+
+For sixth powers at order 24, fix four columns and complete two blocks of ten. In each block, choose three columns first, then split the 24 rows into halves. Each half now gives $7^{12}$ choices for a column. Reuse the joined list as further choices remove entries. With two columns left, fixing the order in one row leaves a binary choice in each of the other 23 rows.
+
+\lead{Fifth powers at order 15}
+Here the last four columns are fixed. One row consists of multiples of 22. In each of the other rows the four outside bases are odd and the eleven flexible bases are even. Write the latter as $2u$. Then $(2u)^5=32u^5$, and $u^5$ is $+1$ or $-1$ modulo 11 for units. Use seven rows of each sign. The exceptional row contributes zero modulo $352=32\cdot11$, so every flexible column sums to zero modulo 352.
+
+Use the exceptional row to set $S$. Form each outside column by joining seven odd fifth powers against seven others after subtracting its exceptional entry. Permute the outside entries to make each ordinary row remainder divisible by 352. For each remainder join six-element sums against five-element sums of the appropriate sign, then pack disjoint rows. Order the eleven flexible columns by their exceptional entries. Join seven rows against eight to list the exact flexible columns. After selecting two disjoint columns, only $14\cdot9=126$ ordinary choices remain to track as bits. A cover gives the desired square without any diagonal test. Inputs 0 through 100 gave no solution. Input 104 did.
+
+\newpage
+\endgroup
+\section{Fixing both diagonals first}
+At higher powers a completed semi-magic square can offer too few successful diagonal permutations. We changed the order of the equations. Choose distinct bases for the two diagonals giving $S$ on each, subtracting the shared centre once from the second target at odd order. Assign these entries permanently. Complete each row to $S$ with unused bases. A later column operation permutes only the remaining free entries within each row. It preserves every row sum and both diagonals.
+
+\lead{A column equation}
+Number columns from the left. With $j$ columns still open, fill column $j$. Subtract its fixed contributions from $S$ to get $T$. Let $A_i$ be the legal choices of base in each remaining row. Take $b_i\in A_i$ and let $g$ be the gcd of all $x^k-b_i^k$ for $x\in A_i$. For $g>0$ solve
+\[
+ \sum_i\frac{x_i^k-b_i^k}{g}=\frac{T-\sum_i b_i^k}{g},\qquad x_i\in A_i .
+\]
+Reject a nonintegral right side. If all choices are forced, test the sum directly. A large $g$ reduces the range of sums to match. For each row and each divisibility level, a proposed choice must leave at least as many qualifying unpinned bases as remaining unpinned slots at that level or higher. These divisibility classes are nested, so the remaining bases can be assigned to respect the divisibility requirements by filling slots in decreasing order of level. At \(j=c+1\), if columns 1 through \(c\) require multiples of \(r^h\), any remaining unpinned base below that level must fill the current slot. If that slot is pinned, the earlier choices must already have used all weaker movable bases.
+
+\lead{Sixth powers}
+At order 32 each row has 24 even bases with common sixth-power labels $(a,b)$ modulo $(13,19)$. The eight odd bases have labels $(a,b)$ five times, $(-a,b)$ twice and $(-a,7b)$ once. The two totals are $26a$ and $38b$, hence zero in the respective moduli. Balance the sign changes in each column and group the changes at 19 so their old $b$ labels sum to zero. Reserve at least eight multiples of 8 per row. The leftmost four columns require multiples of 8, the next two multiples of 4. The successful version protected two spare entries of this rank during early choices and used full lists for the last seven columns.
+
+\lead{Seventh powers}
+Nonzero labels modulo 29 are $\pm1,\pm12$. Give a row label $a$ throughout a left block of width $w$. The remaining labels make the row congruence exact.
+\begin{center}\small
+\begin{tabular}{@{}rrll@{}}
+\toprule
+$n$ & $w$ & Remaining labels, in some order & Row sum modulo 29\\
+\midrule
+38&35&$12a,12a,-a$&$58a\equiv0$\\
+34&31&$-a,-a,0$&$29a\equiv0$\\
+33&30&$12,-a,0$&$29a+12\equiv12$\\
+32&30&$-a,0$&$29a\equiv0$\\
+\bottomrule
+\end{tabular}
+\end{center}
+Pair opposite labels in the even cases. At order 33 take $8,8,9,8$ rows of labels $1,-1,12,-12$ respectively. Split them into three groups of eleven with label sums $10\cdot12$ modulo 29 and cycle the three outside positions by group. Each outside column then gives $11\cdot12-10\cdot12$. At order 33 the affected boundary rows have $a=12$ and put the extra 12 on the affected diagonal. For the even orders, test both diagonal residues when assigning the outside positions. Fix these positions before filling the left block.
+
+\newpage
+\section{Reserving the last columns}
+For the last four columns at order 32 with seventh powers, require the movable bases in a row to be divisible by 8 and to share a seventh-power residue modulo 43, in addition to their label modulo 29. Thus $g$ is divisible by $29\cdot43\cdot8^7=2\,615\,148\,544$. With six columns left, distribute the weaker entries between columns 6 and 5 by matching residues first. Complete both sums exactly. Join compatible choices for columns 4 and 3, then use the binary choices left in 28 rows to solve column 2. Check column 1 by summing it.
+
+\lead{Eighth powers}
+For this paragraph index from 0. At order 52 let $h=\min(i,51-i)$ and take $a=1$ on the first 26 rows and $-1$ on the rest. Use power label $a$ modulo 17 in the first 34 columns. In the last 18 use $a$ when $(51-j-h)\bmod18<9$ and $-a$ otherwise. Reflected rows cancel in every column. The exterior contributes zero per row, and the diagonal cells retain $a$.
+
+Interior bases are odd exactly for $h<9$. Exterior bases are odd except where $h<9$ and $(51-j)\bmod9=h$. Odd eighth powers are 1 modulo 32 and even ones are 0. In particular the possible line counts of odd bases, 18 and 50, agree modulo 32. The highest reserve uses multiples of 9 with fixed power residues per row modulo 41 and 128. From a state with fifteen columns left, distribute the remaining 33 bases prime to 3 over two columns by a preliminary join modulo $3^8$. At column 2 there are 48 binary choices. Split them into four groups of twelve and compare complementary sums.
+
+\lead{Orders 266 to 224}
+Return to one-based indexing. In the table, $r$ is the prime for divisibility. The $h$th stock number is the minimum number of multiples of $r^h$ in any completed row. The $h$th cutoff $c_h$ requires such multiples throughout columns 1 to $c_h$. In the last remaining block each row also has constant power residue modulo $q$.
+\begin{center}\small
+\begin{tabular}{@{}rrrrllr@{}}
+\toprule
+$k$ & $n$ & Base cap & $r$ & Stock & Cutoffs & $q$\\
+\midrule
+9&266&141512&2&196, 98, 49, 24, 12&60, 30, 15, 7, 3&37\\
+10&240&73728&3&84, 28, 9&39, 14, 4&61\\
+11&230&60306&2&116, 58, 29, 12&46, 23, 11, 5&$67\cdot89$\\
+12&224&56600&3&71, 25, 7&35, 11, 4&37\\
+\bottomrule
+\end{tabular}
+\end{center}
+At powers 9 and 11 use constant row labels $\pm1$ modulo 19 and 23 respectively, equally often. The orders are even multiples of the respective primes. At power 10 exclude multiples of 11, leaving a single label. At power 12 combine parity with divisibility by 7 and make separate provision for 13.
+
+To prepare each row, draw its highest reserve without replacement from a largest available class modulo $q$ within its row type. The target must agree with the sum of the highest labels modulo $q$. For instance, at order 240 start near $240B^{10}/11$, with $B=73\,728$. Require $S\equiv240\pmod{11}$, $S\equiv0\pmod{27^{10}}$ and the prescribed sum modulo 61. The three moduli are coprime. The exact targets for all the constructions appear in \S8. Reserve both diagonal positions at their column ranks. When choosing among permissible entries for an early column, try the least divisible entries first, shuffling ties. A row with several high entries left can supply more alternatives near the end.
+
+The ninth-power search moved from order 228 after completing both diagonals and 94 rows. Calibration projected 59.96 machine hours there and 27.86 at the next admissible order, 266. More choices per line compensated for more lines. The later designs used different primes, tighter base caps and different cutoffs. The order sequence reflects these choices.
+
+\newpage
+\section{From a cost estimate to a square}
+\lead{Joining long lists}
+For the larger equations, split the variable positions into groups and build lists of partial sums with the indices of their choices. At a merge level choose a modulus \(m\) and one residue \(r\) for each parent list, with the residues adding to the current target \(T\) modulo \(m\). Determine the last residue from the others. For each parent, find pairs of child sums \(u,v\) with \(u+v\equiv r\pmod m\) by matching complementary residues. Retain a bounded list of \((u+v-r)/m\) with references to the children, and replace the target by \((T-\sum r)/m\). At the root test exact complements. Decode a match and check every original integer, including distinctness. A failed sample can be retried with new residues or new choices. When a column repeatedly fails, undo earlier column choices and rebuild its lists.
+
+Restricting intermediate sums loses possible solutions. A poorly chosen modulus can also empty many lists. At order 230 the search stalled at column 148. The first filter used 67, where eleventh powers occupy only seven residues including zero. List caps discarded the excess in populous classes, and other classes had too few pairs. The revised column planner excluded this first-filter setting. The completed run recorded 1,120 trials and 11 rollbacks.
+
+\lead{Twelfth powers}
+Start with bases through 56,600. For each parity take 98 rows prime to 7 and 14 rows divisible by 7. The twelfth power is constant within a row modulo 16 and modulo 7. In each row set aside 13 multiples of 13, of which four are divisible by 3. In 26 odd rows add 13 more multiples of 13 prime to 3. Put these entries off the diagonals in columns 113 to 224, using 26 per column plus 13 more in columns 199 to 224. Every column contains zero, 26 or 39 multiples of 13 and both diagonals contain none. All these counts are zero modulo 13, so each of these lines has sum congruent to \(224\) modulo 13.
+
+Of the ordinary entries in each row, reserve 67 multiples of 3, including 25 multiples of 9 and seven of 27 sharing a power label modulo 37. The target is divisible by $378^{12}$ and agrees with the sum of those labels modulo 37. After column 48, distribute the last 192 movable units modulo 3 in groups of sixteen across columns 47 through 36. Together with the two pins this gives eighteen units per column. In columns 47 through 37 choose the sixteen movable units so that, together with the two pinned units, they give the target modulo \(3^{12}\). The last sixteen units must go in column 36, whose residue follows by conservation after accounting for columns 1 through 35. Vary the divisible entries to reach the exact sums.
+
+\lead{Cost of one pass}
+The first model for order 224 extrapolated a cost of about \$4.05 million per pass for a different allocation with highest label modulus 73 on a 90-vCPU machine. After changing the allocation, staggering withdrawals and enlarging lists, an M3 pilot gave a calibrated median forecast of \$26.50 for a pass. The next implementation sorted one list and looked up matching intervals for records in the other. C4 pilot timings gave a median forecast of \$12.77.
+\begin{center}\small
+\begin{tabular}{@{}llrr@{}}
+\toprule
+Machine and workers & Merge & Column 47 (s) & Column 75 (s)\\
+\midrule
+M3, 64 & Partition both lists & 74.39 & 592.90\\
+C4, 288 & Partition both lists & 19.36 & 165.14\\
+C4, 64 & Look up intervals & 20.40 & 130.07\\
+C4, 288 & Look up intervals & 12.21 & 82.70\\
+\bottomrule
+\end{tabular}
+\end{center}
+The table gives timings from single matched trials. The completed C4 run recorded 517 trials, zero rollbacks and 5.31722 hours on its billing clock through the final checkpoint. At the recorded Spot rate of \$1.80504 per hour, the estimated compute cost through that checkpoint was \$9.60. Development, calibration and the later shutdown were outside this figure. The four cost figures span changes in design, hardware and pricing.
+
+\newpage
+\section{Verification}
+Each certificate is a square array of decimal bases. For the files in Appendix A, the Python checker uses a set for distinctness, raises the bases and compares the rows and transposed columns with the first row. The PARI/GP checker reads decimal digits separately, sorts the bases, forms the powered matrix and multiplies by vectors of ones on both sides. Its reference is the total divided by the order. Both check positivity, dimensions and both diagonals. They agree on the sums below. In both semi-magic examples each diagonal sum differs from the row sum.
+
+Separate reviewers compared every powered entry with its base for the order-15 fifth-power square and the five magic squares of powers 8 through 12. The review of order 224 also checked that changes to a single entry and permutations spoiling just one diagonal were rejected. The files supplied here allow exact verification of the arrays. Replaying the original searches and their timings would additionally require the search programs, input banks, and production settings and checkpoints.
+
+\begin{center}
+\small
+\begin{tabular}{@{}rrcrr@{}}
+\toprule
+$k$ & $n$ & Type & Base range & Common row and column sum $S$\\
+\midrule
+4 & 14 & M & 1--324 & {\small 27735532759} \\
+4 & 12 & M & 1--228 & {\small 6370287702} \\
+4 & 11 & M & 1--247 & {\small 6246524086} \\
+5 & 20 & M & 1--493 & {\small 93728135840625} \\
+5 & 19 & M & 1--460 & {\small 59382523406250} \\
+5 & 18 & M & 1--416 & {\small 31163614350000} \\
+5 & 15 & S & 2--422 & {\small 22908930120032} \\
+6 & 24 & S & 1--1299 & {\small 8124975419653023620} \\
+6 & 32 & M & 1--3600 & {\small 9956540868891144093696} \\
+7 & 38 & M & 1--2240 & {\small 1008701877154880700809216} \\
+7 & 34 & M & 2--2148 & {\small 573210693015523402186752} \\
+7 & 33 & M & 2--2109 & {\small 458370281554266904592384} \\
+7 & 32 & M & 3--2292 & {\small 935956029858144428490752} \\
+8 & 52 & M & 3--5449 & {\small 3207583711887360002026013185938} \\
+9 & 266 & M & 4--141509 & {\small 605370225693956101177892084393218476921858293760} \\
+10 & 240 & M & 1--73728 & {\small 103548327178061379027054808670189531833219045059342} \\
+11 & 230 & M & 1--60305 & {\small 735380902169165074614380652001245678561517243012743168} \\
+12 & 224 & M & 1--56600 & {\small 18625238397103530330540433113947607752197206239023705276416} \\
+\bottomrule
+\end{tabular}
+\end{center}
+\small
+M requires both diagonals. S denotes the two semi-magic examples. Ranges give extrema. \par To repeat the checks from the paper directory run \file{python3 check.py} and then run PARI/GP with \file{gp -fq -s 128M check.gp}. Each output line gives $k$, type, order, count, minimum, maximum, $S$ and the two diagonal sums. Compare the complete outputs.
+
+\lead{Authorship and computational assistance}
+Chris Dzoba organized the work, set the computing budgets and approved expenditure. AI agents using Gemini, Claude and Codex designed and ran the searches, checked the certificates and helped write this paper. Separate AI agents conducted the internal reviews described above.
+\normalsize
+
+\newpage
+\appendix
+\section{Bases and SHA-256 digests}
+Each path is relative to the paper directory. The filename gives the exponent, \file{m} or \file{s}, and the order. Each row occupies one line. The files preserve the spacing of the corresponding bases in the \href{https://github.com/dzoba/magic-squares/tree/main/powers}{project collection}. The earlier search files sometimes have headers, different spacing or a second matrix of powered entries. Their digests can therefore differ even when the bases agree.
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.20}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & SHA-256 of file bytes\\
+\midrule
+\texttt{data/4m14.txt} & \texttt{c198207b6a1c8f2287453ade4743b74c120026324adf342b274ed5ac835c64bf} \\
+\texttt{data/4m12.txt} & \texttt{a6acd1289f34a45e2b5a7e6bab18d9b0dcc3265e738a8338f718e2300dbad7e9} \\
+\texttt{data/4m11.txt} & \texttt{4182d2d736014b15fd5a648769699e2c7ebd3802ff91745bfa357d4b409a27b3} \\
+\texttt{data/5m20.txt} & \texttt{8149e12898294d7efd31062ee913edb332f83f3c31f03eaafc2d7b867828c4ad} \\
+\texttt{data/5m19.txt} & \texttt{a095b5ad5e911863f7ab8ceaa6d877508384d50a85e4660c4f6584e7382c7c75} \\
+\texttt{data/5m18.txt} & \texttt{b8153509a549d5257c621b6809d429bb9e697b129f56d61fccf3df57f60534fd} \\
+\texttt{data/5s15.txt} & \texttt{2cf07c09ae2352045c20e369613ecc9626c214b985302b42c17ef8e6b3be6f88} \\
+\texttt{data/6s24.txt} & \texttt{c34be307b9ed0c0d4abb63c377edb7dc548e26011b50384e8ee055a59338fe08} \\
+\texttt{data/6m32.txt} & \texttt{0a54509ac76dffbd9dda6e79ba6b2db380757edf02498e1a14d851ef3d8cb04b} \\
+\texttt{data/7m38.txt} & \texttt{90d21edb483c4cca3d071c046f5896bc9a94c58b92843eb53155d6b668983ea1} \\
+\texttt{data/7m34.txt} & \texttt{254f4e3c00cba0bcf90558b04427c44b7d270cde1f43ba8ed184d4fd35ee77d6} \\
+\texttt{data/7m33.txt} & \texttt{6c2e3c7a3514ef7434bf442846551d48bd0ddc2a3ccf5bef11c532a581570bb5} \\
+\texttt{data/7m32.txt} & \texttt{aea46bf497e5960c2a931aece87a85c5471e4ef97b27763e779a5389f3b07344} \\
+\texttt{data/8m52.txt} & \texttt{53632a8d0470d47a4745cf51f42bf0008b1bbace8b12ed947e22bb4c28dc46fb} \\
+\texttt{data/9m266.txt} & \texttt{7e887971a8cfcaf937dd031cbd10287be96c0a5a2b4e9e08b0551e0dcac2b7ba} \\
+\texttt{data/10m240.txt} & \texttt{1daba25b01036fda553e4b48b9963cf961503c40764fc32f538cfbdc8a086079} \\
+\texttt{data/11m230.txt} & \texttt{677b4dc62751d9acec634c4208908407b590c9556aeb24dc1be6ce654c47a8bd} \\
+\texttt{data/12m224.txt} & \texttt{2a3de05e5d22503ea4783886b8035f964f85dd68ec003cc2c40acbb15e390c6a} \\
+\bottomrule
+\end{tabular}
+\end{center}
+The same digests are in \file{data/SHA256SUMS}. To check them separately, run \file{shasum -a 256 -c SHA256SUMS} in \file{data/}.
+
+\begingroup\small
+\begin{thebibliography}{DEE}
+\setlength{\itemsep}{3pt}
+\bibitem[B]{B} Christian Boyer, \href{http://www.multimagie.com/English/SquaresOfCubes.htm\#Table}{\emph{Magic squares of cubes, fourth powers and fifth powers}}, Multimagie, summary table and companion pages on \href{http://www.multimagie.com/English/SquaresOfCubes12.htm\#Dzoba4th}{order 12}, \href{http://www.multimagie.com/English/SquaresOfCubes15_25.htm}{orders 13 to 32}, \href{http://www.multimagie.com/English/SquaresOfSixthPowers.htm}{sixth powers}, \href{http://www.multimagie.com/English/SquaresOfSeventhPowers.htm}{seventh powers}, \href{http://www.multimagie.com/English/Smallestpenta.htm}{the smallest pentamagic square}, and \href{http://www.multimagie.com/English/HighlyMultimagic.htm}{highly multimagic squares}. Consulted 27 December 2026.
+\bibitem[DEE]{DEE} Harm Derksen, Christian Eggermont and Arno van den Essen, \href{https://doi.org/10.1080/00029890.2007.11920461}{Multimagic squares}, \emph{Amer. Math. Monthly} \textbf{114} (2007), 703--713.
+\bibitem[F]{F} Daniel Flores, \href{https://doi.org/10.1017/S0004972724001345}{Existence of $K$-multimagic squares and magic squares of $k$th powers with distinct entries}, \emph{Bull. Aust. Math. Soc.} \textbf{112} (2025), 441--448. \href{https://arxiv.org/abs/2411.01091}{arXiv:2411.01091}.
+\bibitem[RY]{RY} Nick Rome and Shuntaro Yamagishi, \href{https://doi.org/10.1007/s40993-025-00671-5}{On the existence of magic squares of powers}, \emph{Res. Number Theory} \textbf{11} (2025), article 91. \href{https://arxiv.org/abs/2406.09364}{arXiv:2406.09364}.
+\end{thebibliography}
+\endgroup
+\small\copyright\ 2026 Chris Dzoba. Paper and certificates licensed under
+\href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}
+
