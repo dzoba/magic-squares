@@ -35,7 +35,7 @@ the same powers came first and are kept because they were found and reported alo
 ## Paper
 
 [`paper/`](paper/) holds *Small magic and semi-magic squares of distinct powers* (Chris Dzoba, 27 December 2026,
-9 pages): [PDF](paper/paper.pdf), [LaTeX source](paper/paper.tex). It describes how each square was found, compares
+9 pages): [PDF](paper/paper.pdf), [LaTeX source](paper/paper.tex), also on [alphaXiv](https://www.alphaxiv.org/abs/2612.small-magic-semi-magic-squares-distinct-powers). It describes how each square was found, compares
 the orders with earlier examples and the literature, and gives the cost history of the searches. Its own copies of
 the bases are in [`paper/data/`](paper/data/) (same bases as `squares/`, shorter file names), with
 [`paper/check.py`](paper/check.py) and [`paper/check.gp`](paper/check.gp). Run both from `paper/`.
